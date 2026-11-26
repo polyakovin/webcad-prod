@@ -11,16 +11,19 @@
     <script>
       // Vite's preview falls back here for slashless directory URLs.
       const { pathname, search, hash } = window.location;
-      if (["/about", "/mesh-editor", "/workspace", "/gear-generator", "/boolean-operations", "/svg-extruder", "/model-stand", "/dxf-viewer", "/text-extruder"].includes(pathname)) {
+      if ([
+        "/about", "/privacy-policy", "/terms-of-use", "/refund-policy", "/mesh-editor", "/workspace",
+        "/gear-generator", "/boolean-operations", "/svg-extruder", "/model-stand", "/dxf-viewer", "/text-extruder",
+      ].includes(pathname)) {
         window.location.replace(pathname + "/" + search + hash);
       }
     </script>
-    <script type="module" crossorigin src="/assets/landing-B0CRaP2U.js"></script>
+    <script type="module" crossorigin src="/assets/landing-ChOJvsBl.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/theme-1nkSz7m6.js">
-    <link rel="modulepreload" crossorigin href="/assets/site-theme-BiqclD-S.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-theme-Bd5pognf.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
     <link rel="stylesheet" crossorigin href="/assets/theme-8jM4M90x.css">
-    <link rel="stylesheet" crossorigin href="/assets/site-theme-Ce7Dn8xQ.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-theme-BJpLjikr.css">
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -57,7 +60,7 @@
         </div>
         <figure class="hero-demo" id="modeling-demo">
           <div class="modeling-stage">
-            <img src="/assets/motor-mount-preview-ZVkj_oed.webp" alt="Isometric view of a motor mounting bracket with a stepped bore and mounting holes" width="1216" height="803" />
+            <div class="modeling-poster" role="img" aria-label="Isometric view of a motor mounting bracket with a stepped bore and mounting holes"></div>
             <canvas tabindex="0" aria-label="Interactive 3D model" aria-keyshortcuts="Space PageUp PageDown ArrowUp ArrowDown ArrowLeft ArrowRight" aria-describedby="hero-demo-controls hero-demo-steps"></canvas>
             <div class="direct-edit modeling-control" aria-hidden="true" hidden>
               <svg class="direct-edit-guide"><line></line><circle r="3"></circle></svg>
@@ -333,6 +336,14 @@
               <li><a href="#getting-started">Get started</a></li>
               <li><a href="#faq">FAQ</a></li>
               <li><a href="/about/">About</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="eyebrow">Legal</h2>
+            <ul>
+              <li><a href="/privacy-policy/">Privacy Policy</a></li>
+              <li><a href="/terms-of-use/">Terms of Use</a></li>
+              <li><a href="/refund-policy/">Refund Policy</a></li>
             </ul>
           </div>
         </nav>
