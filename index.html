@@ -18,11 +18,11 @@
         window.location.replace(pathname + "/" + search + hash);
       }
     </script>
-    <script type="module" crossorigin src="/assets/landing-ChOJvsBl.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/theme-1nkSz7m6.js">
-    <link rel="modulepreload" crossorigin href="/assets/site-theme-Bd5pognf.js">
+    <script type="module" crossorigin src="/assets/landing-C1rGwp08.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/site-settings-DDdptDuN.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-theme-Davyc6xS.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
-    <link rel="stylesheet" crossorigin href="/assets/theme-8jM4M90x.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-settings-DDQTFia_.css">
     <link rel="stylesheet" crossorigin href="/assets/site-theme-BJpLjikr.css">
   </head>
   <body id="top">
@@ -43,7 +43,10 @@
           <a href="/text-extruder/">Text Extruder</a>
           <a href="/about/">About</a>
         </nav>
-        <button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button>
+        <div class="site-header-actions">
+          <div data-site-settings></div>
+          <button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button>
+        </div>
       </div>
     </header>
 
@@ -72,7 +75,7 @@
                 </span>
                 <div class="direct-edit-field">
                   <span class="modeling-control-label"></span>
-                  <div class="direct-edit-number"><input readonly tabindex="-1" /><span>mm</span></div>
+                  <div class="direct-edit-number"><input readonly tabindex="-1" /><span data-model-unit></span></div>
                 </div>
               </div>
             </div>
@@ -104,7 +107,7 @@
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="workspace-name">Workspace</h3><span class="tool-arrow" aria-hidden="true">↗</span></div>
-                  <p id="workspace-description">Choose a plane, draw a rectangle or circle, and extrude the sketch. Set dimensions and positions in millimeters and rotate bodies around the vertical axis.</p>
+                  <p id="workspace-description">Choose a plane, draw a rectangle or circle, and extrude the sketch. Set dimensions and positions and rotate bodies around the vertical axis.</p>
                   <p>Download an editable JSON project or export the visible bodies as STL.</p>
                 </div>
               </a>
@@ -130,7 +133,7 @@
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="svg-name">SVG Extruder</h3><span class="tool-arrow" aria-hidden="true">↗</span></div>
-                  <p id="svg-description">Open a filled SVG and set its longest side and thickness in millimeters. Overlapping fills merge, and holes and separate shapes are preserved.</p>
+                  <p id="svg-description">Open a filled SVG and set its longest side and thickness. Overlapping fills merge, and holes and separate shapes are preserved.</p>
                   <p>Convert text and strokes to filled paths before importing. Download the extruded model as STL.</p>
                 </div>
               </a>

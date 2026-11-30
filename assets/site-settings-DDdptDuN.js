@@ -1,0 +1,18 @@
+(function(){const n=document.createElement("link").relList;if(n&&n.supports&&n.supports("modulepreload"))return;for(const t of document.querySelectorAll('link[rel="modulepreload"]'))s(t);new MutationObserver(t=>{for(const o of t)if(o.type==="childList")for(const r of o.addedNodes)r.tagName==="LINK"&&r.rel==="modulepreload"&&s(r)}).observe(document,{childList:!0,subtree:!0});function i(t){const o={};return t.integrity&&(o.integrity=t.integrity),t.referrerPolicy&&(o.referrerPolicy=t.referrerPolicy),t.crossOrigin==="use-credentials"?o.credentials="include":t.crossOrigin==="anonymous"?o.credentials="omit":o.credentials="same-origin",o}function s(t){if(t.ep)return;t.ep=!0;const o=i(t);fetch(t.href,o)}})();const f="webcad.theme",p=document.documentElement,l=new EventTarget,d=document.querySelector('meta[name="theme-color"]'),L=d?.content??"",P=2370099,I=6517125;function u(){return p.dataset.theme==="dark"}function v(){d&&(d.content=u()?"#191d23":L)}function w(e){e!==u()&&(p.dataset.theme=e?"dark":"light",v(),l.dispatchEvent(new Event("change")))}function O(){const e=!u();w(e);try{localStorage.setItem(f,e?"dark":"light")}catch{}}function E(e){return l.addEventListener("change",e),()=>l.removeEventListener("change",e)}function C(e){const n=()=>e(u());return n(),E(n)}function y(){try{w(localStorage.getItem(f)==="dark")}catch{}}v();window.addEventListener("storage",e=>{(e.key===f||e.key===null)&&y()});window.addEventListener("pageshow",e=>{e.persisted&&y()});const m="webcad.length-units",c=new EventTarget;function S(e){try{const n=new Intl.Locale(e),i=n.region??(n.language&&n.language!=="und"?n.maximize().region:void 0);return i==="US"||i==="GB"?"in":"mm"}catch{return"mm"}}function g(){try{const e=window.localStorage.getItem(m);if(e==="mm"||e==="in")return e}catch{}return"auto"}let a=g();const T=()=>a,b=()=>S(navigator.language),q=()=>a==="auto"?b():a;function h(e){e!==a&&(a=e,c.dispatchEvent(new Event("change")))}function k(e){h(e);try{window.localStorage.setItem(m,e)}catch{}}function M(e){return c.addEventListener("change",e),()=>c.removeEventListener("change",e)}typeof window<"u"&&(window.addEventListener("languagechange",()=>c.dispatchEvent(new Event("change"))),window.addEventListener("storage",e=>{(e.key===m||e.key===null)&&h(g())}),window.addEventListener("pageshow",e=>{e.persisted&&h(g())}));function U(e){e.innerHTML=`
+    <button class="settings-toggle" type="button" title="Settings" aria-label="Settings" aria-haspopup="dialog">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h16M8 4v4m8 2v4m-6 2v4"/>
+      </svg>
+    </button>
+    <dialog class="site-settings" aria-labelledby="site-settings-title">
+      <form method="dialog">
+        <h2 id="site-settings-title">Settings</h2>
+        <label for="site-length-units">Length units</label>
+        <select id="site-length-units" autofocus>
+          <option value="auto">Automatic</option>
+          <option value="mm">Millimeters (mm)</option>
+          <option value="in">Inches (in)</option>
+        </select>
+        <button type="submit">Done</button>
+      </form>
+    </dialog>`;const n=e.querySelector("button"),i=e.querySelector("dialog"),s=e.querySelector("select"),t=()=>{s.value=T(),s.options[0].textContent=`Automatic (${b()})`};n.addEventListener("click",()=>{i.open||i.showModal()}),s.addEventListener("change",()=>{const r=s.value;(r==="mm"||r==="in"||r==="auto")&&k(r)}),t();const o=M(t);return()=>{o(),e.replaceChildren()}}export{C as a,P as b,M as c,I as d,q as g,u as i,U as m,E as s,O as t};
