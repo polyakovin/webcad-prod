@@ -8,23 +8,16 @@
   <meta name="description" content="Open an STL, OBJ or basic 3MF file in your browser. Frame the model in an orthographic view and record a turntable or flyby video with music.">
   <title>Model Stand · WebCAD</title>
   <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg">
-  <script type="module" crossorigin src="/assets/modelStand-UENpzpjw.js"></script>
+  <script type="module" crossorigin src="/assets/modelStand-DZ-_mqYt.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/theme-1nkSz7m6.js">
-  <link rel="modulepreload" crossorigin href="/assets/site-navigation-CaWC8DWM.js">
+  <link rel="modulepreload" crossorigin href="/assets/site-navigation-sJCk4eMf.js">
   <link rel="modulepreload" crossorigin href="/assets/three.module-DHLk-87x.js">
   <link rel="stylesheet" crossorigin href="/assets/theme-8jM4M90x.css">
   <link rel="stylesheet" crossorigin href="/assets/site-navigation-ox6A5wbo.css">
-  <link rel="stylesheet" crossorigin href="/assets/modelStand-DjB0HjEp.css">
+  <link rel="stylesheet" crossorigin href="/assets/modelStand-DJEXR1XQ.css">
 </head>
 <body>
   <div id="site-navigation"></div>
-  <header class="topbar">
-    <div class="brand">
-      <img src="/assets/webcad-logo-mOBmCley.svg" width="148" height="38" alt="WebCAD">
-      <span class="brand-divider"></span><span class="brand-caption">Model Stand</span>
-    </div>
-    <span class="local-label"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="8" width="10" height="9" rx="2"/><path d="M7 8V5a3 3 0 0 1 6 0v3"/></svg>Files stay on your device</span>
-  </header>
   <main>
     <section class="viewport" id="viewport" aria-label="Orthographic model viewer">
       <div id="canvas-host"><div id="watermark" class="watermark" aria-hidden="true" hidden><span>WEBCAD.DEV</span></div></div>
@@ -44,6 +37,7 @@
         <div class="section-heading"><h2>Model</h2><span class="section-number">01</span></div>
         <button class="upload-button" id="upload-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg><strong>Open model</strong><span>or drop it here</span><span class="file-types">STL · OBJ · 3MF <span>up to 500 MiB</span></span></button>
         <input type="file" id="file-input" accept=".stl,.obj,.3mf" hidden>
+        <p class="local-label">Files stay on your device</p>
         <p class="error-message" id="file-error" role="alert" hidden></p>
         <div class="model-info"><span id="file-name">Spiral vase</span><span id="triangle-count">—</span></div>
         <div class="dimensions" id="dimensions">—</div>
