@@ -13,17 +13,17 @@
       const { pathname, search, hash } = window.location;
       if ([
         "/about", "/privacy-policy", "/terms-of-use", "/refund-policy", "/mesh-editor", "/workspace",
-        "/gear-generator", "/boolean-operations", "/svg-extruder", "/model-stand", "/dxf-viewer", "/text-extruder",
+        "/gear-generator", "/boolean-operations", "/svg-extruder", "/model-stand", "/dxf-viewer", "/text-extruder", "/3d-file-viewer",
       ].includes(pathname)) {
         window.location.replace(pathname + "/" + search + hash);
       }
     </script>
-    <script type="module" crossorigin src="/assets/landing-Bpj7vyGH.js"></script>
+    <script type="module" crossorigin src="/assets/landing-B2L7HF-B.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/theme-BgjKIqUR.js">
-    <link rel="modulepreload" crossorigin href="/assets/site-theme-DZrgnyml.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-theme-CXmgA545.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
     <link rel="stylesheet" crossorigin href="/assets/theme-DtH8wM9M.css">
-    <link rel="stylesheet" crossorigin href="/assets/site-theme-D8M3kEEC.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-theme-OvBYtsDj.css">
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +39,7 @@
           <a href="/stl-boolean-operations/">Boolean Operations</a>
           <a href="/stl-file-editor/">Mesh Editor</a>
           <a href="/stl-viewer-online/">Model Stand</a>
+          <a href="/3d-file-viewer/">3D File Viewer</a>
           <a href="/dxf-viewer/">DXF Viewer</a>
           <a href="/3d-text-generator/">Text Extruder</a>
         </nav>
@@ -174,6 +175,18 @@
               </a>
             </article>
             <article class="tool">
+              <a class="tool-link" href="/3d-file-viewer/" aria-labelledby="file-viewer-name" aria-describedby="file-viewer-description">
+                <div class="tool-art tool-art-viewer">
+                  <img src="/assets/motor-mount-preview-ZVkj_oed.webp" alt="" width="280" height="150" />
+                </div>
+                <div class="tool-body">
+                  <div class="tool-title"><h3 id="file-viewer-name">3D File Viewer</h3><span class="tool-arrow" aria-hidden="true">↗</span></div>
+                  <p id="file-viewer-description">Open STL, OBJ, FBX, PLY, 3MF, GLB and other models. Isolate parts, measure surfaces and check mesh details.</p>
+                  <p>Estimate print material, convert the model or save a PNG of the current view.</p>
+                </div>
+              </a>
+            </article>
+            <article class="tool">
               <a class="tool-link" href="/dxf-viewer/" aria-labelledby="dxf-name" aria-describedby="dxf-description">
                 <div class="tool-art tool-art-dxf">
                   <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyODAiIGhlaWdodD0iMTUwIiB2aWV3Qm94PSIwIDAgMjgwIDE1MCIgZmlsbD0ibm9uZSI+CiAgPGcgc3Ryb2tlPSIjNjA4NDg2IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyI+CiAgICA8cGF0aCBkPSJNMTQwIDE3djEwOE01OSA3MWgxNjIiLz4KICA8L2c+CiAgPGcgc3Ryb2tlPSIjMjQzYjQ2IiBzdHJva2Utd2lkdGg9IjEuNyI+CiAgICA8cmVjdCB4PSI2NyIgeT0iMzEiIHdpZHRoPSIxNDYiIGhlaWdodD0iODAiIHJ4PSIxMCIvPgogICAgPGNpcmNsZSBjeD0iMTQwIiBjeT0iNzEiIHI9IjI1LjUiLz4KICAgIDxjaXJjbGUgY3g9IjgyIiBjeT0iNDYiIHI9IjQuMyIvPgogICAgPGNpcmNsZSBjeD0iMTk4IiBjeT0iNDYiIHI9IjQuMyIvPgogICAgPGNpcmNsZSBjeD0iODIiIGN5PSI5NiIgcj0iNC4zIi8+CiAgICA8Y2lyY2xlIGN4PSIxOTgiIGN5PSI5NiIgcj0iNC4zIi8+CiAgPC9nPgogIDxnIHN0cm9rZT0iI2E1NGYzMyIgc3Ryb2tlLXdpZHRoPSIxIj4KICAgIDxwYXRoIGQ9Ik02NyAxMTN2MjNtMTQ2LTIzdjIzbS0xNDYtNWg1N20zMiAwaDU3bS0xNDEtMy01IDMgNSAzbTEzNi02IDUgMy01IDMiLz4KICA8L2c+CiAgPHRleHQgeD0iMTQwIiB5PSIxMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5MjQ2MjkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAiPjEyMDwvdGV4dD4KPC9zdmc+Cg==" alt="" width="280" height="150" />
@@ -270,7 +283,7 @@
           </details>
           <details>
             <summary>Which files can I open?</summary>
-            <p>Use <a href="/stl-file-editor/">Mesh Editor</a> or <a href="/stl-boolean-operations/">Boolean Operations</a> for closed STL meshes. <a href="/stl-viewer-online/">Model Stand</a> opens STL, OBJ and basic 3MF files. Use <a href="/svg-to-stl/">SVG Extruder</a> for filled SVG paths and <a href="/dxf-viewer/">DXF Viewer</a> for text-based 2D DXF drawings. Workspace opens WebCAD JSON projects. STEP isn’t supported.</p>
+            <p>Use <a href="/3d-file-viewer/">3D File Viewer</a> to inspect STL, OBJ, FBX, PLY, 3MF, GLB and other models. Use <a href="/stl-file-editor/">Mesh Editor</a> or <a href="/stl-boolean-operations/">Boolean Operations</a> for closed STL meshes. <a href="/stl-viewer-online/">Model Stand</a> opens STL, OBJ and basic 3MF files. Use <a href="/svg-to-stl/">SVG Extruder</a> for filled SVG paths and <a href="/dxf-viewer/">DXF Viewer</a> for text-based 2D DXF drawings. Workspace opens WebCAD JSON projects. STEP isn’t supported.</p>
           </details>
           <details>
             <summary>Are my models uploaded anywhere?</summary>
@@ -320,6 +333,7 @@
               <li><a href="/stl-boolean-operations/">Boolean Operations</a></li>
               <li><a href="/dxf-viewer/">DXF Viewer</a></li>
               <li><a href="/stl-viewer-online/">Model Stand</a></li>
+              <li><a href="/3d-file-viewer/">3D File Viewer</a></li>
             </ul>
           </div>
           <div>
