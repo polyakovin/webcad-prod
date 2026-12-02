@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f7f3" />
+    <script src="/assets/theme-init.js"></script>
+    <meta name="description" content="Resize, twist, drill or smooth a closed mesh with the STL file editor. Inspect your changes in 3D, undo edits and download a new STL directly in your browser." />
+    <title>Online STL File Editor for Mesh Edits and Resizing</title>
+    <link rel="canonical" href="https://webcad.dev/stl-file-editor/" />
+    <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
+    <script type="module" crossorigin src="/assets/meshEditor-CsCrZq9P.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/theme-BgjKIqUR.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-navigation-CyM3d0xy.js">
+    <link rel="modulepreload" crossorigin href="/assets/three.module-CBUXPA2N.js">
+    <link rel="modulepreload" crossorigin href="/assets/BufferGeometryUtils-YuYdT87z.js">
+    <link rel="modulepreload" crossorigin href="/assets/history-fwgtebIV.js">
+    <link rel="modulepreload" crossorigin href="/assets/length-units-C-xuzCzK.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-length-unit-BwkE-PkK.js">
+    <link rel="modulepreload" crossorigin href="/assets/mesh-BDvazOnv.js">
+    <link rel="modulepreload" crossorigin href="/assets/STLExporter-pB8dKx7r.js">
+    <link rel="modulepreload" crossorigin href="/assets/stl-DWaV-Jpd.js">
+    <link rel="modulepreload" crossorigin href="/assets/OrbitControls-BABTZCiJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/arrow-down-to-line-DualIlOT.js">
+    <link rel="modulepreload" crossorigin href="/assets/focus-BK7ph2Mv.js">
+    <link rel="modulepreload" crossorigin href="/assets/plus-DOLQAb-2.js">
+    <link rel="stylesheet" crossorigin href="/assets/theme-DtH8wM9M.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-navigation-BEZJFbPt.css">
+    <link rel="stylesheet" crossorigin href="/assets/meshEditor-DGI1FVuD.css">
+    <link rel="stylesheet" crossorigin href="/assets/guide-C8xqT5cH.css">
+  </head>
+  <body>
+    <div id="root" tabindex="-1"></div>
+    <article class="tool-guide" aria-labelledby="tool-guide-title">
+      <div class="tool-guide-inner">
+        <header>
+          <h1 id="tool-guide-title">STL File Editor</h1>
+          <p class="tool-guide-answer">Use the <strong>STL file editor</strong> to resize, twist, drill, smooth or add a cylindrical feature to a mesh in your browser, then save the edited model as STL.</p>
+        </header>
+        <section>
+          <h2>Edit a mesh</h2>
+          <ol>
+            <li>Click “Open STL” to load a file, or work on the sample block already in the view.</li>
+            <li>Choose “Twist”, “Drill”, “Add material”, “Smooth” or “Scale”. For a hole or a raised cylinder, click the surface to place and aim the tool.</li>
+            <li>Use the operation's “Apply” button, then orbit the result. “Undo” and “Redo” let you compare edits in this session.</li>
+            <li>Click “Download STL” before leaving the page.</li>
+          </ol>
+        </section>
+        <figure><img src="/assets/mesh-Crho6bt_.webp" width="1380" height="870" loading="lazy" alt="Sample block after a 45-degree twist around Y, with Twist selected and Undo available."><figcaption>The sample after Apply twist. Its lower end stays in place while the upper end rotates.</figcaption></figure>
+        <section>
+          <h2>Two edits to try</h2>
+          <h3>Twist the sample block</h3>
+          <p>Set “Axis” to Y and “End angle” to 45°. The twist builds up between the two ends. The side triangles turn with the block, so you can see the deformation even on a simple part.</p>
+          <h3>Resize along two axes</h3>
+          <p>Start from an unedited sample. In “Scale”, enter X = 2, Y = 1 and Z = 0.5. The 42 × 56 × 30 sample becomes 84 × 56 × 15 in the same file units. Scaling uses the center of the mesh bounds.</p>
+        </section>
+        <section>
+          <h2>Input, output and limits</h2>
+          <p>The editor opens one closed ASCII or binary STL, up to 25 MiB and 500,000 triangles. It writes a new binary STL in the model's coordinate system. <strong>STL coordinates have no built-in unit.</strong> If a file uses another scale, establish its intended size before entering a diameter, height or smoothing radius.</p>
+          <p>The tool operates on triangle surfaces. It has no feature history from the original CAD project and no tools for rebuilding an open mesh. For retopology or a new mesh built from a scan, try the free desktop <a href="https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/remesh.html">Remesh modifier in Blender</a>.</p>
+        </section>
+        <section>
+          <h2>Frequently asked questions</h2>
+          <h3>Can I edit STL files online without uploading them?</h3>
+          <p>Yes. Your browser reads the file and performs the edit locally.</p>
+          <h3>Can I make a blind hole?</h3>
+          <p>Drill cuts all the way through. A feature that stops inside the part needs a separate cutter mesh in the Boolean tool.</p>
+          <h3>Can I smooth just one corner?</h3>
+          <p>Choose “Selected area” in “Smooth”, pick the surface and enter a radius. The change tapers toward the edge of the selected patch.</p>
+          <h3>How do I make an STL smaller on one axis?</h3>
+          <p>Set that axis's scale factor below 1 and leave the other two at 1. A factor of 0.5 halves that dimension.</p>
+        </section>
+        <section>
+          <h2>See also</h2>
+          <ul>
+            <li><a href="/stl-boolean-operations/">STL Boolean Operations</a>. Join a second mesh or cut its shape out of the one you just edited.</li>
+            <li><a href="/stl-viewer-online/">STL Viewer Online</a>. Inspect the exported part or record it turning.</li>
+            <li><a href="/svg-to-stl/">SVG to STL</a>. Create a mesh from filled artwork before editing it.</li>
+            <li><a href="/3d-text-generator/">3D Text Generator</a>. Generate a lettering mesh from a font.</li>
+          </ul>
+        </section>
+        <section class="tool-guide-cta">
+          <h2>Make a first edit</h2>
+          <p>Try an operation on the sample block or open your own STL.</p>
+          <a class="tool-guide-button" href="#root">Use Mesh Editor</a>
+        </section>
+        <p class="tool-guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+      </div>
+    </article>
+    <a class="feedback-link" href="https://forms.gle/YBpvEnQr4Qfs91aG6" target="_blank" rel="noopener" aria-label="Feedback (opens in a new tab)" title="Feedback"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            <path d="M8 10h.01M12 10h.01M16 10h.01" />
+          </svg></a>
+  </body>
+</html>

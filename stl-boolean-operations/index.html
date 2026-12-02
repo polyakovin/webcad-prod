@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f5f7" />
+    <script src="/assets/theme-init.js"></script>
+    <meta name="description" content="Join two closed meshes or cut a shape from one with STL boolean operations. Move or rotate model B, check the overlap and export the result as a binary STL." />
+    <title>STL Boolean Operations to Join or Cut Two Meshes Online</title>
+    <link rel="canonical" href="https://webcad.dev/stl-boolean-operations/" />
+    <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
+    <script type="module" crossorigin src="/assets/booleanOperations-DUXtMQ_t.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/theme-BgjKIqUR.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-navigation-CyM3d0xy.js">
+    <link rel="modulepreload" crossorigin href="/assets/three.module-CBUXPA2N.js">
+    <link rel="modulepreload" crossorigin href="/assets/OrbitControls-BABTZCiJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/mesh-BDvazOnv.js">
+    <link rel="modulepreload" crossorigin href="/assets/focus-BK7ph2Mv.js">
+    <link rel="modulepreload" crossorigin href="/assets/stl-DWaV-Jpd.js">
+    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-DMisroU7.js">
+    <link rel="modulepreload" crossorigin href="/assets/download-Dh6v3YUk.js">
+    <link rel="modulepreload" crossorigin href="/assets/file-up-CbZBlX_0.js">
+    <link rel="stylesheet" crossorigin href="/assets/theme-DtH8wM9M.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-navigation-BEZJFbPt.css">
+    <link rel="stylesheet" crossorigin href="/assets/booleanOperations-lCoYwJHv.css">
+    <link rel="stylesheet" crossorigin href="/assets/guide-C8xqT5cH.css">
+  </head>
+  <body>
+    <div id="root" tabindex="-1"></div>
+    <article class="tool-guide" aria-labelledby="tool-guide-title">
+      <div class="tool-guide-inner">
+        <header>
+          <h1 id="tool-guide-title">STL Boolean Operations</h1>
+          <p class="tool-guide-answer">Use <strong>STL boolean operations</strong> to join two closed meshes, cut the second out of the first or keep only their overlap, then download the resulting STL.</p>
+        </header>
+        <section>
+          <h2>Place the solids and calculate</h2>
+          <ol>
+            <li>Use “Choose STL” under “Model A” and “Model B”. For a cut, A is the part you want to keep and B is the cutter.</li>
+            <li>Under “Place model B”, enter an “Offset” or “Rotation about center” when the models need to line up. You can see B move in the preview before calculating.</li>
+            <li>Pick “Union”, “Subtract” or “Intersect”, then click “Calculate”.</li>
+            <li>Switch between “Inputs” and “Result” to check the cut or join. Click “Download STL” to save the current result.</li>
+          </ol>
+        </section>
+        <figure><img src="/assets/boolean-BGZrCA03.webp" width="1380" height="870" loading="lazy" alt="Subtract result showing a rectangular plate with a round through-hole and the two source STL thumbnails."><figcaption>The cylinder passes through the plate. Subtract leaves a round hole at the cylinder's location.</figcaption></figure>
+        <section>
+          <h2>What the overlap decides</h2>
+          <h3>Cut a hole in a plate</h3>
+          <p>Load a 40 × 12 × 30 plate as A and a diameter-10 cylinder as B. Point the cylinder along the 12-unit thickness, make it long enough to stick out both sides and place it away from the edges. Subtract leaves the outside dimensions of the plate intact.</p>
+          <h3>Check a collision between two parts</h3>
+          <p>Load the parts in their assembly positions and choose “Intersect”. Overlapping parts produce a mesh of the shared volume. Separated parts leave no volume and there is no STL to download.</p>
+        </section>
+        <section>
+          <h2>What the STL contains</h2>
+          <p>Each source can be ASCII or binary STL and is limited to 25 MiB and 500,000 triangles. The download is a new binary STL in the original coordinate system. <strong>Both source files must use the same scale.</strong> Offsets use the coordinates in the files, and rotations use degrees.</p>
+        </section>
+        <section>
+          <h2>When to use a mesh editor</h2>
+          <p>The operation needs closed, consistently oriented surfaces and takes two operands at a time. It works on meshes. For a desktop workflow that keeps a cutter object and lets you change it after previewing the result, use the free <a href="https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/booleans.html">Boolean modifier in Blender</a>.</p>
+        </section>
+        <section>
+          <h2>Frequently asked questions</h2>
+          <h3>How do I combine two STL files for a 3D print?</h3>
+          <p>Place the parts so they overlap and use “Union”. A union of separated parts can still leave separate shells in the output.</p>
+          <h3>Can I edit STL files to cut one part with another?</h3>
+          <p>Yes. Select “Subtract” to remove B's volume from A. Swap the assigned files if you need the opposite cut.</p>
+          <h3>Does changing B update the downloaded result?</h3>
+          <p>Changing B's placement clears the previous result. Click “Calculate” again for the new position.</p>
+          <h3>Why did a cutter leave no change?</h3>
+          <p>Check the “Inputs” view for real overlap. If the sizes look wrong, check that the two exports used the same scale.</p>
+        </section>
+        <section>
+          <h2>See also</h2>
+          <ul>
+            <li><a href="/stl-file-editor/">STL File Editor</a>. Resize, drill or smooth a single part.</li>
+            <li><a href="/gear-generator/">Gear Generator</a>. Create a gear mesh to use as an operand.</li>
+            <li><a href="/svg-to-stl/">SVG to STL</a>. Build an STL cutter from a filled outline.</li>
+            <li><a href="/3d-text-generator/">3D Text Generator</a>. Make a lettering mesh to join to another part.</li>
+          </ul>
+        </section>
+        <section class="tool-guide-cta">
+          <h2>Bring in two solids</h2>
+          <p>Add one STL per model and check how they overlap before calculating.</p>
+          <a class="tool-guide-button" href="#root">Use Boolean Operations</a>
+        </section>
+        <p class="tool-guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+      </div>
+    </article>
+    <a class="feedback-link" href="https://forms.gle/YBpvEnQr4Qfs91aG6" target="_blank" rel="noopener" aria-label="Feedback (opens in a new tab)" title="Feedback"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            <path d="M8 10h.01M12 10h.01M16 10h.01" />
+          </svg></a>
+  </body>
+</html>
