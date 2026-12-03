@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f8f7f3" />
-    <meta name="description" content="Download the latest 3D File Viewer extension ZIP and install it in Chrome with Developer mode." />
-    <title>Install the 3D File Viewer Chrome Extension · WebCAD</title>
+    <meta name="description" content="Download the 3D File Viewer extension and install it in Chrome, Edge, Brave, or Opera." />
+    <title>Install the 3D File Viewer Browser Extension · WebCAD</title>
     <link rel="canonical" href="https://webcad.dev/install/" />
     <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
     <script src="/assets/theme-init.js"></script>
@@ -13,7 +13,7 @@
     <script type="module" crossorigin src="/assets/site-theme-DAGLClSP.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/theme-DtH8wM9M.css">
     <link rel="stylesheet" crossorigin href="/assets/site-theme-yVJh-qvB.css">
-    <link rel="stylesheet" crossorigin href="/assets/install-CfahJ02e.css">
+    <link rel="stylesheet" crossorigin href="/assets/install-DVZV6Sqt.css">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -32,25 +32,62 @@
     <main id="main" class="container content-section extension-install" tabindex="-1">
       <header class="install-intro">
         <img src="/assets/icon-128-a6RQNg0a.png" alt="" width="56" height="56" />
-        <h1>Install 3D File Viewer for Chrome</h1>
-        <p>Open models from supported 3D previews and download links in WebCAD. You’ll need Chrome 148 or later on a computer.</p>
+        <h1>Install the 3D File Viewer extension</h1>
+        <p>Open models from supported 3D previews and download links in WebCAD. Use Chrome, Edge, Brave, or Opera on a computer with Chromium 148 or later.</p>
         <a class="button button-primary" href="https://github.com/polyakovin/webcad-prod/releases/latest/download/3d-file-viewer-chrome.zip">Download latest ZIP</a>
       </header>
 
-      <section aria-labelledby="install-steps">
-        <h2 id="install-steps">Install in Chrome</h2>
+      <section aria-labelledby="prepare">
+        <h2 id="prepare">Before you install</h2>
+        <p>Unzip the download into a folder you plan to keep. When your browser asks for a folder, select the one that contains <code>manifest.json</code>.</p>
+        <nav class="install-browser-links" aria-label="Installation by browser">
+          <a href="#chrome">Chrome</a>
+          <a href="#edge">Edge</a>
+          <a href="#brave">Brave</a>
+          <a href="#opera">Opera</a>
+        </nav>
+      </section>
+
+      <section aria-labelledby="chrome">
+        <h2 id="chrome">Install in Chrome</h2>
         <ol>
-          <li>Unzip the download into a folder you plan to keep. Chrome loads the extension from that folder.</li>
-          <li>Type <code>chrome://extensions</code> in the address bar and press Enter.</li>
-          <li>Turn on <strong>Developer mode</strong>.</li>
-          <li>Click <strong>Load unpacked</strong> and select the folder that contains <code>manifest.json</code>.</li>
+          <li>Enter <code>chrome://extensions</code> in the address bar.</li>
+          <li>Switch on <strong>Developer mode</strong> at the top right.</li>
+          <li>Choose <strong>Load unpacked</strong> and select the extension folder.</li>
         </ol>
-        <p>After installation, WebCAD opens a <a href="/welcome/#pin">short guide to pinning and using the extension</a>.</p>
+        <p>After installation, <a href="/welcome/#pin">pin the extension to your Chrome toolbar</a>.</p>
+      </section>
+
+      <section aria-labelledby="edge">
+        <h2 id="edge">Install in Microsoft Edge</h2>
+        <ol>
+          <li>Enter <code>edge://extensions</code> in the address bar.</li>
+          <li>Switch on <strong>Developer mode</strong> in the left sidebar. Open the sidebar menu if it’s hidden.</li>
+          <li>Choose <strong>Load unpacked</strong> and select the extension folder.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="brave">
+        <h2 id="brave">Install in Brave</h2>
+        <ol>
+          <li>Enter <code>brave://extensions</code> in the address bar.</li>
+          <li>Switch on <strong>Developer mode</strong> at the top right.</li>
+          <li>Choose <strong>Load unpacked</strong> and select the extension folder.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="opera">
+        <h2 id="opera">Install in Opera</h2>
+        <ol>
+          <li>Enter <code>opera://extensions</code> in the address bar.</li>
+          <li>Switch on <strong>Developer mode</strong>.</li>
+          <li>Choose <strong>Load unpacked</strong> and select the extension folder.</li>
+        </ol>
       </section>
 
       <section aria-labelledby="update-steps">
         <h2 id="update-steps">Update the extension</h2>
-        <p>Download the latest ZIP and replace the files in the same folder. Go to <code>chrome://extensions</code>, click the reload icon on the 3D File Viewer card, then refresh any tabs where you use it.</p>
+        <p>Download the latest ZIP and replace the files in the same folder. Return to your browser’s extensions page and choose <strong>Reload</strong> on the 3D File Viewer card. Then refresh any tabs where you use the extension.</p>
       </section>
 
       <footer>
