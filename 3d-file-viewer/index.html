@@ -6,10 +6,10 @@
     <meta name="theme-color" content="#f8f7f3" />
     <script src="/assets/theme-init.js"></script>
     <title>3D File Viewer · Inspect and Convert 3D Models · WebCAD</title>
-    <meta name="description" content="Open STL, OBJ, FBX, PLY, 3MF, GLB and other 3D models in your browser. Inspect meshes, measure surfaces, estimate printing costs, and convert files or save PNG snapshots." />
+    <meta name="description" content="Open STL, OBJ, FBX, PLY, 3MF, GLB and other 3D models in your browser. Preview G-code layers, measure surfaces, convert meshes, and share hosted models." />
     <link rel="canonical" href="https://webcad.dev/3d-file-viewer/" />
     <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
-    <script type="module" crossorigin src="/assets/fileViewer-BXaboNkj.js"></script>
+    <script type="module" crossorigin src="/assets/fileViewer-DVsuyOcG.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/theme-BgjKIqUR.js">
     <link rel="modulepreload" crossorigin href="/assets/site-navigation-wblwx7zF.js">
     <link rel="modulepreload" crossorigin href="/assets/three.module-4yxkwf7H.js">
@@ -25,7 +25,7 @@
     <link rel="modulepreload" crossorigin href="/assets/download-D9ofg516.js">
     <link rel="stylesheet" crossorigin href="/assets/theme-DtH8wM9M.css">
     <link rel="stylesheet" crossorigin href="/assets/site-navigation-BEZJFbPt.css">
-    <link rel="stylesheet" crossorigin href="/assets/fileViewer-DjZl2sGM.css">
+    <link rel="stylesheet" crossorigin href="/assets/fileViewer-Df6Jup6r.css">
     <link rel="stylesheet" crossorigin href="/assets/guide-C8xqT5cH.css">
   </head>
   <body>
@@ -37,14 +37,20 @@
           <h3>Open a model</h3>
           <p>Open STL, OBJ, FBX, PLY, 3MF, GLB, glTF, DAE, 3DS, AMF, OFF, WRL, or dotBIM. Select an OBJ and its MTL and textures together, or open the folder or ZIP that contains them. For glTF, include any separate buffers and images.</p>
           <p>To open a model from a website, enter its direct file URL. Add related file URLs on separate lines. The file server must allow cross-origin requests.</p>
+          <p>After opening a hosted model, choose <strong>Share</strong> to copy a viewer link or an iframe for your site.</p>
+          <p>Open SolidWorks parts (.sldprt) that contain a supported saved display mesh. Export assemblies or parts without a viewable mesh to 3MF or STL. For a 3D PDF, ask for the original model in a supported format.</p>
           <p>File sets can be up to 100 MiB and 1,024 files after unpacking. A model can contain up to one million triangles and three million vertices. Once the viewer has been cached after an online visit, you can reload it offline and open local models.</p>
         </section>
         <section>
           <h3>Inspect, measure, and export</h3>
-          <p>Drag to orbit, scroll to zoom, or right-drag to pan. Open <strong>Meshes</strong> to hide or isolate a part. Turn on <strong>Measure</strong> and select two points on the model. Set File units for formats such as STL that do not declare a unit.</p>
-          <p>Use <strong>Convert</strong> to export a model or <strong>Snapshot</strong> to save a PNG. The Print panel estimates material use and cost from enclosed volume. Open a G-code toolpath in your slicer to check the generated layers and travel moves.</p>
+          <p>Drag to orbit, scroll to zoom, or right-drag to pan. Adjust rotation speed with <strong>Orbit sensitivity</strong> in Display. Open <strong>Meshes</strong> to hide or isolate a part. To measure a distance, select two points with <strong>Measure</strong> on. Set File units for formats such as STL that have no declared unit.</p>
+          <p>Use <strong>Convert</strong> to export a model or <strong>Snapshot</strong> to save a PNG. The Print panel estimates material use and cost from enclosed volume.</p>
         </section>
-        <p><a href="#root">Return to the viewer</a> · <a href="/stl-file-editor/">Edit an STL mesh</a> · <a href="/stl-viewer-online/">Record a model turntable</a></p>
+        <section>
+          <h3>Preview a print toolpath</h3>
+          <p>Open a text G-code file (.gcode, .gco, or .g). Move the Layer slider to inspect the extrusion at a given height. Turn on <strong>Show travel</strong> to see moves made without extrusion, or turn off <strong>Include earlier layers</strong> to view just the selected layer. For binary G-code, export the text version from your slicer.</p>
+        </section>
+        <p><a href="#root">Return to the viewer</a> · <a href="/stl-file-editor/">Edit an STL mesh</a> · <a href="/stl-viewer-online/">Record a model turntable</a> · <a href="/3d-file-viewer/third-party-notices.txt">Third-party notices</a></p>
       </div>
     </article>
     <a class="feedback-link" href="https://forms.gle/YBpvEnQr4Qfs91aG6" target="_blank" rel="noopener" aria-label="Feedback (opens in a new tab)" title="Feedback"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
