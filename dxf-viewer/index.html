@@ -5,24 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f5f6f8" />
     <script src="/assets/theme-init.js"></script>
-    <meta name="description" content="Open a 2D drawing locally in the DXF Viewer. Inspect contours, hide layers, measure the visible bounds and export the selected outlines as an SVG drawing." />
+    <meta name="description" content="Open a 2D DXF in your browser, hide layers and measure between points. Export visible outlines as SVG or save the current view as PNG." />
     <title>Online DXF Viewer for 2D Drawings and Layer Export</title>
     <link rel="canonical" href="https://webcad.dev/dxf-viewer/" />
     <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
-    <script type="module" crossorigin src="/assets/dxfViewer-DoQJXxjn.js"></script>
+    <script type="module" crossorigin src="/assets/dxfViewer-BBKOHa8t.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/theme-BgjKIqUR.js">
     <link rel="modulepreload" crossorigin href="/assets/site-navigation-wblwx7zF.js">
     <link rel="modulepreload" crossorigin href="/assets/length-units-C-xuzCzK.js">
     <link rel="modulepreload" crossorigin href="/assets/use-length-unit-BYIQIwCI.js">
+    <link rel="modulepreload" crossorigin href="/assets/ruler-D2coT8nd.js">
     <link rel="modulepreload" crossorigin href="/assets/minus-C4n7KkCS.js">
     <link rel="modulepreload" crossorigin href="/assets/focus-B-WQ8CL4.js">
     <link rel="modulepreload" crossorigin href="/assets/plus-DnLhPcFZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/camera-qs2nMSjW.js">
     <link rel="modulepreload" crossorigin href="/assets/download-D9ofg516.js">
     <link rel="modulepreload" crossorigin href="/assets/file-up-gwhwXIeS.js">
-    <link rel="modulepreload" crossorigin href="/assets/ruler-D2coT8nd.js">
     <link rel="stylesheet" crossorigin href="/assets/theme-DtH8wM9M.css">
     <link rel="stylesheet" crossorigin href="/assets/site-navigation-BEZJFbPt.css">
-    <link rel="stylesheet" crossorigin href="/assets/dxfViewer-CMK4K6xP.css">
+    <link rel="stylesheet" crossorigin href="/assets/dxfViewer-BlE5InV2.css">
     <link rel="stylesheet" crossorigin href="/assets/guide-C8xqT5cH.css">
   </head>
   <body>
@@ -31,15 +32,16 @@
       <div class="tool-guide-inner">
         <header>
           <h1 id="tool-guide-title">DXF Viewer</h1>
-          <p class="tool-guide-answer">Open an ASCII drawing in the <strong>DXF Viewer</strong> to inspect 2D outlines, see the dimensions of visible layers and export those layers as SVG.</p>
+          <p class="tool-guide-answer">Open an ASCII DXF to inspect layers, measure between points and save the drawing as an SVG or the current view as a PNG.</p>
         </header>
         <section>
           <h2>Isolate the geometry you need</h2>
           <ol>
             <li>Click “Open DXF” or drop an ASCII DXF on the viewer. Use “Load sample drawing” to return to the mounting plate.</li>
             <li>Pan by dragging and zoom with the wheel. Use “Fit drawing” to frame the visible outlines.</li>
-            <li>Toggle layers in “Layers”. Check “Visible size” after hiding construction geometry or isolating a set of holes.</li>
-            <li>Click “Export SVG” to save the visible supported geometry.</li>
+            <li>Toggle layers in “Layers”. The view stays in place. Use “Fit drawing” to frame the layers still visible.</li>
+            <li>Click “Measure” and pick two points to see the distance and X and Y offsets. Zoom in before picking points for a closer reading.</li>
+            <li>Click “Export SVG” for the visible outlines or “Export PNG” for an image of the current view.</li>
           </ol>
         </section>
         <figure><img src="/assets/dxf-vL2qMo7X.webp" width="1380" height="870" loading="lazy" alt="Mounting plate DXF with its outer outline, circular cutouts, centerlines and their layer controls."><figcaption>The sample mounting plate has Outline, Cutouts and Centerlines layers. Its visible size is 120 × 66 mm.</figcaption></figure>
@@ -63,16 +65,16 @@
         </section>
         <section>
           <h2>Which DXF files open?</h2>
-          <p>The viewer reads ASCII DXF up to 5 MiB. It draws supported planar lines, circles, arcs and 2D polylines from model space. <strong>Check the skipped-entity message</strong> before relying on a partial preview. For editing layers, text and dimensions in a drawing, see the free 2D CAD editor <a href="https://dokuwiki.librecad.org/doku.php/start">LibreCAD</a>.</p>
+          <p>The viewer reads ASCII DXF up to 5 MiB. It draws planar lines, circles, arcs, ellipses and 2D polylines from model space. When the viewer reports a partial drawing, expand the message to see which entities it skipped and why. For editing layers, text and dimensions, see <a href="https://dokuwiki.librecad.org/doku.php/start">LibreCAD</a>.</p>
         </section>
         <section>
           <h2>Frequently asked questions</h2>
           <h3>Can I open a DXF file online without uploading it?</h3>
           <p>Yes. The viewer parses the file locally in your browser.</p>
-          <h3>Can I open a DWF or binary DXF?</h3>
-          <p>This viewer accepts text-based DXF. DWF is a different format, and binary DXF is outside the import support.</p>
+          <h3>Can I open a DWG or binary DXF?</h3>
+          <p>Export the drawing as ASCII DXF in your CAD editor, then open it here.</p>
           <h3>Does zoom change the exported SVG?</h3>
-          <p>No. The export uses the bounds of the visible geometry, independent of camera zoom or pan.</p>
+          <p>The SVG uses the bounds of the visible geometry. Export PNG to capture your current zoom and position with the layer colors.</p>
           <h3>What if the DXF has no units?</h3>
           <p>The readout uses drawing units. Check a known dimension in the receiving application before using the SVG at a physical size.</p>
         </section>
@@ -90,7 +92,7 @@
           <p>Use the sample plate or load an ASCII DXF to check its layers.</p>
           <a class="tool-guide-button" href="#root">Use DXF Viewer</a>
         </section>
-        <p class="tool-guide-updated">Updated <time datetime="2026-12-02">02.12.2026</time></p>
+        <p class="tool-guide-updated">Updated <time datetime="2026-12-03">03.12.2026</time></p>
       </div>
     </article>
     <a class="feedback-link" href="https://forms.gle/YBpvEnQr4Qfs91aG6" target="_blank" rel="noopener" aria-label="Feedback (opens in a new tab)" title="Feedback"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
