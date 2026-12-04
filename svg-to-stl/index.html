@@ -9,25 +9,247 @@
     <title>Convert SVG to STL Online for 3D Printing and Modeling</title>
     <link rel="canonical" href="https://webcad.dev/svg-to-stl/" />
     <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
-    <script type="module" crossorigin src="/assets/svgExtruder-DaeGh-SV.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/theme-BZn6B0Sk.js">
-    <link rel="modulepreload" crossorigin href="/assets/site-navigation-CcguhRC9.js">
-    <link rel="modulepreload" crossorigin href="/assets/use-length-unit-Bv1B75IC.js">
+    <script type="module" crossorigin src="/assets/svgExtruder-CvY7S9_E.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/theme-CUulYVRs.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-navigation-IKDM-zmy.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-length-unit-CKruKfDO.js">
     <link rel="modulepreload" crossorigin href="/assets/viewer-source-7-ADgUih.js">
     <link rel="modulepreload" crossorigin href="/assets/STLExporter-CV40ogCs.js">
-    <link rel="modulepreload" crossorigin href="/assets/clipper-Dm3eBz0T.js">
+    <link rel="modulepreload" crossorigin href="/assets/clipper-C62u9mll.js">
     <link rel="modulepreload" crossorigin href="/assets/SVGLoader-BMsPILZT.js">
-    <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-Do6KRLd_.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-DAl7kguL.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-k8So0Ub-.js">
-    <link rel="modulepreload" crossorigin href="/assets/focus-hjc7LU3q.js">
-    <link rel="modulepreload" crossorigin href="/assets/file-up-BDy3_PpE.js">
-    <link rel="modulepreload" crossorigin href="/assets/arrow-down-to-line-BPKZufCR.js">
-    <link rel="stylesheet" crossorigin href="/assets/theme-DtH8wM9M.css">
-    <link rel="stylesheet" crossorigin href="/assets/site-navigation-BEZJFbPt.css">
+    <link rel="modulepreload" crossorigin href="/assets/focus-0loSP8a4.js">
+    <link rel="modulepreload" crossorigin href="/assets/file-up-C2_VOPDi.js">
+    <link rel="modulepreload" crossorigin href="/assets/arrow-down-to-line-DPDgfHok.js">
+    <link rel="stylesheet" crossorigin href="/assets/theme-DBXUhGCP.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-navigation-DzmCXe1w.css">
     <link rel="stylesheet" crossorigin href="/assets/svgExtruder-D4dUypRX.css">
     <link rel="stylesheet" crossorigin href="/assets/guide-C8xqT5cH.css">
+    <style>:root {
+  --site-navigation-height: 42px;
+}
+
+html[data-tool-loading] body:has(> #root) {
+  margin: 0;
+}
+
+html[data-tool-loading] #root, #root:not(:empty) {
+  min-height: 100dvh;
+}
+
+html[data-tool-loading] #root:empty::before {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  height: var(--site-navigation-height);
+  border-bottom: 1px solid var(--theme-border, #e8eaed);
+  background: var(--theme-surface, #fff);
+}
+
+html[data-tool-loading] #root:empty::after {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  height: calc(100dvh - var(--site-navigation-height));
+  background-color: var(--theme-stage, #edf0f3);
+}
+
+html[data-tool-loading="workspace"] #root:empty::after {
+  border-left: 244px solid var(--theme-surface, #fff);
+}
+
+@media (max-width: 900px) {
+  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 224px; }
+}
+
+@media (max-width: 700px) {
+  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 46px; }
+}
+
+@media (min-width: 1600px) {
+  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 268px; }
+}
+
+@media (min-width: 961px) {
+  html[data-tool-loading="panels"] #root:empty::after {
+    border-right: min(330px, 30vw) solid var(--theme-surface, #fff);
+  }
+
+  html[data-tool-loading="gear"] #root:empty::after {
+    border-right: clamp(440px, 43vw, 620px) solid var(--theme-surface, #fff);
+  }
+
+  html[data-tool-loading="split"] #root:empty::after {
+    background-image: linear-gradient(90deg, transparent calc(50% - 8px), var(--theme-surface, #fff) calc(50% - 8px) calc(50% + 8px), transparent calc(50% + 8px));
+  }
+}
+
+html[data-tool-loading="embedded"] #root:empty::before {
+  display: none;
+}
+
+html[data-tool-loading="embedded"] #root:empty::after {
+  height: 100dvh;
+}
+
+#site-navigation {
+  min-height: var(--site-navigation-height);
+}
+
+.site-loading {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 20px;
+  border: 0;
+  background: transparent;
+  color: var(--theme-text, #313a47);
+  font: 600 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  touch-action: none;
+  cursor: wait;
+}
+
+.site-loading[open] {
+  display: grid;
+  place-items: center;
+  animation: site-loading-appear 0s 120ms both;
+}
+
+.site-loading::backdrop {
+  background: var(--theme-backdrop, #eef2f6a6);
+  backdrop-filter: blur(5px);
+  animation: site-loading-appear 0s 120ms both;
+}
+
+.site-loading-panel {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 20px 28px;
+  border: 1px solid var(--theme-border, #dce0e5);
+  border-radius: 12px;
+  background: var(--theme-surface, #fff);
+  box-shadow: 0 8px 30px #10182820;
+  text-align: center;
+}
+
+.site-loading-panel p {
+  margin: 0;
+}
+
+.site-loading-panel button {
+  padding: 5px 12px;
+  border: 1px solid var(--theme-border-strong, #d3d8df);
+  border-radius: 6px;
+  background: var(--theme-surface, #fff);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.site-loading-panel button:focus-visible {
+  outline: 2px solid var(--theme-accent, #ad512b);
+  outline-offset: 2px;
+}
+
+.site-loading-spinner {
+  box-sizing: border-box;
+  width: 30px;
+  height: 30px;
+  border: 3px solid var(--theme-border-strong, #d3d8df);
+  border-top-color: var(--theme-accent, #ad512b);
+  border-radius: 50%;
+  animation: site-loading-spin 850ms linear infinite;
+}
+
+.site-loading[data-failed] {
+  cursor: auto;
+}
+
+.site-loading[data-failed] .site-loading-spinner {
+  display: none;
+}
+
+@keyframes site-loading-appear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes site-loading-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loading-spinner { animation: none; }
+}
+</style>
   </head>
   <body>
+    <dialog id="site-loading" class="site-loading" aria-labelledby="site-loading-message" data-tool-layout="single"><div class="site-loading-panel">
+            <span class="site-loading-spinner" aria-hidden="true"></span>
+            <p id="site-loading-message" role="status">Loading page…</p>
+            <button type="button" data-loading-cancel hidden>Cancel</button>
+            <button type="button" data-loading-reload hidden>Reload</button>
+          </div></dialog>
+    <script>(() => {
+  const dialog = document.getElementById("site-loading");
+  if (typeof dialog?.showModal !== "function") return;
+
+  const layout = dialog.dataset.toolLayout;
+  const embedded = layout === "viewer"
+    && (new URLSearchParams(location.search).get("embed") === "1"
+      || new URLSearchParams(location.hash.slice(1)).get("embed") === "1");
+  if (layout) document.documentElement.dataset.toolLoading = embedded ? "embedded" : layout;
+
+  dialog.dataset.starting = "";
+  dialog.showModal();
+
+  const cancel = dialog.querySelector("[data-loading-cancel]");
+  const reload = dialog.querySelector("[data-loading-reload]");
+  dialog.addEventListener("cancel", (event) => {
+    event.preventDefault();
+    if (!cancel.hidden) cancel.click();
+  });
+  dialog.addEventListener("keydown", (event) => event.stopPropagation());
+  dialog.addEventListener("keyup", (event) => event.stopPropagation());
+  dialog.addEventListener("wheel", (event) => event.preventDefault(), { passive: false });
+  reload.addEventListener("click", () => location.reload());
+
+  function finish() {
+    delete dialog.dataset.starting;
+    delete document.documentElement.dataset.toolLoading;
+    window.removeEventListener("error", fail, true);
+    window.removeEventListener("vite:preloadError", fail);
+    if (!dialog.hasAttribute("data-operation") && !dialog.hasAttribute("data-failed")) dialog.close();
+  }
+
+  function fail(event) {
+    if (event.type === "error" && !(event instanceof ErrorEvent)
+      && !(event.target instanceof HTMLScriptElement && event.target.type === "module")) return;
+    dialog.dataset.failed = "";
+    dialog.querySelector("#site-loading-message").textContent = "This tool couldn’t load.";
+    cancel.hidden = true;
+    reload.hidden = false;
+    reload.focus();
+    finish();
+  }
+
+  if (layout) {
+    dialog.addEventListener("webcad:page-ready", finish, { once: true });
+    window.addEventListener("error", fail, true);
+    window.addEventListener("vite:preloadError", fail);
+  } else {
+    document.addEventListener("DOMContentLoaded", finish, { once: true });
+  }
+})();
+</script>
+
     <div id="root" tabindex="-1"></div>
     <article class="tool-guide" aria-labelledby="tool-guide-title">
       <div class="tool-guide-inner">

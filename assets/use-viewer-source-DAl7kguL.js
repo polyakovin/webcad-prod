@@ -1,0 +1,1 @@
+import{r as o}from"./site-navigation-IKDM-zmy.js";import{r as n}from"./viewer-source-7-ADgUih.js";function a(r,e){const t=!!e,u=o.useEffectEvent(()=>{if(!e)throw new Error("The current model is unavailable.");return e()});o.useLayoutEffect(()=>{if(t&&r.current)return n(r.current,()=>u())},[t,r])}export{a as u};
