@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow-up-right" viewBox="0 0 16 16">
+    <path d="m4 12 8-8M5 4h7v7" vector-effect="non-scaling-stroke"/>
+  </symbol>
+</svg>

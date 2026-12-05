@@ -9,17 +9,16 @@
   <title>STL Viewer Online for OBJ, 3MF and Turntable Video</title>
   <link rel="canonical" href="https://webcad.dev/stl-viewer-online/" />
   <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg">
-  <script type="module" crossorigin src="/assets/modelStand-CX-1eGR4.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/theme-d2RSLtnu.js">
-  <link rel="modulepreload" crossorigin href="/assets/site-navigation-MFYgxYUr.js">
+  <script type="module" crossorigin src="/assets/modelStand-CK3MSD1L.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/site-navigation-CKWbFvBd.js">
+  <link rel="modulepreload" crossorigin href="/assets/react-ChpPWNnQ.js">
   <link rel="modulepreload" crossorigin href="/assets/three.module--BIIszN3.js">
   <link rel="modulepreload" crossorigin href="/assets/STLExporter-BYFRJw69.js">
   <link rel="modulepreload" crossorigin href="/assets/viewer-source-7-ADgUih.js">
   <link rel="modulepreload" crossorigin href="/assets/STLLoader-JV9vnGPd.js">
   <link rel="modulepreload" crossorigin href="/assets/video-format-Dx1rsXCk.js">
-  <link rel="stylesheet" crossorigin href="/assets/theme-DotueGgg.css">
-  <link rel="stylesheet" crossorigin href="/assets/site-navigation-DzmCXe1w.css">
-  <link rel="stylesheet" crossorigin href="/assets/modelStand-BJVYkpqK.css">
+  <link rel="stylesheet" crossorigin href="/assets/site-navigation-Bdciqn5U.css">
+  <link rel="stylesheet" crossorigin href="/assets/modelStand-5-mslSKO.css">
   <link rel="stylesheet" crossorigin href="/assets/guide-C8xqT5cH.css">
   <style>:root {
   --site-navigation-height: 42px;
@@ -252,7 +251,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <div id="canvas-host"><div id="watermark" class="watermark" aria-hidden="true" hidden><span>WEBCAD.DEV</span></div></div>
         <div class="view-label"><span class="eyebrow">MODEL PRESENTATION</span><p id="view-title">Spiral vase</p><span id="model-kind" class="small-label">Demo model</span></div>
         <div class="projection-badge"><strong id="projection-name">ISO</strong><span>Orthographic</span></div>
-        <div class="drop-overlay" id="drop-overlay" hidden><div class="drop-symbol">↓</div><strong>Drop your model here</strong><span>STL · OBJ · 3MF</span></div>
+        <div class="drop-overlay" id="drop-overlay" hidden><svg class="site-arrow arrow-icon arrow-icon-down drop-symbol" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg><strong>Drop your model here</strong><span>STL · OBJ · 3MF</span></div>
         <div class="viewer-error" id="viewer-error" role="alert" hidden></div>
         <div class="view-footer">
           <div class="axes" id="axes" aria-label="Current view axes"><svg viewBox="0 0 86 78" aria-hidden="true"><path id="axis-z" class="axis-z" d="M43 47V10"/><path id="axis-x" class="axis-x" d="m43 47 30 17"/><path id="axis-y" class="axis-y" d="M43 47 13 64"/><circle cx="43" cy="47" r="3"/><text id="axis-z-label" x="39" y="9">Z</text><text id="axis-x-label" x="76" y="73">X</text><text id="axis-y-label" x="3" y="73">Y</text></svg></div>
@@ -263,7 +262,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
       <aside class="controls" aria-label="Presentation settings">
         <section class="control-section file-section">
           <div class="section-heading"><p>Model</p><span class="section-number">01</span></div>
-          <button class="upload-button" id="upload-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg><strong>Open model</strong><span>or drop it here</span><span class="file-types">STL · OBJ · 3MF <span>up to 500 MiB</span></span></button>
+          <button class="upload-button" id="upload-button"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg><strong>Open model</strong><span>or drop it here</span><span class="file-types">STL · OBJ · 3MF <span>up to 500 MiB</span></span></button>
           <input type="file" id="file-input" accept=".stl,.obj,.3mf" hidden>
           <p class="local-label">Files stay on your device</p>
           <p class="error-message" id="file-error" role="alert" hidden></p>
@@ -288,7 +287,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <div class="readout"><label for="speed">Speed around Z</label><div><output id="speed-value" for="speed">12</output><span>°/s</span></div></div>
           <input class="range" id="speed" type="range" min="0" max="60" step="1" value="12" aria-label="Rotation speed around Z">
           <div class="range-labels"><span>0°</span><span>30°</span><span>60°</span></div>
-          <div class="rotation-actions"><button class="pause-button" id="pause-button" aria-pressed="false"><svg id="pause-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4v12M13 4v12"/></svg><span id="pause-label">Pause</span></button><button class="icon-button" id="reverse-button" aria-label="Reverse rotation" aria-pressed="false" title="Reverse direction"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 0 1 14-3l3 3M21 3v6h-6M20 15A8 8 0 0 1 6 18l-3-3M3 21v-6h6"/></svg></button></div>
+          <div class="rotation-actions"><button class="pause-button" id="pause-button" aria-pressed="false"><svg id="pause-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4v12M13 4v12"/></svg><span id="pause-label">Pause</span></button><button class="icon-button" id="reverse-button" aria-label="Reverse rotation" aria-pressed="false" title="Reverse direction"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 0 1 14-3l3 3M21 3v6h-6M20 15A8 8 0 0 1 6 18l-3-3M3 21v-6h6"/></svg></button></div>
           <div class="rotation-status" id="rotation-status" role="status">Full rotation in 30 s</div>
         </section>
         <section class="control-section zoom-section">
