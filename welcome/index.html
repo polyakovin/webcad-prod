@@ -9,13 +9,13 @@
     <link rel="canonical" href="https://webcad.dev/welcome/" />
     <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
     <script src="/assets/theme-init.js"></script>
-    <script type="module" crossorigin src="/assets/welcome-CyjGdGh3.js"></script>
+    <script type="module" crossorigin src="/assets/welcome-CzsPmRND.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/theme-CUulYVRs.js">
     <link rel="modulepreload" crossorigin href="/assets/site-theme-CC_yLYEY.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
     <link rel="stylesheet" crossorigin href="/assets/theme-DBXUhGCP.css">
     <link rel="stylesheet" crossorigin href="/assets/site-theme-yVJh-qvB.css">
-    <link rel="stylesheet" crossorigin href="/assets/welcome-B3-_Ytc1.css">
+    <link rel="stylesheet" crossorigin href="/assets/welcome-wW1qi68S.css">
     <style>:root {
   --site-navigation-height: 42px;
 }
@@ -292,10 +292,10 @@ html[data-tool-loading="embedded"] #root:empty::after {
       </section>
 
       <section class="welcome-guide" id="usage" tabindex="-1" aria-labelledby="usage-title">
-        <div class="welcome-usage-heading">
-          <h1 id="usage-title">Open a 3D model</h1>
-          <a class="welcome-switch" href="#pin">Show how to pin it</a>
-        </div>
+        <h1 id="usage-title">
+          <span class="welcome-preview-title">3D File Viewer for Chrome</span>
+          <span class="welcome-installed-title">3D File Viewer is installed</span>
+        </h1>
         <div class="benchy-demo">
           <figure class="benchy-figure">
             <div class="benchy-stage" id="benchy-preview">
@@ -321,10 +321,14 @@ html[data-tool-loading="embedded"] #root:empty::after {
               <h3>Use the button</h3>
               <p>Click <strong>Open in 3D Viewer</strong> at the bottom of the preview.</p>
             </div>
-            <div class="benchy-method">
-              <h3>Use Chrome’s context menu</h3>
-              <p>With the extension installed, right-click the model and choose <strong>Open in 3D Viewer</strong>.</p>
-            </div>
+            <section class="benchy-method benchy-context-guide" aria-labelledby="benchy-context-title">
+              <h3 id="benchy-context-title">Use Chrome’s context menu</h3>
+              <p class="benchy-context-prerequisite">Requires the Chrome extension.</p>
+              <ol class="welcome-steps" role="list">
+                <li>Right-click the 3DBenchy model.</li>
+                <li>Choose <strong>Open in 3D Viewer</strong>. The model opens in a new tab.</li>
+              </ol>
+            </section>
           </div>
         </div>
         <div class="welcome-guide welcome-toolbar-guide">
@@ -371,6 +375,9 @@ html[data-tool-loading="embedded"] #root:empty::after {
             </div>
           </div>
         </div>
+        <footer class="welcome-guide-footer">
+          <a class="welcome-switch" href="#pin">Show how to pin it</a>
+        </footer>
       </section>
     </main>
   </body>
