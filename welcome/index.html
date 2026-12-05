@@ -4,17 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f8f7f3" />
-    <meta name="description" content="Pin the 3D File Viewer Chrome extension and open models in WebCAD from the toolbar or a supported web page." />
+    <meta name="description" content="Pin the 3D File Viewer Chrome extension and try opening 3DBenchy from its preview or Chrome’s context menu." />
     <title>3D File Viewer for Chrome · WebCAD</title>
     <link rel="canonical" href="https://webcad.dev/welcome/" />
     <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
     <script src="/assets/theme-init.js"></script>
-    <script type="module" crossorigin src="/assets/welcome-58v7LuyY.js"></script>
+    <script type="module" crossorigin src="/assets/welcome-CKwBadCP.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/theme-CUulYVRs.js">
     <link rel="modulepreload" crossorigin href="/assets/site-theme-CC_yLYEY.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
     <link rel="stylesheet" crossorigin href="/assets/theme-DBXUhGCP.css">
     <link rel="stylesheet" crossorigin href="/assets/site-theme-yVJh-qvB.css">
-    <link rel="stylesheet" crossorigin href="/assets/welcome-Bs0aDbeo.css">
+    <link rel="stylesheet" crossorigin href="/assets/welcome-C-g2JLMl.css">
     <style>:root {
   --site-navigation-height: 42px;
 }
@@ -291,61 +292,92 @@ html[data-tool-loading="embedded"] #root:empty::after {
       </section>
 
       <section class="welcome-guide" id="usage" tabindex="-1" aria-labelledby="usage-title">
-        <div class="welcome-copy">
+        <div class="welcome-usage-heading">
           <h1 id="usage-title">Open a 3D model</h1>
+          <a class="welcome-switch" href="#pin">Show how to pin it</a>
+        </div>
+        <div class="benchy-demo">
+          <figure class="benchy-figure">
+            <div class="benchy-stage" id="benchy-preview">
+              <p class="benchy-status" role="status"></p>
+              <noscript><p class="benchy-no-script">Enable JavaScript to rotate 3DBenchy.</p></noscript>
+              <div class="benchy-button-tip" aria-hidden="true">
+                <span class="diagram-callout">Click</span>
+              </div>
+              <span class="benchy-context-tip" aria-hidden="true">
+                Right-click
+                <span class="diagram-callout"></span>
+              </span>
+              <a class="benchy-open" id="benchy-open" href="/3d-file-viewer/?model=https%3A%2F%2Fwebcad.dev%2Fwelcome%2F3DBenchy.stl" target="_blank" rel="noopener">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAEoklEQVRYhe2XfUxVZRzHP89zzuXycrkivtyLmKIiKgxElq0pKozKwgxymm/DWq/LpM2VzVY5ci03X7JcK3PT5ZyrVtLS0JbWwFc0Jyg5AVGQEC7Ji8AVuMg9T38UTPRyuQj+1/evs/N8z+/7efb8znnOI7hLWSDNsWOG3H2/vwpq82t9s6zM1ZdPdF1sjbWNd5v0bQKRpAwjaKAAQmAopVa8XVizt0+ArbG28YZuOi81LTAqKUUG22wDCr9xuYTyM/lIKZRhGBneIHQAt0nfpkktcOn2XdIWNXlA4QAXftrHtbNnsIZYRPPNlj2b48PoDUJmgRSIpKjkxwYlvEtCClIXpBASOkRIoe3ZMs2+wiNA6DT7MGUYQdYw+6CFd8lsNvFkejIhw6xCoH/tCUK63EoACCHurfAgIOLDX+gBcD9FnXV17H8nk+9eWUJp7uF7xnX/AJShMAzVDTE3bQ7WoRYhJLs2Tw3PuC+A2652crdt5MgHq0iZMYbFixJx/XGQH1auoLa0uNtnnxKDQvFnQXE3hL+/maeeTcYaEiykxu4uCLEpzjZSSK320edfZOZLr3tOVoqiA9mU/Pw9sxKjsYWF9gS73cmJo0XcNPx5fO2HBIUO58ze3Rzf8QVKGR5LCoHRMsQvSO9r1tcLz3Hiq0+IiRzBwkWJHj0mk05SyjScLW38vi6TwIgY5mSuIXJWEo5LF+l0tffwlx3Pozz/pAxqaLP2CtBYVUnulo8YYVEsTH8EKfteLUtwAPPTZlJzvY7slRlEzk0jYdEyuKvBW27UUp5/EuilB+orrnJobSapKVNInD3Vp/A7FRY+nOeWzMa4fIqcDVlevR4ru5xO/FqayD90ihpHY7/CATo6Ojmce4Fvc07jrPf+vPceaGikJOcYVx+yEzcjlmBLgFe7UorCogqyD56m8abTJ9g+m1AIRWdVDef21RI4MYL46dGYTNo9vtIr1WTnnKaqut6nYJ8BuuU2aC2+yonyKkJjJhI7dQJCCG7UNbH/17MUXCjvV3D/Af6TcHXQeO4ieVcqqTcFcDT/Em7D87v+QAC6QZpaKKysHFA43OdeMJj6H8AjgNQ12m67B1zcpEk0k/c28whgnxxDwqo1lLVLml2d/Q6WQhAxyk7y06nMf3+9V2+veDGpzzDliXmc2rWdkpwfCfdT+Ot9r5htWAjjo6JIfXcdQ8NH9w3rdVDXmPnqGyzbk017ZDzlzR24lWdvcIA/8XHRZHy8keWf7/ApHEA3a0J1qH+/473J32olbcMWGq5V8Mv69+Dvvxhl8QPArEsmRIzl4fQFTF+8HOHDztmVZdaE0hsKHPXBCaNvNVfX9HkaCh0bwbKdeyk7lsfRTzdit41kUlIKSa+tQjebfZoxQNP1aoSQzoaC6noBsCUh/ICU2rylX+4UtknRPhVRhkFHaytmi8XnYABH8UW+WfmyoTo7D7xVWJ0uADbF2cZJXT8vpWaZOCdFWO2Df0YAaHY4KM37zVCG+5Y03HGrCx0V3f9Km+Js44SmfyYQyUoZ/ZuWjxJCOpUyjmgYq1cXOirgjtNxl7IG6XjuSa6iyqYs6LF7/QPZfaIDoWvU8QAAAABJRU5ErkJggg==" width="22" height="22" alt="" />
+                Open in 3D Viewer
+              </a>
+            </div>
+            <figcaption class="benchy-caption">
+              <a href="https://www.3dbenchy.com/about/" target="_blank" rel="noopener">3DBenchy by Creative Tools</a>
+              <span class="benchy-drag-hint">Drag to rotate</span>
+            </figcaption>
+          </figure>
+          <div class="benchy-instructions">
+            <h2>Try it with 3DBenchy</h2>
+            <div class="benchy-method">
+              <h3>Use the button</h3>
+              <p>Click <strong>Open in 3D Viewer</strong> at the bottom of the preview.</p>
+            </div>
+            <div class="benchy-method">
+              <h3>Use Chrome’s context menu</h3>
+              <p>With the extension installed, right-click the model and choose <strong>Open in 3D Viewer</strong>.</p>
+              <div class="benchy-menu" aria-hidden="true">
+                <div class="benchy-menu-item">
+                  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAEoklEQVRYhe2XfUxVZRzHP89zzuXycrkivtyLmKIiKgxElq0pKozKwgxymm/DWq/LpM2VzVY5ci03X7JcK3PT5ZyrVtLS0JbWwFc0Jyg5AVGQEC7Ji8AVuMg9T38UTPRyuQj+1/evs/N8z+/7efb8znnOI7hLWSDNsWOG3H2/vwpq82t9s6zM1ZdPdF1sjbWNd5v0bQKRpAwjaKAAQmAopVa8XVizt0+ArbG28YZuOi81LTAqKUUG22wDCr9xuYTyM/lIKZRhGBneIHQAt0nfpkktcOn2XdIWNXlA4QAXftrHtbNnsIZYRPPNlj2b48PoDUJmgRSIpKjkxwYlvEtCClIXpBASOkRIoe3ZMs2+wiNA6DT7MGUYQdYw+6CFd8lsNvFkejIhw6xCoH/tCUK63EoACCHurfAgIOLDX+gBcD9FnXV17H8nk+9eWUJp7uF7xnX/AJShMAzVDTE3bQ7WoRYhJLs2Tw3PuC+A2652crdt5MgHq0iZMYbFixJx/XGQH1auoLa0uNtnnxKDQvFnQXE3hL+/maeeTcYaEiykxu4uCLEpzjZSSK320edfZOZLr3tOVoqiA9mU/Pw9sxKjsYWF9gS73cmJo0XcNPx5fO2HBIUO58ze3Rzf8QVKGR5LCoHRMsQvSO9r1tcLz3Hiq0+IiRzBwkWJHj0mk05SyjScLW38vi6TwIgY5mSuIXJWEo5LF+l0tffwlx3Pozz/pAxqaLP2CtBYVUnulo8YYVEsTH8EKfteLUtwAPPTZlJzvY7slRlEzk0jYdEyuKvBW27UUp5/EuilB+orrnJobSapKVNInD3Vp/A7FRY+nOeWzMa4fIqcDVlevR4ru5xO/FqayD90ihpHY7/CATo6Ojmce4Fvc07jrPf+vPceaGikJOcYVx+yEzcjlmBLgFe7UorCogqyD56m8abTJ9g+m1AIRWdVDef21RI4MYL46dGYTNo9vtIr1WTnnKaqut6nYJ8BuuU2aC2+yonyKkJjJhI7dQJCCG7UNbH/17MUXCjvV3D/Af6TcHXQeO4ieVcqqTcFcDT/Em7D87v+QAC6QZpaKKysHFA43OdeMJj6H8AjgNQ12m67B1zcpEk0k/c28whgnxxDwqo1lLVLml2d/Q6WQhAxyk7y06nMf3+9V2+veDGpzzDliXmc2rWdkpwfCfdT+Ot9r5htWAjjo6JIfXcdQ8NH9w3rdVDXmPnqGyzbk017ZDzlzR24lWdvcIA/8XHRZHy8keWf7/ApHEA3a0J1qH+/473J32olbcMWGq5V8Mv69+Dvvxhl8QPArEsmRIzl4fQFTF+8HOHDztmVZdaE0hsKHPXBCaNvNVfX9HkaCh0bwbKdeyk7lsfRTzdit41kUlIKSa+tQjebfZoxQNP1aoSQzoaC6noBsCUh/ICU2rylX+4UtknRPhVRhkFHaytmi8XnYABH8UW+WfmyoTo7D7xVWJ0uADbF2cZJXT8vpWaZOCdFWO2Df0YAaHY4KM37zVCG+5Y03HGrCx0V3f9Km+Js44SmfyYQyUoZ/ZuWjxJCOpUyjmgYq1cXOirgjtNxl7IG6XjuSa6iyqYs6LF7/QPZfaIDoWvU8QAAAABJRU5ErkJggg==" width="18" height="18" alt="" />
+                  Open in 3D Viewer
+                  <span class="diagram-callout"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="welcome-guide welcome-toolbar-guide">
           <div class="welcome-instructions">
-            <h2>From your computer or a link</h2>
+            <h2>Open a file from your computer or a link</h2>
             <ol class="welcome-steps" role="list">
               <li>Click the <strong>3D File Viewer</strong> icon to the right of Chrome’s address bar. The viewer opens in a new tab.</li>
               <li>Click <strong>Open files</strong> to choose a file, or click <strong>Open URL</strong> if you have a download link.</li>
               <li>If you chose <strong>Open URL</strong>, paste your link and click <strong>Open links</strong>.</li>
             </ol>
-            <h2>From a website</h2>
-            <p>Click <strong>Open in 3D Viewer</strong> beside a supported model or export. You can also right-click a supported 3D preview and choose the same command.</p>
-          </div>
-          <div class="welcome-actions">
             <a class="button button-primary" href="/3d-file-viewer/">Open 3D File Viewer</a>
-            <a class="welcome-switch" href="#pin">Show how to pin it</a>
           </div>
-        </div>
-        <div class="welcome-illustration usage-illustration" aria-hidden="true">
-          <div class="usage-diagram">
-            <div class="diagram-toolbar">
-              <div class="diagram-address">webcad.dev/welcome/</div>
-              <span class="diagram-target">
-                <span class="diagram-callout"><span class="diagram-number">1</span></span>
-                <img src="data:image/png;base64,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" width="28" height="28" alt="" />
-              </span>
-            </div>
-            <div class="diagram-viewer">
-              <div class="diagram-chooser">
-                <span class="diagram-label">3D File Viewer</span>
-                <div class="diagram-choices">
+          <div class="welcome-illustration usage-illustration" aria-hidden="true">
+            <div class="usage-diagram">
+              <div class="diagram-toolbar">
+                <div class="diagram-address">webcad.dev/welcome/</div>
+                <span class="diagram-target">
+                  <span class="diagram-callout"><span class="diagram-number">1</span></span>
+                  <img src="data:image/png;base64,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" width="28" height="28" alt="" />
+                </span>
+              </div>
+              <div class="diagram-viewer">
+                <div class="diagram-chooser">
+                  <span class="diagram-label">3D File Viewer</span>
+                  <div class="diagram-choices">
+                    <span class="diagram-target diagram-choice diagram-choice-primary">
+                      <span class="diagram-callout"><span class="diagram-number">2</span></span>
+                      Open files
+                    </span>
+                    <span class="diagram-target diagram-choice">
+                      <span class="diagram-callout"><span class="diagram-number">2</span></span>
+                      Open URL
+                    </span>
+                  </div>
+                </div>
+                <div class="diagram-url">
+                  <span class="diagram-label">Open from URL</span>
                   <span class="diagram-target diagram-choice diagram-choice-primary">
-                    <span class="diagram-callout"><span class="diagram-number">2</span></span>
-                    Open files
-                  </span>
-                  <span class="diagram-target diagram-choice">
-                    <span class="diagram-callout"><span class="diagram-number">2</span></span>
-                    Open URL
+                    <span class="diagram-callout"><span class="diagram-number">3</span></span>
+                    Open links
                   </span>
                 </div>
               </div>
-              <div class="diagram-url">
-                <span class="diagram-label">Open from URL</span>
-                <span class="diagram-target diagram-choice diagram-choice-primary">
-                  <span class="diagram-callout"><span class="diagram-number">3</span></span>
-                  Open links
-                </span>
-              </div>
-            </div>
-            <div class="diagram-website">
-              <span class="diagram-label">model.stl</span>
-              <span class="diagram-target diagram-website-action">
-                <span class="diagram-callout"></span>
-                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAEoklEQVRYhe2XfUxVZRzHP89zzuXycrkivtyLmKIiKgxElq0pKozKwgxymm/DWq/LpM2VzVY5ci03X7JcK3PT5ZyrVtLS0JbWwFc0Jyg5AVGQEC7Ji8AVuMg9T38UTPRyuQj+1/evs/N8z+/7efb8znnOI7hLWSDNsWOG3H2/vwpq82t9s6zM1ZdPdF1sjbWNd5v0bQKRpAwjaKAAQmAopVa8XVizt0+ArbG28YZuOi81LTAqKUUG22wDCr9xuYTyM/lIKZRhGBneIHQAt0nfpkktcOn2XdIWNXlA4QAXftrHtbNnsIZYRPPNlj2b48PoDUJmgRSIpKjkxwYlvEtCClIXpBASOkRIoe3ZMs2+wiNA6DT7MGUYQdYw+6CFd8lsNvFkejIhw6xCoH/tCUK63EoACCHurfAgIOLDX+gBcD9FnXV17H8nk+9eWUJp7uF7xnX/AJShMAzVDTE3bQ7WoRYhJLs2Tw3PuC+A2652crdt5MgHq0iZMYbFixJx/XGQH1auoLa0uNtnnxKDQvFnQXE3hL+/maeeTcYaEiykxu4uCLEpzjZSSK320edfZOZLr3tOVoqiA9mU/Pw9sxKjsYWF9gS73cmJo0XcNPx5fO2HBIUO58ze3Rzf8QVKGR5LCoHRMsQvSO9r1tcLz3Hiq0+IiRzBwkWJHj0mk05SyjScLW38vi6TwIgY5mSuIXJWEo5LF+l0tffwlx3Pozz/pAxqaLP2CtBYVUnulo8YYVEsTH8EKfteLUtwAPPTZlJzvY7slRlEzk0jYdEyuKvBW27UUp5/EuilB+orrnJobSapKVNInD3Vp/A7FRY+nOeWzMa4fIqcDVlevR4ru5xO/FqayD90ihpHY7/CATo6Ojmce4Fvc07jrPf+vPceaGikJOcYVx+yEzcjlmBLgFe7UorCogqyD56m8abTJ9g+m1AIRWdVDef21RI4MYL46dGYTNo9vtIr1WTnnKaqut6nYJ8BuuU2aC2+yonyKkJjJhI7dQJCCG7UNbH/17MUXCjvV3D/Af6TcHXQeO4ieVcqqTcFcDT/Em7D87v+QAC6QZpaKKysHFA43OdeMJj6H8AjgNQ12m67B1zcpEk0k/c28whgnxxDwqo1lLVLml2d/Q6WQhAxyk7y06nMf3+9V2+veDGpzzDliXmc2rWdkpwfCfdT+Ot9r5htWAjjo6JIfXcdQ8NH9w3rdVDXmPnqGyzbk017ZDzlzR24lWdvcIA/8XHRZHy8keWf7/ApHEA3a0J1qH+/473J32olbcMWGq5V8Mv69+Dvvxhl8QPArEsmRIzl4fQFTF+8HOHDztmVZdaE0hsKHPXBCaNvNVfX9HkaCh0bwbKdeyk7lsfRTzdit41kUlIKSa+tQjebfZoxQNP1aoSQzoaC6noBsCUh/ICU2rylX+4UtknRPhVRhkFHaytmi8XnYABH8UW+WfmyoTo7D7xVWJ0uADbF2cZJXT8vpWaZOCdFWO2Df0YAaHY4KM37zVCG+5Y03HGrCx0V3f9Km+Js44SmfyYQyUoZ/ZuWjxJCOpUyjmgYq1cXOirgjtNxl7IG6XjuSa6iyqYs6LF7/QPZfaIDoWvU8QAAAABJRU5ErkJggg==" width="22" height="22" alt="" />
-                Open in 3D Viewer
-              </span>
             </div>
           </div>
         </div>

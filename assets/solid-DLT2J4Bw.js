@@ -1,1 +1,0 @@
-import{G as a,s as m,r as p}from"./STLExporter-CV40ogCs.js";import{g as f}from"./mesh-DJ8R5knF.js";const u=25*1024*1024;function y(...t){const e=new a,o=[];try{for(const n of t){const s=f(n);o.push(s),e.add(new m(s,[]))}return new p().parse(e,{binary:!0}).buffer}finally{o.forEach(r=>r.dispose())}}export{y as e,u as m};
