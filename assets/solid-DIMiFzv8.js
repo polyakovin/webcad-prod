@@ -1,0 +1,1 @@
+import{G as a,r as m}from"./three.module-BWTO2jQY.js";import{S as p}from"./STLExporter-C8AUzfIt.js";import{g as f}from"./mesh-DfRbQtq8.js";const y=25*1024*1024;function g(...t){const o=new a,r=[];try{for(const n of t){const s=f(n);r.push(s),o.add(new m(s,[]))}return new p().parse(o,{binary:!0}).buffer}finally{r.forEach(e=>e.dispose())}}export{g as e,y as m};
