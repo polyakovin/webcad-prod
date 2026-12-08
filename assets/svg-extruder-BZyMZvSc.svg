@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150">
+  <defs>
+    <path id="tag" fill-rule="evenodd" d="M0 18h37L54 3l27 23 16-11 24 22v48H0zM23 34a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm8 34 27-26 22 19 13-9 17 16z"/>
+  </defs>
+  <path d="M48 101 141 54l93 43-93 45Z" fill="none" stroke="#70857a" stroke-dasharray="4 4"/>
+  <g stroke-linejoin="round">
+    <use href="#tag" transform="matrix(.94 .24 -.62 .55 106 38)" fill="#6d4436" stroke="#5f3c30" stroke-width="2"/>
+    <use href="#tag" transform="matrix(.94 .24 -.62 .55 106 33)" fill="#b45d42" stroke="#5f3c30" stroke-width="2"/>
+    <use href="#tag" transform="matrix(.94 .24 -.62 .55 106 27)" fill="#ed9d77" stroke="#794937" stroke-width="1.6"/>
+  </g>
+  <path d="M64 40v22m-4-18 4-4 4 4m-4 14v21m-4-4 4 4 4-4" fill="none" stroke="#536d5f" stroke-width="1.3"/>
+</svg>

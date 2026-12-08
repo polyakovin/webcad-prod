@@ -1,48 +1,48 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/webcad-mark-q6V_46RK.svg">
+    <link rel="icon" type="image/png" sizes="120x120" href="/webcad-logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="canonical" href="https://webcad.dev/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="WebCAD · Browser-based 3D tools">
+    <meta property="og:description" content="Build 3D parts, generate gears, turn SVG shapes into STL files and record videos of 3D models in your browser.">
+    <meta property="og:url" content="https://webcad.dev/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="WebCAD">
+    <meta property="og:image" content="https://webcad.dev/assets/webcad-social-0db18a8a6e.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="WebCAD 3D tools online with a model of a motor mounting bracket">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://webcad.dev/#page","url":"https://webcad.dev/","name":"WebCAD · Browser-based 3D tools","inLanguage":"en","isPartOf":{"@id":"https://webcad.dev/#website"},"datePublished":"2026-11-05","dateModified":"2026-12-09"},{"@type":"Organization","@id":"https://webcad.dev/#organization","name":"WebCAD","url":"https://webcad.dev/","logo":{"@type":"ImageObject","url":"https://webcad.dev/webcad-logo.png","width":120,"height":120},"sameAs":["https://chromewebstore.google.com/detail/3d-file-viewer/gijjoajilpbenjlajijbpgemmjddcgii"]},{"@type":"WebSite","@id":"https://webcad.dev/#website","name":"WebCAD","url":"https://webcad.dev/","inLanguage":"en","publisher":{"@id":"https://webcad.dev/#organization"}}]}</script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f8f7f3" />
-    <script src="/assets/theme-init.js"></script>
+    <script>try {
+  if (localStorage.getItem("webcad.theme") === "dark") {
+    document.documentElement.dataset.theme = "dark";
+  }
+} catch {
+  // Storage may be unavailable. The page still opens in light mode.
+}
+</script>
     <meta name="description" content="Build 3D parts, generate gears, turn SVG shapes into STL files and record videos of 3D models in your browser." />
     <title>WebCAD · Browser-based 3D tools</title>
-    <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
-    <script>
-      // Vite's preview falls back here for slashless directory URLs.
-      const { pathname, search, hash } = window.location;
-      if ([
-        "/about", "/privacy-policy", "/terms-of-use", "/refund-policy", "/mesh-editor", "/workspace",
-        "/gear-generator", "/boolean-operations", "/svg-extruder", "/model-stand", "/dxf-viewer", "/text-extruder", "/3d-file-viewer",
-      ].includes(pathname)) {
-        window.location.replace(pathname + "/" + search + hash);
-      }
-    </script>
-    <script type="module" crossorigin src="/assets/landing-Dc-jcIHB.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/site-navigation-B7dZhygE.js">
-    <link rel="modulepreload" crossorigin href="/assets/site-theme-i6QdlhLN.js">
+
+
+    <script type="module" crossorigin src="/assets/landing-BAVU83HV.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/site-header-Q-_7VH4q.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
-    <link rel="stylesheet" crossorigin href="/assets/site-navigation-Bdciqn5U.css">
-    <link rel="stylesheet" crossorigin href="/assets/site-theme-pMcS3m8h.css">
-    <style>:root {
-  --site-navigation-height: 42px;
+    <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
+    <link rel="stylesheet" crossorigin href="/assets/landing-rdqFcSi9.css">
+    <style>html[data-tool-loading] #root, #root:not(:empty) {
+  min-height: calc(100dvh - var(--site-navigation-height));
 }
-
-html[data-tool-loading] body:has(> #root) {
-  margin: 0;
-}
-
-html[data-tool-loading] #root, #root:not(:empty) {
+html[data-tool-loading="embedded"] #root, .fv-embedded #root:not(:empty) {
   min-height: 100dvh;
-}
-
-html[data-tool-loading] #root:empty::before {
-  content: "";
-  display: block;
-  box-sizing: border-box;
-  height: var(--site-navigation-height);
-  border-bottom: 1px solid var(--theme-border, #e8eaed);
-  background: var(--theme-surface, #fff);
 }
 
 html[data-tool-loading] #root:empty::after {
@@ -83,16 +83,8 @@ html[data-tool-loading="workspace"] #root:empty::after {
   }
 }
 
-html[data-tool-loading="embedded"] #root:empty::before {
-  display: none;
-}
-
 html[data-tool-loading="embedded"] #root:empty::after {
   height: 100dvh;
-}
-
-#site-navigation {
-  min-height: var(--site-navigation-height);
 }
 
 .site-loading {
@@ -119,6 +111,23 @@ html[data-tool-loading="embedded"] #root:empty::after {
   animation: site-loading-appear 0s 120ms both;
 }
 
+.site-loading[open]:not(:modal) {
+  inset: auto 12px 12px auto;
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 24px);
+  padding: 0;
+  pointer-events: none;
+  cursor: auto;
+}
+.site-loading[open]:not(:modal) .site-loading-panel {
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--theme-border, #d3d8df);
+  border-radius: 8px;
+  background: var(--theme-surface, #fff);
+}
+
 .site-loading::backdrop {
   background: var(--theme-backdrop, #eef2f6a6);
   backdrop-filter: blur(5px);
@@ -142,6 +151,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
 }
 
 .site-loading-panel button {
+  min-height: 44px;
   padding: 5px 12px;
   border: 1px solid var(--theme-border-strong, #d3d8df);
   border-radius: 6px;
@@ -206,7 +216,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
   if (layout) document.documentElement.dataset.toolLoading = embedded ? "embedded" : layout;
 
   dialog.dataset.starting = "";
-  dialog.showModal();
+  if (layout) dialog.show();
 
   const cancel = dialog.querySelector("[data-loading-cancel]");
   const reload = dialog.querySelector("[data-loading-reload]");
@@ -231,6 +241,10 @@ html[data-tool-loading="embedded"] #root:empty::after {
     if (event.type === "error" && !(event instanceof ErrorEvent)
       && !(event.target instanceof HTMLScriptElement && event.target.type === "module")) return;
     dialog.dataset.failed = "";
+    if (!dialog.matches(":modal")) {
+      dialog.close();
+      dialog.showModal();
+    }
     dialog.querySelector("#site-loading-message").textContent = "This tool couldn’t load.";
     cancel.hidden = true;
     reload.hidden = false;
@@ -249,12 +263,12 @@ html[data-tool-loading="embedded"] #root:empty::after {
 </script>
 
     <a class="skip-link" href="#main">Skip to content</a>
-    <nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt="" fetchPriority="low"/> WebCad</a><a href="/workspace/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> Workspace</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions"><div data-site-settings=""></div><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav>
+    <link rel="preload" as="image" href="/assets/webcad-mark-q6V_46RK.svg"/><header class="site-header"><nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/" aria-current="page"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt=""/> WebCAD</a><a href="/workspace/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> Workspace</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions" inert=""><div data-site-settings=""></div><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav></header>
 
-    <main id="main" tabindex="-1">
+    <main id="main" class="site-main" tabindex="-1">
       <section class="hero container" aria-labelledby="hero-title">
         <div class="hero-content">
-          <h1 id="hero-title">3D tools<br /><span>online</span></h1>
+          <h1 id="hero-title">3D tools<br /> <span>online</span></h1>
           <p class="hero-description">Build 3D parts, generate gears, turn SVG shapes into STL files, or record a video of a model you already have.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="/workspace/">Open Workspace <svg class="site-arrow arrow-icon" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></a>
@@ -263,7 +277,10 @@ html[data-tool-loading="embedded"] #root:empty::after {
         </div>
         <figure class="hero-demo" id="modeling-demo">
           <div class="modeling-stage">
-            <div class="modeling-poster" role="img" aria-label="Isometric view of a motor mounting bracket with a stepped bore and mounting holes"></div>
+            <picture class="modeling-poster">
+              <source srcset="/assets/motor-mount-preview-dark-CDHvkJPf.webp" media="not all" />
+              <img src="/assets/motor-mount-preview-ZVkj_oed.webp" width="1216" height="803" fetchpriority="high" alt="Isometric view of a motor mounting bracket with a stepped bore and mounting holes" />
+            </picture>
             <canvas tabindex="0" aria-label="Interactive 3D model" aria-keyshortcuts="Space PageUp PageDown ArrowUp ArrowDown ArrowLeft ArrowRight" aria-describedby="hero-demo-controls hero-demo-steps"></canvas>
             <div class="direct-edit modeling-control" aria-hidden="true" hidden>
               <svg class="direct-edit-guide"><line></line><circle r="3"></circle></svg>
@@ -306,7 +323,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <article class="tool">
               <a class="tool-link" href="/workspace/" aria-labelledby="workspace-name" aria-describedby="workspace-description">
                 <div class="tool-art tool-art-workspace">
-                  <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20280%20150'%3e%3cg%20fill='none'%20stroke='%23546f66'%20stroke-opacity='.65'%3e%3cpath%20d='m51%20103%2082%2035%2098-40-82-35Z'%20stroke-dasharray='4%204'/%3e%3cpath%20d='m57%2089%2076%2032m-76-36v8m76%2024v8m12-3%2080-33m-80%2029v8m80-41v8'/%3e%3c/g%3e%3cg%20stroke='%232d4a45'%20stroke-width='1.25'%20stroke-linejoin='round'%3e%3cpath%20d='m79%2075%2062-26%2063%2026-63%2027Z'%20fill='%23a8c5b7'/%3e%3cpath%20d='m79%2075%2062%2027v18L79%2093Z'%20fill='%23688b81'/%3e%3cpath%20d='m141%20102%2063-27v18l-63%2027Z'%20fill='%23476a62'/%3e%3cpath%20d='m109%2051%2032-14%2032%2014-32%2014Z'%20fill='%23cbded0'/%3e%3cpath%20d='m109%2051%2032%2014v26l-32-14Z'%20fill='%2393b7a8'/%3e%3cpath%20d='m141%2065%2032-14v26l-32%2014Z'%20fill='%236c9286'/%3e%3cellipse%20cx='141'%20cy='49'%20rx='13'%20ry='5'%20fill='%23587c71'/%3e%3c/g%3e%3cpath%20d='M141%2020v22m-8-16h16'%20fill='none'%20stroke='%23546f66'%20stroke-dasharray='3%203'/%3e%3c/svg%3e" alt="" width="280" height="150" />
+                  <img src="/assets/workspace-UKRrZ3eG.svg" alt="" width="280" height="150" loading="lazy" />
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="workspace-name">Workspace</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
@@ -318,7 +335,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <article class="tool">
               <a class="tool-link" href="/gear-generator/" aria-labelledby="gear-name" aria-describedby="gear-description">
                 <div class="tool-art tool-art-gear">
-                  <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20280%20150'%3e%3cg%20fill='none'%20stroke='%23a66349'%20stroke-opacity='.55'%3e%3ccircle%20cx='140'%20cy='75'%20r='62'%20stroke-dasharray='2%204'/%3e%3cpath%20d='M58%2075h164m-82-64v128'%20stroke-dasharray='5%204'/%3e%3cpath%20d='M77%20126v7m126-7v7m-126-3h126m-126%200%206-3m-6%203%206%203m120-3-6-3m6%203-6%203'/%3e%3c/g%3e%3cpath%20d='M181.2%2066.8%20181.7%2070.1%20191.8%2070.9%20192%2073%20192%2077%20191.8%2079.1%20181.7%2079.9%20181.2%2083.2%20180.4%2086.4%20189.5%2091.1%20188.8%2093%20187.2%2096.8%20186.3%2098.6%20176.6%2095.5%20174.9%2098.3%20173%20101%20179.5%20108.8%20178.2%20110.3%20175.3%20113.2%20173.8%20114.5%20166%20108%20163.3%20109.9%20160.5%20111.6%20163.6%20121.3%20161.8%20122.2%20158%20123.8%20156.1%20124.5%20151.4%20115.4%20148.2%20116.2%20144.9%20116.7%20144.1%20126.8%20142%20127%20138%20127%20135.9%20126.8%20135.1%20116.7%20131.8%20116.2%20128.6%20115.4%20123.9%20124.5%20122%20123.8%20118.2%20122.2%20116.4%20121.3%20119.5%20111.6%20116.7%20109.9%20114%20108%20106.2%20114.5%20104.7%20113.2%20101.8%20110.3%20100.5%20108.8%20107%20101%20105.1%2098.3%20103.4%2095.5%2093.7%2098.6%2092.8%2096.8%2091.2%2093%2090.5%2091.1%2099.6%2086.4%2098.8%2083.2%2098.3%2079.9%2088.2%2079.1%2088%2077%2088%2073%2088.2%2070.9%2098.3%2070.1%2098.8%2066.8%2099.6%2063.6%2090.5%2058.9%2091.2%2057%2092.8%2053.2%2093.7%2051.4%20103.4%2054.5%20105.1%2051.7%20107%2049%20100.5%2041.2%20101.8%2039.7%20104.7%2036.8%20106.2%2035.5%20114%2042%20116.7%2040.1%20119.5%2038.4%20116.4%2028.7%20118.2%2027.8%20122%2026.2%20123.9%2025.5%20128.6%2034.6%20131.8%2033.8%20135.1%2033.3%20135.9%2023.2%20138%2023%20142%2023%20144.1%2023.2%20144.9%2033.3%20148.2%2033.8%20151.4%2034.6%20156.1%2025.5%20158%2026.2%20161.8%2027.8%20163.6%2028.7%20160.5%2038.4%20163.3%2040.1%20166%2042%20173.8%2035.5%20175.3%2036.8%20178.2%2039.7%20179.5%2041.2%20173%2049%20174.9%2051.7%20176.6%2054.5%20186.3%2051.4%20187.2%2053.2%20188.8%2057%20189.5%2058.9%20180.4%2063.6ZM156%2075%20155.7%2078.1%20154.8%2081.1%20153.3%2083.9%20151.3%2086.3%20148.9%2088.3%20146.1%2089.8%20143.1%2090.7%20140%2091%20136.9%2090.7%20133.9%2089.8%20131.1%2088.3%20128.7%2086.3%20126.7%2083.9%20125.2%2081.1%20124.3%2078.1%20124%2075%20124.3%2071.9%20125.2%2068.9%20126.7%2066.1%20128.7%2063.7%20131.1%2061.7%20133.9%2060.2%20136.9%2059.3%20140%2059%20143.1%2059.3%20146.1%2060.2%20148.9%2061.7%20151.3%2063.7%20153.3%2066.1%20154.8%2068.9%20155.7%2071.9Z'%20fill='%23cf6e44'%20fill-rule='evenodd'%20stroke='%23883c24'%20stroke-width='1.25'%20stroke-linejoin='round'/%3e%3ccircle%20cx='140'%20cy='75'%20r='32'%20fill='none'%20stroke='%23f4bc9c'%20stroke-width='1'%20stroke-dasharray='3%203'/%3e%3ccircle%20cx='140'%20cy='75'%20r='22'%20fill='none'%20stroke='%23f4bc9c'%20stroke-width='1'/%3e%3c/svg%3e" alt="" width="280" height="150" />
+                  <img src="/assets/gear-BZw5dZGK.svg" alt="" width="280" height="150" loading="lazy" />
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="gear-name">Gear Generator</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
@@ -330,7 +347,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <article class="tool">
               <a class="tool-link" href="/svg-to-stl/" aria-labelledby="svg-name" aria-describedby="svg-description">
                 <div class="tool-art tool-art-svg">
-                  <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20280%20150'%3e%3cdefs%3e%3cpath%20id='tag'%20fill-rule='evenodd'%20d='M0%2018h37L54%203l27%2023%2016-11%2024%2022v48H0zM23%2034a8%208%200%201%200%200%2016%208%208%200%200%200%200-16zm8%2034%2027-26%2022%2019%2013-9%2017%2016z'/%3e%3c/defs%3e%3cpath%20d='M48%20101%20141%2054l93%2043-93%2045Z'%20fill='none'%20stroke='%2370857a'%20stroke-dasharray='4%204'/%3e%3cg%20stroke-linejoin='round'%3e%3cuse%20href='%23tag'%20transform='matrix(.94%20.24%20-.62%20.55%20106%2038)'%20fill='%236d4436'%20stroke='%235f3c30'%20stroke-width='2'/%3e%3cuse%20href='%23tag'%20transform='matrix(.94%20.24%20-.62%20.55%20106%2033)'%20fill='%23b45d42'%20stroke='%235f3c30'%20stroke-width='2'/%3e%3cuse%20href='%23tag'%20transform='matrix(.94%20.24%20-.62%20.55%20106%2027)'%20fill='%23ed9d77'%20stroke='%23794937'%20stroke-width='1.6'/%3e%3c/g%3e%3cpath%20d='M64%2040v22m-4-18%204-4%204%204m-4%2014v21m-4-4%204%204%204-4'%20fill='none'%20stroke='%23536d5f'%20stroke-width='1.3'/%3e%3c/svg%3e" alt="" width="280" height="150" />
+                  <img src="/assets/svg-extruder-BZyMZvSc.svg" alt="" width="280" height="150" loading="lazy" />
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="svg-name">SVG Extruder</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
@@ -342,7 +359,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <article class="tool">
               <a class="tool-link" href="/stl-boolean-operations/" aria-labelledby="boolean-name" aria-describedby="boolean-description">
                 <div class="tool-art tool-art-boolean">
-                  <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20280%20150'%20width='280'%20height='150'%20fill='none'%3e%3cg%20stroke='%23343d44'%20stroke-width='1.45'%20stroke-linejoin='round'%3e%3cpath%20fill='%23a3b8c0'%20d='m42%2069%2090%2044%2095-47v26l-95%2047-90-44z'/%3e%3cpath%20fill='%23d5e0e1'%20d='m42%2069%2095-47%2090%2044-95%2047z'/%3e%3cpath%20stroke='%23647982'%20d='M132%20113v26'/%3e%3cellipse%20cx='134'%20cy='67'%20rx='27'%20ry='13'%20fill='%23637a87'/%3e%3cpath%20fill='%23a3b8c0'%20d='M109%2071a27%2013%200%200%201%2050%200%2027%2013%200%200%201-50%200Z'/%3e%3cpath%20stroke='%23a9482b'%20stroke-dasharray='3%204'%20d='M107%2035v31m54-31v31'/%3e%3cpath%20fill='%23e2ab8d'%20stroke='%239a4b33'%20d='M107%2025v17a27%2013%200%200%200%2054%200V25Z'/%3e%3cellipse%20cx='134'%20cy='25'%20rx='27'%20ry='13'%20fill='%23f1c8ac'%20stroke='%239a4b33'/%3e%3c/g%3e%3c/svg%3e" alt="" width="280" height="150" />
+                  <img src="/assets/boolean-DYIOBFYY.svg" alt="" width="280" height="150" loading="lazy" />
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="boolean-name">Boolean Operations</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
@@ -354,7 +371,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <article class="tool">
               <a class="tool-link" href="/stl-file-editor/" aria-labelledby="mesh-editor-name" aria-describedby="mesh-editor-description">
                 <div class="tool-art tool-art-mesh">
-                  <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20280%20150'%3e%3cg%20transform='translate(90%2010)'%20stroke='%23304654'%20stroke-width='1.7'%20stroke-linejoin='round'%3e%3cpath%20fill='%237b9bab'%20d='M8%20104%2048%2082%2094%20101%2053%20125Z'/%3e%3cpath%20fill='%23a0bac5'%20d='M8%20104%2017%2083%2034%2061%2058%2041%2053%2072%2047%2094%2053%20125Z'/%3e%3cpath%20fill='%23648b9e'%20d='M53%20125%2047%2094%2053%2072%2058%2041%2097%2020%2083%2045%2080%2074%2094%20101Z'/%3e%3cpath%20fill='%23cadae0'%20d='M58%2041%2024%2018%2062%200%2097%2020Z'/%3e%3cpath%20fill='none'%20opacity='.5'%20d='M17%2083%2047%2094%2080%2074M34%2061%2053%2072%2083%2045'/%3e%3c/g%3e%3cpath%20fill='none'%20stroke='%23ad492c'%20stroke-width='1.8'%20stroke-linecap='round'%20stroke-linejoin='round'%20d='M200%2047c17%207%2019%2018-2%2026m0%200%206-8m-6%208%2010%201'/%3e%3c/svg%3e" alt="" width="280" height="150" />
+                  <img src="/assets/mesh-editor-aMw7-c3v.svg" alt="" width="280" height="150" loading="lazy" />
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="mesh-editor-name">Mesh Editor</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
@@ -366,7 +383,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <article class="tool">
               <a class="tool-link" href="/3d-file-viewer/" aria-labelledby="file-viewer-name" aria-describedby="file-viewer-description">
                 <div class="tool-art tool-art-viewer">
-                  <img src="/assets/motor-mount-preview-ZVkj_oed.webp" alt="" width="280" height="150" />
+                  <img src="/assets/motor-mount-preview-ZVkj_oed.webp" alt="" width="280" height="150" loading="lazy" />
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="file-viewer-name">3D File Viewer</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
@@ -378,7 +395,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <article class="tool">
               <a class="tool-link" href="/dxf-viewer/" aria-labelledby="dxf-name" aria-describedby="dxf-description">
                 <div class="tool-art tool-art-dxf">
-                  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyODAiIGhlaWdodD0iMTUwIiB2aWV3Qm94PSIwIDAgMjgwIDE1MCIgZmlsbD0ibm9uZSI+CiAgPGcgc3Ryb2tlPSIjNjA4NDg2IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyI+CiAgICA8cGF0aCBkPSJNMTQwIDE3djEwOE01OSA3MWgxNjIiLz4KICA8L2c+CiAgPGcgc3Ryb2tlPSIjMjQzYjQ2IiBzdHJva2Utd2lkdGg9IjEuNyI+CiAgICA8cmVjdCB4PSI2NyIgeT0iMzEiIHdpZHRoPSIxNDYiIGhlaWdodD0iODAiIHJ4PSIxMCIvPgogICAgPGNpcmNsZSBjeD0iMTQwIiBjeT0iNzEiIHI9IjI1LjUiLz4KICAgIDxjaXJjbGUgY3g9IjgyIiBjeT0iNDYiIHI9IjQuMyIvPgogICAgPGNpcmNsZSBjeD0iMTk4IiBjeT0iNDYiIHI9IjQuMyIvPgogICAgPGNpcmNsZSBjeD0iODIiIGN5PSI5NiIgcj0iNC4zIi8+CiAgICA8Y2lyY2xlIGN4PSIxOTgiIGN5PSI5NiIgcj0iNC4zIi8+CiAgPC9nPgogIDxnIHN0cm9rZT0iI2E1NGYzMyIgc3Ryb2tlLXdpZHRoPSIxIj4KICAgIDxwYXRoIGQ9Ik02NyAxMTN2MjNtMTQ2LTIzdjIzbS0xNDYtNWg1N20zMiAwaDU3bS0xNDEtMy01IDMgNSAzbTEzNi02IDUgMy01IDMiLz4KICA8L2c+CiAgPHRleHQgeD0iMTQwIiB5PSIxMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5MjQ2MjkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAiPjEyMDwvdGV4dD4KPC9zdmc+Cg==" alt="" width="280" height="150" />
+                  <img src="/assets/dxf-C5jUr5kL.svg" alt="" width="280" height="150" loading="lazy" />
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="dxf-name">DXF Viewer</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
@@ -390,7 +407,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <article class="tool">
               <a class="tool-link" href="/3d-text-generator/" aria-labelledby="text-name" aria-describedby="text-description">
                 <div class="tool-art tool-art-text">
-                  <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20280%20150'%20fill='none'%3e%3cdefs%3e%3cpath%20id='letters'%20fill-rule='evenodd'%20d='M41%20103%2066%2040h18l25%2063H92l-5-14H62l-5%2014H41Zm26-28h15l-7-21-8%2021Zm52-35h25v63h-25V40Zm41%200h26c20%200%2033%2013%2033%2031s-13%2032-33%2032h-26V40Zm16%2014v35h10c10%200%2017-7%2017-18s-7-17-17-17h-10Z'/%3e%3c/defs%3e%3cg%20transform='translate(8%204)%20skewX(-9)'%3e%3cuse%20href='%23letters'%20transform='translate(15%2012)'%20fill='%23bd805f'%20stroke='%234e392f'%20stroke-width='2'%20stroke-linejoin='round'/%3e%3cpath%20d='m41%20103%2015%2012h16l-15-12m52%200%2015%2012h-17l-15-12m27%200%2015%2012h25l-15-12m16%200%2015%2012h26c13%200%2023-6%2029-14l-15-12m-39-35%2015%2012h10'%20fill='%23bd805f'%20stroke='%234e392f'%20stroke-width='2'%20stroke-linejoin='round'/%3e%3cuse%20href='%23letters'%20fill='%23fff7e8'%20stroke='%234e392f'%20stroke-width='2'%20stroke-linejoin='round'/%3e%3c/g%3e%3c/svg%3e" alt="" width="280" height="150" />
+                  <img src="/assets/text-q5K4rrID.svg" alt="" width="280" height="150" loading="lazy" />
                 </div>
                 <div class="tool-body">
                   <div class="tool-title"><h3 id="text-name">Text Extruder</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
@@ -430,6 +447,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <div class="container">
           <div class="section-heading">
             <h2 id="benefits-title">Why use WebCAD?</h2>
+            <p><a href="/about/">Read how a replacement gear led to WebCAD.</a></p>
           </div>
           <ul class="benefit-grid" role="list">
             <li>
@@ -440,12 +458,12 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 7.5-2M12 14v3"/></svg>
               <h3>No account to create</h3>
-              <p>You can open any tool and download your result without signing in to WebCAD.</p>
+              <p>You can use the tools and download your work without an account or a fee. See the <a href="/refund-policy/">Refund Policy</a> if a third party charged you for access.</p>
             </li>
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
               <h3>A tool for each common job</h3>
-              <p>Generate a gear, drill a hole in an STL, or record a turntable in a tool built for that job.</p>
+              <p>Generate a gear, drill a hole in an STL, or record a turntable with the <a href="/stl-viewer-online/">STL Viewer Online</a>.</p>
             </li>
             <li>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h2m6 0h8M4 17h8m6 0h2"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg>
@@ -468,7 +486,11 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <div class="faq-list">
           <details>
             <summary>Do I need to install anything or sign up?</summary>
-            <p>No. Use a modern desktop browser with WebGL for the 3D previews. You don’t need a WebCAD account.</p>
+            <p>No. Use a modern desktop browser with WebGL for the 3D previews. You don’t need a WebCAD account. The <a href="/terms-of-use/">Terms of Use</a> explain your rights and responsibilities when using the tools.</p>
+          </details>
+          <details>
+            <summary>How do I open downloads from other sites in the viewer?</summary>
+            <p><a href="/install/">Install the 3D File Viewer extension</a> for your browser. The <a href="/welcome/#usage">Chrome tutorial</a> shows how to open a model from a site or the browser toolbar.</p>
           </details>
           <details>
             <summary>Which files can I open?</summary>
@@ -476,7 +498,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           </details>
           <details>
             <summary>Are my models uploaded anywhere?</summary>
-            <p>No. WebCAD reads the files you open and processes them in your browser.</p>
+            <p>No. WebCAD reads the files you open and processes them in your browser. The <a href="/privacy-policy/">Privacy Policy</a> explains what happens when you use cloud links or send feedback.</p>
           </details>
           <details>
             <summary>How do I save a project to edit later?</summary>
@@ -547,6 +569,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <a class="wordmark" href="/" aria-label="WebCAD home">
             <img src="/assets/webcad-logo-mOBmCley.svg" width="132" height="34" alt="" />
           </a>
+          <p class="site-updated"><span>Updated <time datetime="2026-12-09">09.12.2026</time></span> <span>Published <time datetime="2026-11-05">05.11.2026</time></span></p>
           <p>Created by <a href="/about/#contact">Igor Polyakov</a></p>
         </div>
       </div>

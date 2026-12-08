@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" fill="none">
+  <g stroke="#608486" stroke-width="1" stroke-dasharray="4 3">
+    <path d="M140 17v108M59 71h162"/>
+  </g>
+  <g stroke="#243b46" stroke-width="1.7">
+    <rect x="67" y="31" width="146" height="80" rx="10"/>
+    <circle cx="140" cy="71" r="25.5"/>
+    <circle cx="82" cy="46" r="4.3"/>
+    <circle cx="198" cy="46" r="4.3"/>
+    <circle cx="82" cy="96" r="4.3"/>
+    <circle cx="198" cy="96" r="4.3"/>
+  </g>
+  <g stroke="#a54f33" stroke-width="1">
+    <path d="M67 113v23m146-23v23m-146-5h57m32 0h57m-141-3-5 3 5 3m136-6 5 3-5 3"/>
+  </g>
+  <text x="140" y="135" text-anchor="middle" fill="#924629" font-family="monospace" font-size="10">120</text>
+</svg>

@@ -1,38 +1,47 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/webcad-mark-q6V_46RK.svg">
+    <link rel="icon" type="image/png" sizes="120x120" href="/webcad-logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="canonical" href="https://webcad.dev/install/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Install the 3D File Viewer Browser Extension · WebCAD">
+    <meta property="og:description" content="Download the 3D File Viewer extension and install it in Chrome, Edge, Brave, or Opera.">
+    <meta property="og:url" content="https://webcad.dev/install/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="WebCAD">
+    <meta property="og:image" content="https://webcad.dev/assets/webcad-social-0db18a8a6e.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="WebCAD 3D tools online with a model of a motor mounting bracket">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://webcad.dev/install/#page","url":"https://webcad.dev/install/","name":"Install the 3D File Viewer Browser Extension · WebCAD","inLanguage":"en","isPartOf":{"@id":"https://webcad.dev/#website"},"datePublished":"2026-12-04","dateModified":"2026-12-09","breadcrumb":{"@id":"https://webcad.dev/install/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://webcad.dev/install/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webcad.dev/"},{"@type":"ListItem","position":2,"name":"3D File Viewer","item":"https://webcad.dev/3d-file-viewer/"},{"@type":"ListItem","position":3,"name":"Install the browser extension","item":"https://webcad.dev/install/"}]}]}</script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f8f7f3" />
     <meta name="description" content="Download the 3D File Viewer extension and install it in Chrome, Edge, Brave, or Opera." />
     <title>Install the 3D File Viewer Browser Extension · WebCAD</title>
-    <link rel="canonical" href="https://webcad.dev/install/" />
-    <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
-    <script src="/assets/theme-init.js"></script>
-    <script type="module" crossorigin src="/assets/site-navigation-B7dZhygE.js"></script>
-    <script type="module" crossorigin src="/assets/site-theme-i6QdlhLN.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/site-navigation-Bdciqn5U.css">
-    <link rel="stylesheet" crossorigin href="/assets/site-theme-pMcS3m8h.css">
+
+    <script>try {
+  if (localStorage.getItem("webcad.theme") === "dark") {
+    document.documentElement.dataset.theme = "dark";
+  }
+} catch {
+  // Storage may be unavailable. The page still opens in light mode.
+}
+</script>
+
+    <script type="module" crossorigin src="/assets/site-header-Q-_7VH4q.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
     <link rel="stylesheet" crossorigin href="/assets/install-CPh4q9pR.css">
-    <style>:root {
-  --site-navigation-height: 42px;
+    <link rel="stylesheet" crossorigin href="/assets/landing-rdqFcSi9.css">
+    <style>html[data-tool-loading] #root, #root:not(:empty) {
+  min-height: calc(100dvh - var(--site-navigation-height));
 }
-
-html[data-tool-loading] body:has(> #root) {
-  margin: 0;
-}
-
-html[data-tool-loading] #root, #root:not(:empty) {
+html[data-tool-loading="embedded"] #root, .fv-embedded #root:not(:empty) {
   min-height: 100dvh;
-}
-
-html[data-tool-loading] #root:empty::before {
-  content: "";
-  display: block;
-  box-sizing: border-box;
-  height: var(--site-navigation-height);
-  border-bottom: 1px solid var(--theme-border, #e8eaed);
-  background: var(--theme-surface, #fff);
 }
 
 html[data-tool-loading] #root:empty::after {
@@ -73,16 +82,8 @@ html[data-tool-loading="workspace"] #root:empty::after {
   }
 }
 
-html[data-tool-loading="embedded"] #root:empty::before {
-  display: none;
-}
-
 html[data-tool-loading="embedded"] #root:empty::after {
   height: 100dvh;
-}
-
-#site-navigation {
-  min-height: var(--site-navigation-height);
 }
 
 .site-loading {
@@ -109,6 +110,23 @@ html[data-tool-loading="embedded"] #root:empty::after {
   animation: site-loading-appear 0s 120ms both;
 }
 
+.site-loading[open]:not(:modal) {
+  inset: auto 12px 12px auto;
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 24px);
+  padding: 0;
+  pointer-events: none;
+  cursor: auto;
+}
+.site-loading[open]:not(:modal) .site-loading-panel {
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--theme-border, #d3d8df);
+  border-radius: 8px;
+  background: var(--theme-surface, #fff);
+}
+
 .site-loading::backdrop {
   background: var(--theme-backdrop, #eef2f6a6);
   backdrop-filter: blur(5px);
@@ -132,6 +150,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
 }
 
 .site-loading-panel button {
+  min-height: 44px;
   padding: 5px 12px;
   border: 1px solid var(--theme-border-strong, #d3d8df);
   border-radius: 6px;
@@ -196,7 +215,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
   if (layout) document.documentElement.dataset.toolLoading = embedded ? "embedded" : layout;
 
   dialog.dataset.starting = "";
-  dialog.showModal();
+  if (layout) dialog.show();
 
   const cancel = dialog.querySelector("[data-loading-cancel]");
   const reload = dialog.querySelector("[data-loading-reload]");
@@ -221,6 +240,10 @@ html[data-tool-loading="embedded"] #root:empty::after {
     if (event.type === "error" && !(event instanceof ErrorEvent)
       && !(event.target instanceof HTMLScriptElement && event.target.type === "module")) return;
     dialog.dataset.failed = "";
+    if (!dialog.matches(":modal")) {
+      dialog.close();
+      dialog.showModal();
+    }
     dialog.querySelector("#site-loading-message").textContent = "This tool couldn’t load.";
     cancel.hidden = true;
     reload.hidden = false;
@@ -239,11 +262,12 @@ html[data-tool-loading="embedded"] #root:empty::after {
 </script>
 
     <a class="skip-link" href="#main">Skip to content</a>
-    <nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt="" fetchPriority="low"/> WebCad</a><a href="/workspace/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> Workspace</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions"><div data-site-settings=""></div><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav>
+    <link rel="preload" as="image" href="/assets/webcad-mark-q6V_46RK.svg"/><header class="site-header"><nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt=""/> WebCAD</a><a href="/workspace/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> Workspace</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions" inert=""><div data-site-settings=""></div><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav></header>
 
-    <main id="main" class="container content-section extension-install" tabindex="-1">
+    <main id="main" class="site-main container content-section extension-install" tabindex="-1">
+      <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/3d-file-viewer/">3D File Viewer</a></li><li aria-current="page">Install the browser extension</li></ol></nav>
       <header class="install-intro">
-        <img src="data:image/png;base64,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" alt="" width="56" height="56" />
+        <img src="/assets/icon-128-yZ-OXRZ0.png" alt="" width="56" height="56" fetchpriority="high" />
         <h1>Install the 3D File Viewer extension</h1>
         <p>Open models from supported 3D previews and download links in WebCAD. Use Chrome, Edge, Brave, or Opera on a computer with Chromium 148 or later.</p>
         <a class="button button-primary" href="https://github.com/polyakovin/webcad-prod/releases/latest/download/3d-file-viewer-chrome.zip">Download latest ZIP</a>
@@ -305,8 +329,9 @@ html[data-tool-loading="embedded"] #root:empty::after {
       </section>
 
       <footer>
-        <a href="/privacy-policy/#chrome-extension">Extension privacy policy</a>
+        <p>Read the <a href="/privacy-policy/#chrome-extension">extension privacy policy</a> for details about site access, or <a href="/about/">contact the WebCAD author</a> with installation questions.</p>
       </footer>
     </main>
+    <footer class="site-page-footer"><a href="/about/">About WebCAD</a><p class="site-updated"><span>Updated <time datetime="2026-12-09">09.12.2026</time></span> <span>Published <time datetime="2026-12-04">04.12.2026</time></span></p></footer>
   </body>
 </html>

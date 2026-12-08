@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/webcad-mark-q6V_46RK.svg">
+    <link rel="icon" type="image/png" sizes="120x120" href="/webcad-logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f7f3" />
+    <title>Page Not Found · WebCAD</title>
+    <script type="module" crossorigin src="/assets/site-header-Q-_7VH4q.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
+    <link rel="stylesheet" crossorigin href="/assets/landing-rdqFcSi9.css">
+    <style>html[data-tool-loading] #root, #root:not(:empty) {
+  min-height: calc(100dvh - var(--site-navigation-height));
+}
+html[data-tool-loading="embedded"] #root, .fv-embedded #root:not(:empty) {
+  min-height: 100dvh;
+}
+
+html[data-tool-loading] #root:empty::after {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  height: calc(100dvh - var(--site-navigation-height));
+  background-color: var(--theme-stage, #edf0f3);
+}
+
+html[data-tool-loading="workspace"] #root:empty::after {
+  border-left: 244px solid var(--theme-surface, #fff);
+}
+
+@media (max-width: 900px) {
+  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 224px; }
+}
+
+@media (max-width: 700px) {
+  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 46px; }
+}
+
+@media (min-width: 1600px) {
+  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 268px; }
+}
+
+@media (min-width: 961px) {
+  html[data-tool-loading="panels"] #root:empty::after {
+    border-right: min(330px, 30vw) solid var(--theme-surface, #fff);
+  }
+
+  html[data-tool-loading="gear"] #root:empty::after {
+    border-right: clamp(440px, 43vw, 620px) solid var(--theme-surface, #fff);
+  }
+
+  html[data-tool-loading="split"] #root:empty::after {
+    background-image: linear-gradient(90deg, transparent calc(50% - 8px), var(--theme-surface, #fff) calc(50% - 8px) calc(50% + 8px), transparent calc(50% + 8px));
+  }
+}
+
+html[data-tool-loading="embedded"] #root:empty::after {
+  height: 100dvh;
+}
+
+.site-loading {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 20px;
+  border: 0;
+  background: transparent;
+  color: var(--theme-text, #313a47);
+  font: 600 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  touch-action: none;
+  cursor: wait;
+}
+
+.site-loading[open] {
+  display: grid;
+  place-items: center;
+  animation: site-loading-appear 0s 120ms both;
+}
+
+.site-loading[open]:not(:modal) {
+  inset: auto 12px 12px auto;
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 24px);
+  padding: 0;
+  pointer-events: none;
+  cursor: auto;
+}
+.site-loading[open]:not(:modal) .site-loading-panel {
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--theme-border, #d3d8df);
+  border-radius: 8px;
+  background: var(--theme-surface, #fff);
+}
+
+.site-loading::backdrop {
+  background: var(--theme-backdrop, #eef2f6a6);
+  backdrop-filter: blur(5px);
+  animation: site-loading-appear 0s 120ms both;
+}
+
+.site-loading-panel {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 20px 28px;
+  border: 1px solid var(--theme-border, #dce0e5);
+  border-radius: 12px;
+  background: var(--theme-surface, #fff);
+  box-shadow: 0 8px 30px #10182820;
+  text-align: center;
+}
+
+.site-loading-panel p {
+  margin: 0;
+}
+
+.site-loading-panel button {
+  min-height: 44px;
+  padding: 5px 12px;
+  border: 1px solid var(--theme-border-strong, #d3d8df);
+  border-radius: 6px;
+  background: var(--theme-surface, #fff);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.site-loading-panel button:focus-visible {
+  outline: 2px solid var(--theme-accent, #ad512b);
+  outline-offset: 2px;
+}
+
+.site-loading-spinner {
+  box-sizing: border-box;
+  width: 30px;
+  height: 30px;
+  border: 3px solid var(--theme-border-strong, #d3d8df);
+  border-top-color: var(--theme-accent, #ad512b);
+  border-radius: 50%;
+  animation: site-loading-spin 850ms linear infinite;
+}
+
+.site-loading[data-failed] {
+  cursor: auto;
+}
+
+.site-loading[data-failed] .site-loading-spinner {
+  display: none;
+}
+
+@keyframes site-loading-appear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes site-loading-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loading-spinner { animation: none; }
+}
+</style>
+  </head>
+  <body>
+    <dialog id="site-loading" class="site-loading" aria-labelledby="site-loading-message"><div class="site-loading-panel">
+            <span class="site-loading-spinner" aria-hidden="true"></span>
+            <p id="site-loading-message" role="status">Loading page…</p>
+            <button type="button" data-loading-cancel hidden>Cancel</button>
+            <button type="button" data-loading-reload hidden>Reload</button>
+          </div></dialog>
+    <script>(() => {
+  const dialog = document.getElementById("site-loading");
+  if (typeof dialog?.showModal !== "function") return;
+
+  const layout = dialog.dataset.toolLayout;
+  const embedded = layout === "viewer"
+    && (new URLSearchParams(location.search).get("embed") === "1"
+      || new URLSearchParams(location.hash.slice(1)).get("embed") === "1");
+  if (layout) document.documentElement.dataset.toolLoading = embedded ? "embedded" : layout;
+
+  dialog.dataset.starting = "";
+  if (layout) dialog.show();
+
+  const cancel = dialog.querySelector("[data-loading-cancel]");
+  const reload = dialog.querySelector("[data-loading-reload]");
+  dialog.addEventListener("cancel", (event) => {
+    event.preventDefault();
+    if (!cancel.hidden) cancel.click();
+  });
+  dialog.addEventListener("keydown", (event) => event.stopPropagation());
+  dialog.addEventListener("keyup", (event) => event.stopPropagation());
+  dialog.addEventListener("wheel", (event) => event.preventDefault(), { passive: false });
+  reload.addEventListener("click", () => location.reload());
+
+  function finish() {
+    delete dialog.dataset.starting;
+    delete document.documentElement.dataset.toolLoading;
+    window.removeEventListener("error", fail, true);
+    window.removeEventListener("vite:preloadError", fail);
+    if (!dialog.hasAttribute("data-operation") && !dialog.hasAttribute("data-failed")) dialog.close();
+  }
+
+  function fail(event) {
+    if (event.type === "error" && !(event instanceof ErrorEvent)
+      && !(event.target instanceof HTMLScriptElement && event.target.type === "module")) return;
+    dialog.dataset.failed = "";
+    if (!dialog.matches(":modal")) {
+      dialog.close();
+      dialog.showModal();
+    }
+    dialog.querySelector("#site-loading-message").textContent = "This tool couldn’t load.";
+    cancel.hidden = true;
+    reload.hidden = false;
+    reload.focus();
+    finish();
+  }
+
+  if (layout) {
+    dialog.addEventListener("webcad:page-ready", finish, { once: true });
+    window.addEventListener("error", fail, true);
+    window.addEventListener("vite:preloadError", fail);
+  } else {
+    document.addEventListener("DOMContentLoaded", finish, { once: true });
+  }
+})();
+</script>
+
+    <link rel="preload" as="image" href="/assets/webcad-mark-q6V_46RK.svg"/><header class="site-header"><nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt=""/> WebCAD</a><a href="/workspace/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> Workspace</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions" inert=""><div data-site-settings=""></div><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav></header>
+    <main class="container content-section">
+      <h1>Page not found</h1>
+      <p>Check the address or choose a tool from the WebCAD home page.</p>
+      <a class="button button-primary" href="/#tools">Browse WebCAD tools</a>
+    </main>
+    <footer class="site-page-footer"><a href="/">WebCAD home</a></footer>
+  </body>
+</html>

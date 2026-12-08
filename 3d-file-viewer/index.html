@@ -1,55 +1,67 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/webcad-mark-q6V_46RK.svg">
+    <link rel="icon" type="image/png" sizes="120x120" href="/webcad-logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="canonical" href="https://webcad.dev/3d-file-viewer/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="3D File Viewer · Inspect and Convert 3D Models · WebCAD">
+    <meta property="og:description" content="Open STL, OBJ, 3MF, GLB, and other 3D files from your device or cloud drive. Measure and convert meshes, preview G-code, or record a 360° video.">
+    <meta property="og:url" content="https://webcad.dev/3d-file-viewer/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="WebCAD">
+    <meta property="og:image" content="https://webcad.dev/assets/webcad-social-0db18a8a6e.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="WebCAD 3D tools online with a model of a motor mounting bracket">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://webcad.dev/3d-file-viewer/#page","url":"https://webcad.dev/3d-file-viewer/","name":"3D File Viewer · Inspect and Convert 3D Models · WebCAD","inLanguage":"en","isPartOf":{"@id":"https://webcad.dev/#website"},"datePublished":"2026-12-03","dateModified":"2026-12-09","breadcrumb":{"@id":"https://webcad.dev/3d-file-viewer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://webcad.dev/3d-file-viewer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webcad.dev/"},{"@type":"ListItem","position":2,"name":"3D File Viewer","item":"https://webcad.dev/3d-file-viewer/"}]}]}</script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f8f7f3" />
-    <script src="/assets/theme-init.js"></script>
+    <script>try {
+  if (localStorage.getItem("webcad.theme") === "dark") {
+    document.documentElement.dataset.theme = "dark";
+  }
+} catch {
+  // Storage may be unavailable. The page still opens in light mode.
+}
+</script>
     <title>3D File Viewer · Inspect and Convert 3D Models · WebCAD</title>
     <meta name="description" content="Open STL, OBJ, 3MF, GLB, and other 3D files from your device or cloud drive. Measure and convert meshes, preview G-code, or record a 360° video." />
-    <link rel="canonical" href="https://webcad.dev/3d-file-viewer/" />
-    <link rel="icon" type="image/svg+xml" href="/assets/webcad-mark-q6V_46RK.svg" />
-    <script type="module" crossorigin src="/assets/fileViewer-DQks5Gol.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/site-navigation-B7dZhygE.js">
-    <link rel="modulepreload" crossorigin href="/assets/react-D7XrPgaL.js">
-    <link rel="modulepreload" crossorigin href="/assets/use-length-unit-CaBWWx1A.js">
+
+    <script type="module" crossorigin src="/assets/fileViewer-CsDJ6kC6.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/site-header-Q-_7VH4q.js">
+    <link rel="modulepreload" crossorigin href="/assets/loading-tJImSNec.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-DR_UG3Xn.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-length-unit-n06VXaOK.js">
     <link rel="modulepreload" crossorigin href="/assets/three.module-BWTO2jQY.js">
     <link rel="modulepreload" crossorigin href="/assets/STLExporter-C8AUzfIt.js">
     <link rel="modulepreload" crossorigin href="/assets/STLLoader-W9ysu3_8.js">
     <link rel="modulepreload" crossorigin href="/assets/video-format-vfLqdSiA.js">
     <link rel="modulepreload" crossorigin href="/assets/BufferGeometryUtils-CkMssgle.js">
-    <link rel="modulepreload" crossorigin href="/assets/DimensionInput-C_BilYPs.js">
-    <link rel="modulepreload" crossorigin href="/assets/index-CTzfx3gE.js">
-    <link rel="modulepreload" crossorigin href="/assets/TabsList-BmURqQEy.js">
-    <link rel="modulepreload" crossorigin href="/assets/focus-E_R5kjI5.js">
+    <link rel="modulepreload" crossorigin href="/assets/DimensionInput-D0KHVBUv.js">
+    <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-CbNMl78-.js">
+    <link rel="modulepreload" crossorigin href="/assets/chevron-down-B1a0YK-L.js">
+    <link rel="modulepreload" crossorigin href="/assets/x-B3K5WaGS.js">
+    <link rel="modulepreload" crossorigin href="/assets/focus-hvWpop-D.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-2pFrXeOg.js">
-    <link rel="modulepreload" crossorigin href="/assets/folder-open-BQlqhC2Z.js">
-    <link rel="modulepreload" crossorigin href="/assets/upload-CsQu_h8R.js">
-    <link rel="modulepreload" crossorigin href="/assets/ruler-CvGorAI7.js">
-    <link rel="modulepreload" crossorigin href="/assets/camera-C_QKRHzl.js">
-    <link rel="modulepreload" crossorigin href="/assets/download-DNuAQF60.js">
-    <link rel="stylesheet" crossorigin href="/assets/site-navigation-Bdciqn5U.css">
-    <link rel="stylesheet" crossorigin href="/assets/fileViewer-DE4IpXJi.css">
-    <link rel="stylesheet" crossorigin href="/assets/guide-C8xqT5cH.css">
-    <style>:root {
-  --site-navigation-height: 42px;
+    <link rel="modulepreload" crossorigin href="/assets/folder-open-FrINkR20.js">
+    <link rel="modulepreload" crossorigin href="/assets/upload-Buv19xVy.js">
+    <link rel="modulepreload" crossorigin href="/assets/box-7Rk4Pm4l.js">
+    <link rel="modulepreload" crossorigin href="/assets/ruler-_mc7EPp2.js">
+    <link rel="modulepreload" crossorigin href="/assets/camera-ClspdSlT.js">
+    <link rel="modulepreload" crossorigin href="/assets/download-U0u1ft3h.js">
+    <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
+    <link rel="stylesheet" crossorigin href="/assets/fileViewer-5RJHwf7Z.css">
+    <link rel="stylesheet" crossorigin href="/assets/guide-CI1MlRjo.css">
+    <style>html[data-tool-loading] #root, #root:not(:empty) {
+  min-height: calc(100dvh - var(--site-navigation-height));
 }
-
-html[data-tool-loading] body:has(> #root) {
-  margin: 0;
-}
-
-html[data-tool-loading] #root, #root:not(:empty) {
+html[data-tool-loading="embedded"] #root, .fv-embedded #root:not(:empty) {
   min-height: 100dvh;
-}
-
-html[data-tool-loading] #root:empty::before {
-  content: "";
-  display: block;
-  box-sizing: border-box;
-  height: var(--site-navigation-height);
-  border-bottom: 1px solid var(--theme-border, #e8eaed);
-  background: var(--theme-surface, #fff);
 }
 
 html[data-tool-loading] #root:empty::after {
@@ -90,16 +102,8 @@ html[data-tool-loading="workspace"] #root:empty::after {
   }
 }
 
-html[data-tool-loading="embedded"] #root:empty::before {
-  display: none;
-}
-
 html[data-tool-loading="embedded"] #root:empty::after {
   height: 100dvh;
-}
-
-#site-navigation {
-  min-height: var(--site-navigation-height);
 }
 
 .site-loading {
@@ -126,6 +130,23 @@ html[data-tool-loading="embedded"] #root:empty::after {
   animation: site-loading-appear 0s 120ms both;
 }
 
+.site-loading[open]:not(:modal) {
+  inset: auto 12px 12px auto;
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 24px);
+  padding: 0;
+  pointer-events: none;
+  cursor: auto;
+}
+.site-loading[open]:not(:modal) .site-loading-panel {
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--theme-border, #d3d8df);
+  border-radius: 8px;
+  background: var(--theme-surface, #fff);
+}
+
 .site-loading::backdrop {
   background: var(--theme-backdrop, #eef2f6a6);
   backdrop-filter: blur(5px);
@@ -149,6 +170,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
 }
 
 .site-loading-panel button {
+  min-height: 44px;
   padding: 5px 12px;
   border: 1px solid var(--theme-border-strong, #d3d8df);
   border-radius: 6px;
@@ -213,7 +235,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
   if (layout) document.documentElement.dataset.toolLoading = embedded ? "embedded" : layout;
 
   dialog.dataset.starting = "";
-  dialog.showModal();
+  if (layout) dialog.show();
 
   const cancel = dialog.querySelector("[data-loading-cancel]");
   const reload = dialog.querySelector("[data-loading-reload]");
@@ -238,6 +260,10 @@ html[data-tool-loading="embedded"] #root:empty::after {
     if (event.type === "error" && !(event instanceof ErrorEvent)
       && !(event.target instanceof HTMLScriptElement && event.target.type === "module")) return;
     dialog.dataset.failed = "";
+    if (!dialog.matches(":modal")) {
+      dialog.close();
+      dialog.showModal();
+    }
     dialog.querySelector("#site-loading-message").textContent = "This tool couldn’t load.";
     cancel.hidden = true;
     reload.hidden = false;
@@ -255,15 +281,18 @@ html[data-tool-loading="embedded"] #root:empty::after {
 })();
 </script>
 
+    <link rel="preload" as="image" href="/assets/webcad-mark-q6V_46RK.svg"/><header class="site-header"><nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt=""/> WebCAD</a><a href="/workspace/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> Workspace</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/" aria-current="page"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions" inert=""><div data-site-settings=""></div><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav></header>
+    <main class="site-main">
     <div id="root"></div>
     <article class="tool-guide" id="viewer-guide" aria-labelledby="viewer-guide-title">
       <div class="tool-guide-inner">
-        <h2 id="viewer-guide-title">Using the 3D File Viewer</h2>
-        <p class="tool-guide-answer">Inspect 3D models, preview G-code, convert files, or record video. Use <a href="/stl-viewer-online/">Model Stand</a> to record a turntable video with studio shadows.</p>
-        <p>Open 3D previews and supported downloads from other sites in WebCAD with the browser extension.</p>
+        <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">3D File Viewer</li></ol></nav>
+        <h1 id="viewer-guide-title">3D File Viewer</h1>
+        <p class="tool-guide-answer">Inspect 3D models, preview G-code, convert files, or record video. Use <a href="/stl-viewer-online/">STL Viewer Online</a> to record a turntable video with studio shadows.</p>
+        <p><a href="/install/">Install the browser extension</a> to open supported downloads from other sites. The <a href="/welcome/#usage">Chrome guide</a> shows how to open a file from a page or the browser toolbar.</p>
         <a class="tool-guide-button" href="https://chromewebstore.google.com/detail/3d-file-viewer/gijjoajilpbenjlajijbpgemmjddcgii">Get it on the Chrome Web Store</a>
         <section>
-          <h3>Open a model</h3>
+          <h2>Open a model</h2>
           <p>Open STL, OBJ, FBX, PLY, 3MF, GLB, glTF, DAE, 3DS, AMF, OFF, WRL, or dotBIM. Select an OBJ and its MTL and textures together, or open the folder or ZIP that contains them. For glTF, include any separate buffers and images.</p>
           <p>Choose <strong>Open URL</strong> to paste a model URL or a file link from Google Drive, Dropbox, OneDrive, or SharePoint. Box requires a direct download link. Use the Chrome extension with a signed-in browser session for restricted files you can download. Add related file links on separate lines.</p>
           <p>Use <strong>Recent files</strong> to reopen a local model and its resources from the same browser.</p>
@@ -273,20 +302,23 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <p>File sets can be up to 100 MiB and 1,024 files after unpacking. Binary STL files can contain up to two million triangles. Other models can contain up to one million triangles and three million vertices. After an online visit, you can reload the cached viewer offline and open local models.</p>
         </section>
         <section>
-          <h3>Inspect, measure, and export</h3>
+          <h2>Inspect, measure, and export</h2>
           <p>Drag to orbit, scroll to zoom, or right-drag to pan. Adjust rotation speed with <strong>Orbit sensitivity</strong> in Display. Open <strong>Meshes</strong> to hide or isolate a part. To measure a distance, select two points with <strong>Measure</strong> on. Set File units for formats such as STL that have no declared unit.</p>
           <p>Use <strong>Convert</strong> to export a model. Set Scale factor to 2 to double the exported dimensions. <strong>Snapshot</strong> saves a PNG. The Print panel estimates material use and cost from enclosed volume.</p>
         </section>
         <section>
-          <h3>Record a model video</h3>
+          <h2>Record a model video</h2>
           <p>Frame the model, then open <strong>Video</strong>. Start with a four-second 360° turntable or choose Cinematic orbit, Beat cuts, or Spiral rise. Preview the motion before recording. Choose an available MP4 or WebM format, then download the clip from the preview.</p>
         </section>
         <section>
-          <h3>Preview a print toolpath</h3>
+          <h2>Preview a print toolpath</h2>
           <p>Open a text G-code file (.gcode, .gco, or .g). Move the Layer slider to inspect the extrusion at a given height. Turn on <strong>Show travel</strong> to see moves made without extrusion, or turn off <strong>Include earlier layers</strong> to view just the selected layer. For binary G-code, export the text version from your slicer.</p>
         </section>
         <p><a href="#root">Return to the viewer</a> · <a href="/stl-file-editor/">Edit an STL mesh</a> · <a href="/dxf-viewer/">Open a DXF drawing</a> · <a href="/3d-file-viewer/third-party-notices.txt">Third-party notices</a></p>
+        <p class="site-updated"><span>Updated <time datetime="2026-12-09">09.12.2026</time></span> <span>Published <time datetime="2026-12-03">03.12.2026</time></span></p>
       </div>
     </article>
+    </main>
+    <footer class="site-page-footer"><a href="/about/">About WebCAD</a></footer>
   </body>
 </html>

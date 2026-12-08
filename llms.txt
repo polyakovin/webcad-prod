@@ -1,0 +1,28 @@
+# WebCAD
+
+> WebCAD provides browser tools for 3D modeling, file conversion, drawing inspection, and model presentation.
+
+## Tools
+
+- [Workspace](https://webcad.dev/workspace/)
+- [STL File Editor](https://webcad.dev/stl-file-editor/)
+- [Gear Generator](https://webcad.dev/gear-generator/)
+- [STL Boolean Operations](https://webcad.dev/stl-boolean-operations/)
+- [SVG to STL](https://webcad.dev/svg-to-stl/)
+- [3D File Viewer](https://webcad.dev/3d-file-viewer/)
+- [STL Viewer Online](https://webcad.dev/stl-viewer-online/)
+- [DXF Viewer](https://webcad.dev/dxf-viewer/)
+- [3D Text Generator](https://webcad.dev/3d-text-generator/)
+
+## Extension
+
+- [Install the browser extension](https://webcad.dev/install/)
+- [3D File Viewer for Chrome](https://webcad.dev/welcome/)
+- [3D File Viewer on the Chrome Web Store](https://chromewebstore.google.com/detail/3d-file-viewer/gijjoajilpbenjlajijbpgemmjddcgii)
+
+## About and policies
+
+- [About WebCAD](https://webcad.dev/about/)
+- [Privacy Policy](https://webcad.dev/privacy-policy/)
+- [Terms of Use](https://webcad.dev/terms-of-use/)
+- [Refund Policy](https://webcad.dev/refund-policy/)
