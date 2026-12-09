@@ -33,16 +33,18 @@
   <title>STL Viewer Online for OBJ, 3MF and Turntable Video</title>
 
 
-  <script type="module" crossorigin src="/assets/modelStand-BK8_GKBd.js"></script>
+  <script type="module" crossorigin src="/assets/modelStand-BbE8xWEn.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/site-header-Q-_7VH4q.js">
   <link rel="modulepreload" crossorigin href="/assets/loading-tJImSNec.js">
   <link rel="modulepreload" crossorigin href="/assets/three.module-BWTO2jQY.js">
   <link rel="modulepreload" crossorigin href="/assets/STLExporter-C8AUzfIt.js">
   <link rel="modulepreload" crossorigin href="/assets/viewer-source-7-ADgUih.js">
+  <link rel="modulepreload" crossorigin href="/assets/site-toast-C8iITnpD.js">
   <link rel="modulepreload" crossorigin href="/assets/STLLoader-W9ysu3_8.js">
   <link rel="modulepreload" crossorigin href="/assets/video-format-vfLqdSiA.js">
   <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
-  <link rel="stylesheet" crossorigin href="/assets/modelStand-QKgL_Vt5.css">
+  <link rel="stylesheet" crossorigin href="/assets/site-toast-CdG0YzU4.css">
+  <link rel="stylesheet" crossorigin href="/assets/modelStand-BzUoNRfp.css">
   <link rel="stylesheet" crossorigin href="/assets/guide-CI1MlRjo.css">
   <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
@@ -290,7 +292,6 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <button class="upload-button" id="upload-button"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg><strong>Open model</strong><span>or drop it here</span><span class="file-types">STL · OBJ · 3MF <span>up to 500 MiB</span></span></button>
           <input type="file" id="file-input" accept=".stl,.obj,.3mf" hidden>
           <p class="local-label">Files stay on your device</p>
-          <p class="error-message" id="file-error" role="alert" hidden></p>
           <div class="model-info"><span id="file-name">Spiral vase</span><span id="triangle-count">—</span></div>
           <div class="dimensions" id="dimensions">—</div>
           <div class="watermark-section">
@@ -300,7 +301,6 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <div class="watermark-section music-section">
             <label class="switch-row" for="music-enabled"><span>Background music</span><input id="music-enabled" type="checkbox" role="switch"><span class="switch-track" aria-hidden="true"></span></label>
             <p class="watermark-caption" id="music-status" role="status">Rotating Form · off</p>
-            <p class="error-message" id="music-error" role="alert" hidden>Could not play Rotating Form. Turn Background music on again to retry.</p>
           </div>
           <div class="watermark-section lighting-section">
             <label class="switch-row" for="lighting-enabled"><span>Studio shadows</span><input id="lighting-enabled" type="checkbox" role="switch"><span class="switch-track" aria-hidden="true"></span></label>
@@ -358,7 +358,6 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <div class="export-progress" id="export-progress" role="progressbar" aria-label="Video recording progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span id="export-progress-bar"></span></div>
           <p class="rotation-status" id="export-status" role="status">Turntable · 30 s · full rotation</p>
           <p class="control-note">Cinematic orbit, Beat cuts and Spiral rise each last 20 seconds and follow Rotating Form at 96 BPM. The track starts from the beginning in previews and recordings.</p>
-          <p class="error-message" id="export-error" role="alert" hidden></p>
         </section>
         <footer class="panel-footer"><span class="iso-cube">◇</span><div>Orthographic view<span>Parallel edges stay parallel.</span></div></footer>
       </aside>
