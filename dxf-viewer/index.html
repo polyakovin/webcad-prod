@@ -6,8 +6,8 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="canonical" href="https://webcad.dev/dxf-viewer/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Online DXF Viewer for 2D Drawings and Layer Export">
-    <meta property="og:description" content="Open a 2D DXF in your browser, hide layers and measure between points. Export visible outlines as SVG or save the current view as PNG.">
+    <meta property="og:title" content="Online DWG and DXF Viewer for 2D Drawings">
+    <meta property="og:description" content="Open DWG and DXF drawings in your browser. Hide layers, measure between points, or export visible outlines as SVG or PNG.">
     <meta property="og:url" content="https://webcad.dev/dxf-viewer/">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="WebCAD">
@@ -16,7 +16,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="WebCAD 3D tools online with a model of a motor mounting bracket">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://webcad.dev/dxf-viewer/#page","url":"https://webcad.dev/dxf-viewer/","name":"Online DXF Viewer for 2D Drawings and Layer Export","inLanguage":"en","isPartOf":{"@id":"https://webcad.dev/#website"},"datePublished":"2026-11-08","dateModified":"2026-12-09","breadcrumb":{"@id":"https://webcad.dev/dxf-viewer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://webcad.dev/dxf-viewer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webcad.dev/"},{"@type":"ListItem","position":2,"name":"DXF Viewer","item":"https://webcad.dev/dxf-viewer/"}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://webcad.dev/dxf-viewer/#page","url":"https://webcad.dev/dxf-viewer/","name":"Online DWG and DXF Viewer for 2D Drawings","inLanguage":"en","isPartOf":{"@id":"https://webcad.dev/#website"},"datePublished":"2026-11-08","dateModified":"2026-12-09","breadcrumb":{"@id":"https://webcad.dev/dxf-viewer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://webcad.dev/dxf-viewer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webcad.dev/"},{"@type":"ListItem","position":2,"name":"DXF Viewer","item":"https://webcad.dev/dxf-viewer/"}]}]}</script>
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -29,25 +29,24 @@
   // Storage may be unavailable. The page still opens in light mode.
 }
 </script>
-    <meta name="description" content="Open a 2D DXF in your browser, hide layers and measure between points. Export visible outlines as SVG or save the current view as PNG." />
-    <title>Online DXF Viewer for 2D Drawings and Layer Export</title>
+    <meta name="description" content="Open DWG and DXF drawings in your browser. Hide layers, measure between points, or export visible outlines as SVG or PNG." />
+    <title>Online DWG and DXF Viewer for 2D Drawings</title>
 
 
-    <script type="module" crossorigin src="/assets/dxfViewer-CZY7UoPo.js"></script>
+    <script type="module" crossorigin src="/assets/dxfViewer-D3wZEubA.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-Q-_7VH4q.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-tJImSNec.js">
     <link rel="modulepreload" crossorigin href="/assets/react-DR_UG3Xn.js">
     <link rel="modulepreload" crossorigin href="/assets/use-length-unit-n06VXaOK.js">
     <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-CbNMl78-.js">
-    <link rel="modulepreload" crossorigin href="/assets/ruler-_mc7EPp2.js">
-    <link rel="modulepreload" crossorigin href="/assets/minus-CY7YLUod.js">
+    <link rel="modulepreload" crossorigin href="/assets/ruler-SyIBGNi6.js">
     <link rel="modulepreload" crossorigin href="/assets/focus-hvWpop-D.js">
     <link rel="modulepreload" crossorigin href="/assets/plus-CsLpnd3X.js">
-    <link rel="modulepreload" crossorigin href="/assets/camera-ClspdSlT.js">
     <link rel="modulepreload" crossorigin href="/assets/download-U0u1ft3h.js">
+    <link rel="modulepreload" crossorigin href="/assets/dxf-viewer-CSWSSUvt.js">
     <link rel="modulepreload" crossorigin href="/assets/file-up-peDbjGbP.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
-    <link rel="stylesheet" crossorigin href="/assets/dxfViewer-BlE5InV2.css">
+    <link rel="stylesheet" crossorigin href="/assets/dxf-viewer-DsNat9Y8.css">
     <link rel="stylesheet" crossorigin href="/assets/guide-CI1MlRjo.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
@@ -281,12 +280,12 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">DXF Viewer</li></ol></nav>
         <header>
           <h1 id="tool-guide-title">DXF Viewer</h1>
-          <p class="tool-guide-answer">Open an ASCII DXF to inspect layers, measure between points and save the drawing as an SVG or the current view as a PNG.</p>
+          <p class="tool-guide-answer">Open DWG or DXF to inspect layers, measure between points and save the visible outlines as SVG or the current view as PNG.</p>
         </header>
         <section>
           <h2>Isolate the geometry you need</h2>
           <ol>
-            <li>Click “Open DXF” or drop an ASCII DXF on the viewer. Use “Load sample drawing” to return to the mounting plate.</li>
+            <li>Click “Open drawing” or drop a DWG or DXF on the viewer. Use “Load sample drawing” to return to the mounting plate.</li>
             <li>Pan by dragging and zoom with the wheel. Use “Fit drawing” to frame the visible outlines.</li>
             <li>Toggle layers in “Layers”. The view stays in place. Use “Fit drawing” to frame the layers still visible.</li>
             <li>Click “Measure” and pick two points to see the distance and X and Y offsets. Zoom in before picking points for a closer reading.</li>
@@ -303,9 +302,9 @@ html[data-tool-loading="embedded"] #root:empty::after {
         </section>
         <section>
           <h2>What changes in the SVG?</h2>
-          <p>Download SVG for the visible outlines. Keep the DXF when you need the original layers and drawing entities in a CAD editor.</p>
+          <p>Download SVG for the visible outlines. Keep the original DWG or DXF to edit layers and drawing entities in a CAD editor.</p>
           <table>
-            <thead><tr><th scope="col">Criterion</th><th scope="col">Source DXF</th><th scope="col">Exported SVG</th></tr></thead>
+            <thead><tr><th scope="col">Criterion</th><th scope="col">Source drawing</th><th scope="col">Exported SVG</th></tr></thead>
             <tbody>
               <tr><th scope="row">Content</th><td>Original drawing and layer settings</td><td>Visible supported outlines only</td></tr>
               <tr><th scope="row">Size</th><td>Drawing coordinates and units when declared</td><td>Physical scale when the DXF units are recognized</td></tr>
@@ -313,19 +312,18 @@ html[data-tool-loading="embedded"] #root:empty::after {
           </table>
         </section>
         <section>
-          <h2>Which DXF files open?</h2>
-          <p>The viewer reads ASCII DXF up to 5 MiB. It draws planar lines, circles, arcs, ellipses and 2D polylines from model space. When the viewer reports a partial drawing, expand the message to see which entities it skipped and why. For editing layers, text and dimensions, see <a href="https://dokuwiki.librecad.org/doku.php/start">LibreCAD</a>.</p>
+          <h2>Which drawings open?</h2>
+          <p>The viewer reads DWG and text or binary DXF up to 5 MiB. It shows supported model-space geometry in the XY plane, including lines, arcs, circles, ellipses and polylines. DWG curves are drawn as line segments. Expand the partial drawing message to see skipped entities.</p>
         </section>
         <section>
           <h2>Frequently asked questions</h2>
-          <h3>Can I open a DXF file online without uploading it?</h3>
+          <h3>Can I open a drawing without uploading it?</h3>
           <p>Yes. The viewer parses the file locally in your browser.</p>
-          <h3>Can I open a DWG or binary DXF?</h3>
-          <p>Export the drawing as ASCII DXF in your CAD editor, then open it here.</p>
           <h3>Does zoom change the exported SVG?</h3>
           <p>The SVG uses the bounds of the visible geometry. Export PNG to capture your current zoom and position with the layer colors.</p>
-          <h3>What if the DXF has no units?</h3>
-          <p>The readout uses drawing units. Check a known dimension in the receiving application before using the SVG at a physical size.</p>
+          <h3>Which units does the viewer use?</h3>
+          <p>DXF measurements convert to your selected length unit when the file declares a recognized unit. DWG and unitless DXF measurements use drawing units.</p>
+          <p>If you export an SVG in drawing units, check a known dimension in the receiving application before using it at a physical size.</p>
         </section>
         <section>
           <h2>See also</h2>
@@ -338,7 +336,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
         </section>
         <section class="tool-guide-cta">
           <h2>Open your drawing</h2>
-          <p>Use the sample plate or load an ASCII DXF to check its layers.</p>
+          <p>Use the sample plate or load a DWG or DXF to check its layers.</p>
           <a class="tool-guide-button" href="#root">Use DXF Viewer</a>
         </section>
         <p class="site-updated"><span>Updated <time datetime="2026-12-09">09.12.2026</time></span> <span>Published <time datetime="2026-11-08">08.11.2026</time></span></p>

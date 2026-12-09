@@ -7,7 +7,7 @@
     <link rel="canonical" href="https://webcad.dev/3d-file-viewer/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="3D File Viewer · Inspect and Convert 3D Models · WebCAD">
-    <meta property="og:description" content="Open STL, OBJ, 3MF, GLB, and other 3D files from your device or cloud drive. Measure and convert meshes, preview G-code, or record a 360° video.">
+    <meta property="og:description" content="Open 3D models, DWG and DXF drawings, or G-code from your device or cloud drive. Measure drawings, convert meshes, or record model videos.">
     <meta property="og:url" content="https://webcad.dev/3d-file-viewer/">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="WebCAD">
@@ -30,32 +30,34 @@
 }
 </script>
     <title>3D File Viewer · Inspect and Convert 3D Models · WebCAD</title>
-    <meta name="description" content="Open STL, OBJ, 3MF, GLB, and other 3D files from your device or cloud drive. Measure and convert meshes, preview G-code, or record a 360° video." />
+    <meta name="description" content="Open 3D models, DWG and DXF drawings, or G-code from your device or cloud drive. Measure drawings, convert meshes, or record model videos." />
 
-    <script type="module" crossorigin src="/assets/fileViewer-CsDJ6kC6.js"></script>
+    <script type="module" crossorigin src="/assets/fileViewer-DXlgepLT.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-Q-_7VH4q.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-tJImSNec.js">
     <link rel="modulepreload" crossorigin href="/assets/react-DR_UG3Xn.js">
     <link rel="modulepreload" crossorigin href="/assets/use-length-unit-n06VXaOK.js">
+    <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-CbNMl78-.js">
+    <link rel="modulepreload" crossorigin href="/assets/ruler-SyIBGNi6.js">
+    <link rel="modulepreload" crossorigin href="/assets/focus-hvWpop-D.js">
+    <link rel="modulepreload" crossorigin href="/assets/plus-CsLpnd3X.js">
+    <link rel="modulepreload" crossorigin href="/assets/download-U0u1ft3h.js">
+    <link rel="modulepreload" crossorigin href="/assets/dxf-viewer-CSWSSUvt.js">
     <link rel="modulepreload" crossorigin href="/assets/three.module-BWTO2jQY.js">
     <link rel="modulepreload" crossorigin href="/assets/STLExporter-C8AUzfIt.js">
     <link rel="modulepreload" crossorigin href="/assets/STLLoader-W9ysu3_8.js">
     <link rel="modulepreload" crossorigin href="/assets/video-format-vfLqdSiA.js">
     <link rel="modulepreload" crossorigin href="/assets/BufferGeometryUtils-CkMssgle.js">
     <link rel="modulepreload" crossorigin href="/assets/DimensionInput-D0KHVBUv.js">
-    <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-CbNMl78-.js">
     <link rel="modulepreload" crossorigin href="/assets/chevron-down-B1a0YK-L.js">
     <link rel="modulepreload" crossorigin href="/assets/x-B3K5WaGS.js">
-    <link rel="modulepreload" crossorigin href="/assets/focus-hvWpop-D.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-2pFrXeOg.js">
     <link rel="modulepreload" crossorigin href="/assets/folder-open-FrINkR20.js">
     <link rel="modulepreload" crossorigin href="/assets/upload-Buv19xVy.js">
     <link rel="modulepreload" crossorigin href="/assets/box-7Rk4Pm4l.js">
-    <link rel="modulepreload" crossorigin href="/assets/ruler-_mc7EPp2.js">
-    <link rel="modulepreload" crossorigin href="/assets/camera-ClspdSlT.js">
-    <link rel="modulepreload" crossorigin href="/assets/download-U0u1ft3h.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
-    <link rel="stylesheet" crossorigin href="/assets/fileViewer-5RJHwf7Z.css">
+    <link rel="stylesheet" crossorigin href="/assets/dxf-viewer-DsNat9Y8.css">
+    <link rel="stylesheet" crossorigin href="/assets/fileViewer-CtCfDM_c.css">
     <link rel="stylesheet" crossorigin href="/assets/guide-CI1MlRjo.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
@@ -288,9 +290,14 @@ html[data-tool-loading="embedded"] #root:empty::after {
       <div class="tool-guide-inner">
         <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">3D File Viewer</li></ol></nav>
         <h1 id="viewer-guide-title">3D File Viewer</h1>
-        <p class="tool-guide-answer">Inspect 3D models, preview G-code, convert files, or record video. Use <a href="/stl-viewer-online/">STL Viewer Online</a> to record a turntable video with studio shadows.</p>
+        <p class="tool-guide-answer">Inspect 3D models, open DWG and DXF drawings, or preview G-code. Use <a href="/stl-viewer-online/">STL Viewer Online</a> to record a turntable video with studio shadows.</p>
         <p><a href="/install/">Install the browser extension</a> to open supported downloads from other sites. The <a href="/welcome/#usage">Chrome guide</a> shows how to open a file from a page or the browser toolbar.</p>
         <a class="tool-guide-button" href="https://chromewebstore.google.com/detail/3d-file-viewer/gijjoajilpbenjlajijbpgemmjddcgii">Get it on the Chrome Web Store</a>
+        <section>
+          <h2>Open a DWG or DXF drawing</h2>
+          <p>Choose <strong>Open files</strong> or drop a DWG or DXF up to 5 MiB. The viewer reads text and binary DXF and shows supported 2D model-space geometry. Expand the partial drawing message to see any reported omissions.</p>
+          <p>Hide layers, measure between two points, or save the visible outlines as SVG. Export PNG saves the current view. Local drawings are read in your browser.</p>
+        </section>
         <section>
           <h2>Open a model</h2>
           <p>Open STL, OBJ, FBX, PLY, 3MF, GLB, glTF, DAE, 3DS, AMF, OFF, WRL, or dotBIM. Select an OBJ and its MTL and textures together, or open the folder or ZIP that contains them. For glTF, include any separate buffers and images.</p>
@@ -314,7 +321,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <h2>Preview a print toolpath</h2>
           <p>Open a text G-code file (.gcode, .gco, or .g). Move the Layer slider to inspect the extrusion at a given height. Turn on <strong>Show travel</strong> to see moves made without extrusion, or turn off <strong>Include earlier layers</strong> to view just the selected layer. For binary G-code, export the text version from your slicer.</p>
         </section>
-        <p><a href="#root">Return to the viewer</a> · <a href="/stl-file-editor/">Edit an STL mesh</a> · <a href="/dxf-viewer/">Open a DXF drawing</a> · <a href="/3d-file-viewer/third-party-notices.txt">Third-party notices</a></p>
+        <p><a href="#root">Return to the viewer</a> · <a href="/stl-file-editor/">Edit an STL mesh</a> · <a href="/dxf-viewer/">Open a sample drawing</a> · <a href="/3d-file-viewer/third-party-notices.txt">Third-party notices</a> · <a href="/3d-file-viewer/dwg-decoder-notices.txt">DWG decoder licenses</a></p>
         <p class="site-updated"><span>Updated <time datetime="2026-12-09">09.12.2026</time></span> <span>Published <time datetime="2026-12-03">03.12.2026</time></span></p>
       </div>
     </article>
