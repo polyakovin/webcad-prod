@@ -33,20 +33,22 @@
     <title>Online DWG and DXF Viewer for 2D Drawings</title>
 
 
-    <script type="module" crossorigin src="/assets/dxfViewer-D3wZEubA.js"></script>
+    <script type="module" crossorigin src="/assets/dxfViewer-Cjqjr96y.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-Q-_7VH4q.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-tJImSNec.js">
     <link rel="modulepreload" crossorigin href="/assets/react-DR_UG3Xn.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
     <link rel="modulepreload" crossorigin href="/assets/use-length-unit-n06VXaOK.js">
     <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-CbNMl78-.js">
     <link rel="modulepreload" crossorigin href="/assets/ruler-SyIBGNi6.js">
     <link rel="modulepreload" crossorigin href="/assets/focus-hvWpop-D.js">
     <link rel="modulepreload" crossorigin href="/assets/plus-CsLpnd3X.js">
+    <link rel="modulepreload" crossorigin href="/assets/box-7Rk4Pm4l.js">
     <link rel="modulepreload" crossorigin href="/assets/download-U0u1ft3h.js">
-    <link rel="modulepreload" crossorigin href="/assets/dxf-viewer-CSWSSUvt.js">
+    <link rel="modulepreload" crossorigin href="/assets/dxf-viewer-zkCAf__1.js">
     <link rel="modulepreload" crossorigin href="/assets/file-up-peDbjGbP.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
-    <link rel="stylesheet" crossorigin href="/assets/dxf-viewer-DsNat9Y8.css">
+    <link rel="stylesheet" crossorigin href="/assets/dxf-viewer-BAECDXdp.css">
     <link rel="stylesheet" crossorigin href="/assets/guide-CI1MlRjo.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
@@ -289,7 +291,8 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <li>Pan by dragging and zoom with the wheel. Use “Fit drawing” to frame the visible outlines.</li>
             <li>Toggle layers in “Layers”. The view stays in place. Use “Fit drawing” to frame the layers still visible.</li>
             <li>Click “Measure” and pick two points to see the distance and X and Y offsets. Zoom in before picking points for a closer reading.</li>
-            <li>Click “Export SVG” for the visible outlines or “Export PNG” for an image of the current view.</li>
+            <li>Click “Preview in 3D” to extrude the visible closed contours at a thickness you choose. Open paths and text stay in the drawing.</li>
+            <li>Click “Export SVG” for the visible outlines and DXF labels or “Export PNG” for an image of the current view.</li>
           </ol>
         </section>
         <figure><img src="/assets/dxf-vL2qMo7X.webp" width="1380" height="870" loading="lazy" alt="Mounting plate DXF with its outer outline, circular cutouts, centerlines and their layer controls."><figcaption>The sample mounting plate has Outline, Cutouts and Centerlines layers. Its visible size is 120 × 66 mm.</figcaption></figure>
@@ -313,7 +316,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
         </section>
         <section>
           <h2>Which drawings open?</h2>
-          <p>The viewer reads DWG and text or binary DXF up to 5 MiB. It shows supported model-space geometry in the XY plane, including lines, arcs, circles, ellipses and polylines. DWG curves are drawn as line segments. Expand the partial drawing message to see skipped entities.</p>
+          <p>The viewer reads DWG and text or binary DXF up to 5 MiB. It shows supported model-space geometry in the XY plane, including lines, arcs, circles, ellipses and polylines. DXF single-line text uses a substitute font. DWG curves are drawn as line segments. Expand the partial drawing message to see skipped entities.</p>
         </section>
         <section>
           <h2>Frequently asked questions</h2>
