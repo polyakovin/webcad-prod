@@ -33,26 +33,26 @@
     <title>STL Boolean Operations to Join or Cut Two Meshes Online</title>
 
 
-    <script type="module" crossorigin src="/assets/booleanOperations-Bu_BTlfa.js"></script>
+    <script type="module" crossorigin src="/assets/booleanOperations-DQeMP_AG.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-DdHzZ2pg.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-wN_7Bcup.js">
     <link rel="modulepreload" crossorigin href="/assets/react-CRS6Nvih.js">
     <link rel="modulepreload" crossorigin href="/assets/three.module-BWTO2jQY.js">
     <link rel="modulepreload" crossorigin href="/assets/tool-tooltip-BXRXpSmQ.js">
-    <link rel="modulepreload" crossorigin href="/assets/ToolButton-yWbHWj4Q.js">
+    <link rel="modulepreload" crossorigin href="/assets/ToolButton-CNkuLhDe.js">
     <link rel="modulepreload" crossorigin href="/assets/DimensionInput-DPV_hOTl.js">
     <link rel="modulepreload" crossorigin href="/assets/viewer-source-DlGqn5dA.js">
-    <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-Dbwc6yLW.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-B7_SGSAC.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-2pFrXeOg.js">
     <link rel="modulepreload" crossorigin href="/assets/mesh-DfRbQtq8.js">
-    <link rel="modulepreload" crossorigin href="/assets/box-BUqMZn6I.js">
-    <link rel="modulepreload" crossorigin href="/assets/focus-CIqOMnEp.js">
+    <link rel="modulepreload" crossorigin href="/assets/box-bvqRePx3.js">
+    <link rel="modulepreload" crossorigin href="/assets/focus-D5w7NHEB.js">
     <link rel="modulepreload" crossorigin href="/assets/STLExporter-C8AUzfIt.js">
     <link rel="modulepreload" crossorigin href="/assets/solid-DIMiFzv8.js">
-    <link rel="modulepreload" crossorigin href="/assets/x-D3i3v3ph.js">
-    <link rel="modulepreload" crossorigin href="/assets/download-C17dOY9B.js">
-    <link rel="modulepreload" crossorigin href="/assets/layers-BYbFZhcp.js">
-    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-OeJ2dwgd.js">
+    <link rel="modulepreload" crossorigin href="/assets/x-G4E52P6G.js">
+    <link rel="modulepreload" crossorigin href="/assets/download-D6UREg48.js">
+    <link rel="modulepreload" crossorigin href="/assets/layers-B83tIuAP.js">
+    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-C6NGQWcL.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-C3iddXYy.css">
     <link rel="stylesheet" crossorigin href="/assets/loading-CI1MlRjo.css">
     <link rel="stylesheet" crossorigin href="/assets/tool-tooltip-H-AI5BIL.css">
@@ -248,52 +248,52 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">STL Boolean Operations</li></ol></nav>
         <header>
           <h1 id="tool-guide-title">STL Boolean Operations</h1>
-          <p class="tool-guide-answer">Use <strong>STL boolean operations</strong> to join two closed meshes, cut the second out of the first or keep only their overlap, then download the resulting STL.</p>
+          <p class="tool-guide-answer">Use <strong>STL boolean operations</strong> to join two closed meshes, cut the second out of the first or keep only their overlap, then download the resulting STL.</p>
         </header>
         <section>
-          <h2>Place the solids and calculate</h2>
+          <h2>Place the solids and calculate</h2>
           <ol>
-            <li>On the opening screen, choose or drop an STL for “Model A” and another for “Model B”. For a cut, A is the part you want to keep and B is the cutter.</li>
-            <li>In the right panel, open “Place model B” and enter an “Offset” or “Rotation about center” when the models need to line up. You can see B move in the preview before calculating.</li>
+            <li>On the opening screen, choose or drop an STL for “Model A” and another for “Model B”. For a cut, A is the part you want to keep and B is the cutter.</li>
+            <li>In the right panel, open “Place model B” and enter an “Offset” or “Rotation about center” when the models need to line up. You can see B move in the preview before calculating.</li>
             <li>Pick “Union”, “Subtract” or “Intersect”, then click “Calculate”.</li>
-            <li>Switch between “Inputs” and “Result” above the preview to check the cut or join. Use “Download STL” in the top toolbar to save the result.</li>
+            <li>Switch between “Inputs” and “Result” above the preview to check the cut or join. Use “Download STL” in the top toolbar to save the result.</li>
           </ol>
         </section>
-        <figure><img src="/assets/boolean-chooser-DOyVVRTa.webp" width="1380" height="870" loading="lazy" alt="The Boolean Operations opening screen with separate STL pickers for Model A and Model B."><figcaption>For a subtraction, load the part to keep as A and the cutter as B.</figcaption></figure>
-        <figure><img src="/assets/boolean-DcdHKym_.webp" width="1380" height="870" loading="lazy" alt="Subtract result showing a rectangular plate with a round through-hole and the two source STL thumbnails."><figcaption>The cylinder passes through the plate. Subtract leaves a round hole at the cylinder's location.</figcaption></figure>
+        <figure><img src="/assets/boolean-chooser-DOyVVRTa.webp" width="1380" height="870" loading="lazy" alt="The Boolean Operations opening screen with separate STL pickers for Model A and Model B."><figcaption>For a subtraction, load the part to keep as A and the cutter as B.</figcaption></figure>
+        <figure><img src="/assets/boolean-DcdHKym_.webp" width="1380" height="870" loading="lazy" alt="Subtract result showing a rectangular plate with a round through-hole and the two source STL thumbnails."><figcaption>The cylinder passes through the plate. Subtract leaves a round hole at the cylinder's location.</figcaption></figure>
         <section>
-          <h2>What the overlap decides</h2>
-          <h3>Cut a hole in a plate</h3>
-          <p>Load a 40 × 12 × 30 plate as A and a diameter-10 cylinder as B. Point the cylinder along the 12-unit thickness, make it long enough to stick out both sides and place it away from the edges. Subtract leaves the outside dimensions of the plate intact.</p>
-          <h3>Check a collision between two parts</h3>
-          <p>Load the parts in their assembly positions and choose “Intersect”. Overlapping parts produce a mesh of the shared volume. Separated parts leave no volume and there is no STL to download.</p>
+          <h2>What the overlap decides</h2>
+          <h3>Cut a hole in a plate</h3>
+          <p>Load a 40 × 12 × 30 plate as A and a diameter-10 cylinder as B. Point the cylinder along the 12-unit thickness, make it long enough to stick out both sides and place it away from the edges. Subtract leaves the outside dimensions of the plate intact.</p>
+          <h3>Check a collision between two parts</h3>
+          <p>Load the parts in their assembly positions and choose “Intersect”. Overlapping parts produce a mesh of the shared volume. Separated parts leave no volume and there is no STL to download.</p>
         </section>
         <section>
-          <h2>What the STL contains</h2>
-          <p>You can export a part from the <a href="/workspace/">CAD editor</a> as an STL and use it as an operand here. Each source can be ASCII or binary STL and is limited to 25 MiB and 500,000 triangles. The download is a new binary STL in the original coordinate system. <strong>Both source files must use the same scale.</strong> Offsets use the coordinates in the files, and rotations use degrees.</p>
+          <h2>What the STL contains</h2>
+          <p>You can export a part from the <a href="/workspace/">CAD editor</a> as an STL and use it as an operand here. Each source can be ASCII or binary STL and is limited to 25 MiB and 500,000 triangles. The download is a new binary STL in the original coordinate system. <strong>Both source files must use the same scale.</strong> Offsets use the coordinates in the files, and rotations use degrees.</p>
         </section>
         <section>
-          <h2>When to use a mesh editor</h2>
-          <p>The operation needs closed, consistently oriented surfaces and takes two operands at a time. It works on meshes. For a desktop workflow that keeps a cutter object and lets you change it after previewing the result, use the free <a href="https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/booleans.html">Boolean modifier in Blender</a>.</p>
+          <h2>When to use a mesh editor</h2>
+          <p>The operation needs closed, consistently oriented surfaces and takes two operands at a time. It works on meshes. For a desktop workflow that keeps a cutter object and lets you change it after previewing the result, use the free <a href="https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/booleans.html">Boolean modifier in Blender</a>.</p>
         </section>
         <section>
           <h2>Frequently asked questions</h2>
-          <h3>How do I combine two STL files for a 3D print?</h3>
-          <p>Place the parts so they overlap and use “Union”. A union of separated parts can still leave separate shells in the output.</p>
+          <h3>How do I combine two STL files for a 3D print?</h3>
+          <p>Place the parts so they overlap and use “Union”. A union of separated parts can still leave separate shells in the output.</p>
           <h3>Can I edit STL files to cut one part with another?</h3>
-          <p>Yes. Select “Subtract” to remove B's volume from A. Swap the assigned files if you need the opposite cut.</p>
-          <h3>Does changing B update the downloaded result?</h3>
-          <p>Changing B's placement clears the previous result. Click “Calculate” again for the new position.</p>
-          <h3>Why did a cutter leave no change?</h3>
-          <p>Check the “Inputs” view for real overlap. If the sizes look wrong, check that the two exports used the same scale.</p>
+          <p>Yes. Select “Subtract” to remove B's volume from A. Swap the assigned files if you need the opposite cut.</p>
+          <h3>Does changing B update the downloaded result?</h3>
+          <p>Changing B's placement clears the previous result. Click “Calculate” again for the new position.</p>
+          <h3>Why did a cutter leave no change?</h3>
+          <p>Check the “Inputs” view for real overlap. If the sizes look wrong, check that the two exports used the same scale.</p>
         </section>
         <section>
           <h2>See also</h2>
           <ul>
-            <li><a href="/stl-file-editor/">STL File Editor</a>. Resize, drill or smooth a single part.</li>
-            <li><a href="/gear-generator/">Gear Generator</a>. Create a gear mesh to use as an operand.</li>
-            <li><a href="/svg-to-stl/">SVG to STL</a>. Build an STL cutter from a filled outline.</li>
-            <li><a href="/3d-text-generator/">3D Text Generator</a>. Make a lettering mesh to join to another part.</li>
+            <li><a href="/stl-file-editor/">STL File Editor</a>. Resize, drill or smooth a single part.</li>
+            <li><a href="/gear-generator/">Gear Generator</a>. Create a gear mesh to use as an operand.</li>
+            <li><a href="/svg-to-stl/">SVG to STL</a>. Build an STL cutter from a filled outline.</li>
+            <li><a href="/3d-text-generator/">3D Text Generator</a>. Make a lettering mesh to join to another part.</li>
           </ul>
         </section>
         <section class="tool-guide-cta">

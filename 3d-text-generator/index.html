@@ -33,12 +33,12 @@
     <title>3D Text Generator for Printable Letters and STL Files</title>
 
 
-    <script type="module" crossorigin src="/assets/textExtruder-B8R1OYUH.js"></script>
+    <script type="module" crossorigin src="/assets/textExtruder-DaKPJQj1.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-DdHzZ2pg.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-wN_7Bcup.js">
     <link rel="modulepreload" crossorigin href="/assets/react-CRS6Nvih.js">
     <link rel="modulepreload" crossorigin href="/assets/tool-tooltip-BXRXpSmQ.js">
-    <link rel="modulepreload" crossorigin href="/assets/ToolButton-yWbHWj4Q.js">
+    <link rel="modulepreload" crossorigin href="/assets/ToolButton-CNkuLhDe.js">
     <link rel="modulepreload" crossorigin href="/assets/DimensionInput-DPV_hOTl.js">
     <link rel="modulepreload" crossorigin href="/assets/use-length-unit-BwMFFzbJ.js">
     <link rel="modulepreload" crossorigin href="/assets/viewer-source-DlGqn5dA.js">
@@ -46,10 +46,10 @@
     <link rel="modulepreload" crossorigin href="/assets/three.module-BWTO2jQY.js">
     <link rel="modulepreload" crossorigin href="/assets/STLExporter-C8AUzfIt.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-2pFrXeOg.js">
-    <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-Dbwc6yLW.js">
-    <link rel="modulepreload" crossorigin href="/assets/focus-CIqOMnEp.js">
-    <link rel="modulepreload" crossorigin href="/assets/download-C17dOY9B.js">
-    <link rel="modulepreload" crossorigin href="/assets/folder-open-VHpgdjQO.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-B7_SGSAC.js">
+    <link rel="modulepreload" crossorigin href="/assets/focus-D5w7NHEB.js">
+    <link rel="modulepreload" crossorigin href="/assets/download-D6UREg48.js">
+    <link rel="modulepreload" crossorigin href="/assets/folder-open-CQhDytw9.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-C3iddXYy.css">
     <link rel="stylesheet" crossorigin href="/assets/loading-CI1MlRjo.css">
     <link rel="stylesheet" crossorigin href="/assets/tool-tooltip-H-AI5BIL.css">
@@ -245,56 +245,56 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">3D Text Generator</li></ol></nav>
         <header>
           <h1 id="tool-guide-title">3D Text Generator</h1>
-          <p class="tool-guide-answer">Use the <strong>3D Text Generator</strong> to turn typed lettering into an STL. Choose a font, set the size, depth and spacing, then check the measured result in 3D.</p>
+          <p class="tool-guide-answer">Use the <strong>3D Text Generator</strong> to turn typed lettering into an STL. Choose a font, set the size, depth and spacing, then check the measured result in 3D.</p>
         </header>
         <section>
           <h2>Set your lettering</h2>
           <ol>
-            <li>In the right panel, type in “Text”. Press Enter where the next line should start.</li>
+            <li>In the right panel, type in “Text”. Press Enter where the next line should start.</li>
             <li>Choose “Noto Sans” or “Noto Serif” under “Font”. To use your own outline font, click “Open TTF or OTF”.</li>
-            <li>Set “Font size” and “Depth”. Adjust “Letter spacing” and “Line spacing” while you check the width and height below the preview.</li>
-            <li>When the lettering appears, click “Download STL” in the top toolbar.</li>
+            <li>Set “Font size” and “Depth”. Adjust “Letter spacing” and “Line spacing” while you check the width and height below the preview.</li>
+            <li>When the lettering appears, click “Download STL” in the top toolbar.</li>
           </ol>
         </section>
-        <figure><img src="/assets/text-kz7OWXTP.webp" width="1380" height="870" loading="lazy" alt="Two lines of Noto Sans spelling ROOM and 07, previewed as separate 3D letters with a depth of 5 mm."><figcaption>ROOM and 07 set on separate lines at a 30 mm font size and 5 mm depth.</figcaption></figure>
+        <figure><img src="/assets/text-kz7OWXTP.webp" width="1380" height="870" loading="lazy" alt="Two lines of Noto Sans spelling ROOM and 07, previewed as separate 3D letters with a depth of 5 mm."><figcaption>ROOM and 07 set on separate lines at a 30 mm font size and 5 mm depth.</figcaption></figure>
         <section>
           <h2>Two lettering jobs</h2>
-          <h3>Stack a room number under a word</h3>
-          <p>Type ROOM and 07 on separate lines. Choose Noto Sans, leave “Line spacing” at 1.2 and set “Depth” to 5 mm. You get a two-line layout where the holes inside the O and 0 stay open.</p>
-          <h3>Fit initials into a recess</h3>
-          <p>Type two initials, select the same font you used for the design and reduce “Font size” until the preview width fits the recess. Set “Depth” to the thickness needed for the insert. Check the displayed height before exporting.</p>
+          <h3>Stack a room number under a word</h3>
+          <p>Type ROOM and 07 on separate lines. Choose Noto Sans, leave “Line spacing” at 1.2 and set “Depth” to 5 mm. You get a two-line layout where the holes inside the O and 0 stay open.</p>
+          <h3>Fit initials into a recess</h3>
+          <p>Type two initials, select the same font you used for the design and reduce “Font size” until the preview width fits the recess. Set “Depth” to the thickness needed for the insert. Check the displayed height before exporting.</p>
         </section>
         <section>
-          <h2>What the tool builds</h2>
-          <p>The browser reads TTF or OTF outline fonts locally. It joins overlapping filled outlines, preserves holes and writes a binary STL with millimeter coordinates. The back face sits on Y = 0. <strong>Letters that do not touch become separate shells</strong> within the same file.</p>
+          <h2>What the tool builds</h2>
+          <p>The browser reads TTF or OTF outline fonts locally. It joins overlapping filled outlines, preserves holes and writes a binary STL with millimeter coordinates. The back face sits on Y = 0. <strong>Letters that do not touch become separate shells</strong> within the same file.</p>
         </section>
         <section>
-          <h2>When the lettering needs more work</h2>
-          <p>The text limit is 120 characters, and the font needs an outline for each printable character. Depth is uniform. For text on a curve, bevels or extra geometry such as a backing plate built in the same scene, use the free <a href="https://docs.blender.org/manual/en/latest/modeling/texts/properties.html">text and curve tools in Blender</a>.</p>
+          <h2>When the lettering needs more work</h2>
+          <p>The text limit is 120 characters, and the font needs an outline for each printable character. Depth is uniform. For text on a curve, bevels or extra geometry such as a backing plate built in the same scene, use the free <a href="https://docs.blender.org/manual/en/latest/modeling/texts/properties.html">text and curve tools in Blender</a>.</p>
         </section>
         <section>
           <h2>Frequently asked questions</h2>
-          <h3>How do I make a 3D model of text for printing?</h3>
-          <p>Set the font and depth, check the dimensions and download the STL. For a sign made of separate letters, plan how to place or attach each piece.</p>
-          <h3>Why is the capital height smaller than Font size?</h3>
-          <p>Font size scales the font's em square. The height of an actual capital comes from its outline, so check the measured “Height”.</p>
+          <h3>How do I make a 3D model of text for printing?</h3>
+          <p>Set the font and depth, check the dimensions and download the STL. For a sign made of separate letters, plan how to place or attach each piece.</p>
+          <h3>Why is the capital height smaller than Font size?</h3>
+          <p>Font size scales the font's em square. The height of an actual capital comes from its outline, so check the measured “Height”.</p>
           <h3>Can I use Cyrillic letters?</h3>
-          <p>Yes. The bundled Noto fonts cover Cyrillic and Latin characters. A custom font must have the glyphs you type.</p>
+          <p>Yes. The bundled Noto fonts cover Cyrillic and Latin characters. A custom font must have the glyphs you type.</p>
           <h3>Can I put disconnected letters on one base?</h3>
-          <p>Make a base separately and use STL Boolean Operations to join meshes where the letters overlap it. The text tool itself extrudes letter outlines.</p>
+          <p>Make a base separately and use STL Boolean Operations to join meshes where the letters overlap it. The text tool itself extrudes letter outlines.</p>
         </section>
         <section>
           <h2>See also</h2>
           <ul>
-            <li><a href="/svg-to-stl/">SVG to STL</a>. Extrude a logo or lettering that already exists as vector outlines.</li>
-            <li><a href="/stl-boolean-operations/">STL Boolean Operations</a>. Join the lettering mesh to a base you export from the <a href="/workspace/">CAD editor</a>.</li>
-            <li><a href="/3d-file-viewer/">3D File Viewer</a>. Frame the saved letters in 3D or record a clip.</li>
-            <li><a href="/stl-file-editor/">STL File Editor</a>. Scale the finished lettering mesh along one or more axes.</li>
+            <li><a href="/svg-to-stl/">SVG to STL</a>. Extrude a logo or lettering that already exists as vector outlines.</li>
+            <li><a href="/stl-boolean-operations/">STL Boolean Operations</a>. Join the lettering mesh to a base you export from the <a href="/workspace/">CAD editor</a>.</li>
+            <li><a href="/3d-file-viewer/">3D File Viewer</a>. Frame the saved letters in 3D or record a clip.</li>
+            <li><a href="/stl-file-editor/">STL File Editor</a>. Scale the finished lettering mesh along one or more axes.</li>
           </ul>
         </section>
         <section class="tool-guide-cta">
           <h2>Make your own lettering</h2>
-          <p>Enter a word, initials or a line break, then size the result for your part.</p>
+          <p>Enter a word, initials or a line break, then size the result for your part.</p>
           <a class="tool-guide-button" href="#root">Use Text Extruder</a>
         </section>
         <p class="site-updated"><span>Updated <time datetime="2026-12-10">10.12.2026</time></span> <span>Published <time datetime="2026-12-02">02.12.2026</time></span></p>

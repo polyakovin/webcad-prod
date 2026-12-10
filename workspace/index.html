@@ -36,7 +36,7 @@
     <script type="module" crossorigin src="/assets/loading-wN_7Bcup.js"></script>
     <script type="module" crossorigin src="/assets/preload-helper-BXl3LOEh.js"></script>
     <script type="module" crossorigin src="/assets/react-CRS6Nvih.js"></script>
-    <script type="module" crossorigin src="/assets/main-DEZvghyY.js"></script>
+    <script type="module" crossorigin src="/assets/main-98SneR2t.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/site-header-C3iddXYy.css">
     <link rel="stylesheet" crossorigin href="/assets/loading-CI1MlRjo.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
@@ -230,46 +230,46 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">CAD editor</li></ol></nav>
           <header>
             <h1 id="workspace-title">CAD editor</h1>
-            <p class="tool-guide-answer">Draw a sketch, give it depth and edit the resulting part. Use the CAD editor for mounting plates, brackets and other parts whose dimensions you may need to change later.</p>
+            <p class="tool-guide-answer">Draw a sketch, give it depth and edit the resulting part. Use the CAD editor for mounting plates, brackets and other parts whose dimensions you may need to change later.</p>
           </header>
           <section>
             <h2>Build your first part</h2>
             <ol>
-              <li>Choose <strong>New sketch</strong> and pick XZ for a horizontal part, or XY or YZ for a vertical plane.</li>
-              <li>Choose a rectangle, circle or polygon and draw a closed outline. Select the shape to enter exact dimensions in the right panel.</li>
-              <li>Set <strong>Depth</strong> and click <strong>Create part</strong>. Select the body in the scene or in <strong>Objects</strong> to edit its position and color under <strong>Properties</strong>.</li>
-              <li>Open <strong>Features</strong> to revise the sketch or depth. Drag the left edge of the settings panel to make more room for the fields.</li>
-              <li>Use <strong>Export</strong> to download the editable project as JSON or the visible bodies as STL.</li>
+              <li>Choose <strong>New sketch</strong> and pick XZ for a horizontal part, or XY or YZ for a vertical plane.</li>
+              <li>Choose a rectangle, circle or polygon and draw a closed outline. Select the shape to enter exact dimensions in the right panel.</li>
+              <li>Set <strong>Depth</strong> and click <strong>Create part</strong>. Select the body in the scene or in <strong>Objects</strong> to edit its position and color under <strong>Properties</strong>.</li>
+              <li>Open <strong>Features</strong> to revise the sketch or depth. Drag the left edge of the settings panel to make more room for the fields.</li>
+              <li>Use <strong>Export</strong> to download the editable project as JSON or the visible bodies as STL.</li>
             </ol>
           </section>
-          <figure><img src="/assets/workspace-sketch-DcTZS1We.webp" width="1380" height="870" loading="lazy" alt="A rectangle on the sketch grid with extrusion and shape settings at the right."><figcaption>Draw the outline on the left, then set its depth in the right panel.</figcaption></figure>
+          <figure><img src="/assets/workspace-sketch-DcTZS1We.webp" width="1380" height="870" loading="lazy" alt="A rectangle on the sketch grid with extrusion and shape settings at the right."><figcaption>Draw the outline on the left, then set its depth in the right panel.</figcaption></figure>
           <section>
             <h2>Two parts to try</h2>
-            <h3>A plate with a mounting hole</h3>
-            <p>Extrude a rectangle to the thickness of the plate. Select its top face, start another sketch and draw a circle. Choose <strong>Extrude cut</strong> and set a depth that reaches through the plate.</p>
-            <h3>A bracket you can revise</h3>
-            <p>Open the <a href="/workspace/?example=motor-mount">motor mount example</a> and click <strong>Add motor mount</strong>. Select the body and open <strong>Features</strong> to see how the sketches, extrusions and cuts build the part. Edit a feature to try a different size.</p>
+            <h3>A plate with a mounting hole</h3>
+            <p>Extrude a rectangle to the thickness of the plate. Select its top face, start another sketch and draw a circle. Choose <strong>Extrude cut</strong> and set a depth that reaches through the plate.</p>
+            <h3>A bracket you can revise</h3>
+            <p>Open the <a href="/workspace/?example=motor-mount">motor mount example</a> and click <strong>Add motor mount</strong>. Select the body and open <strong>Features</strong> to see how the sketches, extrusions and cuts build the part. Edit a feature to try a different size.</p>
           </section>
-          <figure><img src="/assets/workspace-BmBe8A3-.webp" width="1380" height="870" loading="lazy" alt="A motor mount in the 3D viewport with its extrusion and cut history in the Features panel."><figcaption>The motor mount’s feature history lets you return to an earlier operation and change its dimensions.</figcaption></figure>
+          <figure><img src="/assets/workspace-BmBe8A3-.webp" width="1380" height="870" loading="lazy" alt="A motor mount in the 3D viewport with its extrusion and cut history in the Features panel."><figcaption>The motor mount’s feature history lets you return to an earlier operation and change its dimensions.</figcaption></figure>
           <section>
             <h2>Projects and STL files</h2>
-            <p>The CAD editor saves changes in this browser. Click <strong>Open</strong> to return to a saved project after reloading. Download the JSON if you need to move an editable project to another device. Use STL for slicers or mesh editors.</p>
+            <p>The CAD editor saves changes in this browser. Click <strong>Open</strong> to return to a saved project after reloading. Download the JSON if you need to move an editable project to another device. Use STL for slicers or mesh editors.</p>
           </section>
           <section>
             <h2>Frequently asked questions</h2>
             <h3>Why is Create part unavailable?</h3>
-            <p>The sketch needs a closed profile. Close a polygon by clicking its first point, or draw a rectangle or circle. Open paths can stay in the sketch alongside the closed profile.</p>
+            <p>The sketch needs a closed profile. Close a polygon by clicking its first point, or draw a rectangle or circle. Open paths can stay in the sketch alongside the closed profile.</p>
             <h3>Can I work in inches?</h3>
-            <p>Yes. Choose inches in the length unit menu at the bottom of the CAD editor. The model keeps its physical size when you switch units.</p>
-            <h3>What does the STL contain?</h3>
-            <p>The export includes visible bodies as triangle meshes. Intersecting bodies stay as separate shells. Use <a href="/stl-boolean-operations/">STL Boolean Operations</a> if you need to join two closed meshes.</p>
-            <h3>Can I open a STEP file?</h3>
-            <p>The CAD editor opens WebCAD JSON projects. Use an STL or 3MF copy in <a href="/3d-file-viewer/">3D File Viewer</a> if you only need to inspect the model.</p>
+            <p>Yes. Choose inches in the length unit menu at the bottom of the CAD editor. The model keeps its physical size when you switch units.</p>
+            <h3>What does the STL contain?</h3>
+            <p>The export includes visible bodies as triangle meshes. Intersecting bodies stay as separate shells. Use <a href="/stl-boolean-operations/">STL Boolean Operations</a> if you need to join two closed meshes.</p>
+            <h3>Can I open a STEP file?</h3>
+            <p>The CAD editor opens WebCAD JSON projects. Use an STL or 3MF copy in <a href="/3d-file-viewer/">3D File Viewer</a> if you only need to inspect the model.</p>
           </section>
           <section>
             <h2>See also</h2>
             <ul>
-              <li><a href="/stl-file-editor/">STL File Editor</a> to change the shape of an existing STL mesh.</li>
+              <li><a href="/stl-file-editor/">STL File Editor</a> to change the shape of an existing STL mesh.</li>
               <li><a href="/svg-to-stl/">SVG to STL</a> to give existing vector artwork thickness.</li>
             </ul>
           </section>
