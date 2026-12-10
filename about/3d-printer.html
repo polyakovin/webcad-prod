@@ -111,35 +111,50 @@ body { margin: 0; }
 </style><style>html { color-scheme: light dark; }
 .iso {
   --anatomy-weight: .76px;
-  --slot: #11110f;
-  --screen: #0d0d0c;
-  --bed-line: #4c4b46;
-  --tape-top: #b9b7ac;
-  --tape-x: #67665d;
-  --tape-y: #858378;
-  --tape-inside: #292822;
-  --thread-mark: #191814;
-  --fresh-top: #fbf7e8;
-  --fresh-side: #c6c1ae;
-  --feed-wire: #b8b5a9;
-  --feed-shine: #fbf7e8;
+  --anatomy-paper: #252b34;
+  --anatomy-hi: #c9d0da;
+  --anatomy-mid: #8390a2;
+  --anatomy-lo: #596575;
+  --anatomy-faint: #404a58;
+  --anatomy-dot: #c9d0da;
+  --anatomy-halo: #090c12;
   --anatomy-halo-opacity: .66;
+  --slot: #151a21;
+  --screen: #141922;
+  --screen-mark: #748396;
+  --screen-fill: #c9d0da;
+  --bed-line: #4f5d6e;
+  --tape-top: #d8845b;
+  --tape-x: #a75437;
+  --tape-y: #c46d4b;
+  --thread-mark: #633623;
+  --fresh-top: #f2a37e;
+  --fresh-side: #d78360;
+  --feed-wire: #ce8d6e;
+  --feed-shine: var(--fresh-top);
 }
 .iso[data-theme="light"] {
-  --slot: #5b574e;
-  --screen: #4a4840;
-  --bed-line: #cbc6ba;
-  --tape-top: #565045;
-  --tape-x: #858073;
-  --tape-y: #a39c8e;
-  --tape-inside: #b4aea0;
-  --thread-mark: #4b463b;
-  --fresh-top: #201b15;
-  --fresh-side: #686153;
-  --feed-wire: #777166;
-  --feed-shine: #f6f0e3;
-  --anatomy-halo: #7c7464;
-  --anatomy-halo-opacity: .22;
+  --anatomy-paper: #f0f2f4;
+  --anatomy-hi: #313a47;
+  --anatomy-mid: #6c7888;
+  --anatomy-lo: #84909f;
+  --anatomy-faint: #a5afbc;
+  --anatomy-dot: #465467;
+  --anatomy-halo: #526174;
+  --anatomy-halo-opacity: .2;
+  --slot: #566170;
+  --screen: #3e4855;
+  --screen-mark: #8390a2;
+  --screen-fill: #e6eaf0;
+  --bed-line: #b0bac7;
+  --tape-top: #c6653f;
+  --tape-x: #933b24;
+  --tape-y: #ae5032;
+  --thread-mark: #6c2e1d;
+  --fresh-top: #ba411e;
+  --fresh-side: #923b20;
+  --feed-wire: #a45235;
+  --feed-shine: #e29b77;
 }
 .stage {
   display: block;
@@ -151,38 +166,38 @@ body { margin: 0; }
   background: transparent;
   cursor: pointer;
 }
-.stage:focus-visible { outline: 2px solid var(--anatomy-hi); outline-offset: -2px; }
+.stage:focus-visible { outline: 2px solid var(--fresh-top); outline-offset: -2px; }
 .stage > svg { width: 100%; height: 100%; }
-.metal { --anatomy-shade-0: #252522; --anatomy-shade-1: #2a2a26; --anatomy-shade-2: #363632; --anatomy-shade-3: #3d3d38; --anatomy-top: #45453f; }
-.graphite, .spool { --anatomy-shade-0: #151513; --anatomy-shade-1: #1c1c19; --anatomy-shade-2: #242421; --anatomy-shade-3: #292925; --anatomy-top: #30302c; }
-.bed-metal { --anatomy-shade-1: #363630; --anatomy-shade-2: #3e3d35; --anatomy-shade-3: #46443c; --anatomy-top: #34332e; --anatomy-faint: var(--bed-line); }
-.rubber { --anatomy-shade-0: #0c0c0b; --anatomy-shade-1: #0f0f0e; --anatomy-shade-2: #131311; --anatomy-shade-3: #1b1b18; --anatomy-top: #20201d; }
-.spool-winding { --anatomy-shade-1: #25241f; --anatomy-shade-2: #423f34; --anatomy-shade-3: #48453a; --anatomy-top: #4c493e; }
+.metal { --anatomy-shade-0: #282e38; --anatomy-shade-1: #303743; --anatomy-shade-2: #39424e; --anatomy-shade-3: #424c5a; --anatomy-top: #505c6a; }
+.graphite, .spool { --anatomy-shade-0: #1c2129; --anatomy-shade-1: #242a33; --anatomy-shade-2: #2c3440; --anatomy-shade-3: #353f4d; --anatomy-top: #414b59; }
+.bed-metal { --anatomy-shade-0: #242a33; --anatomy-shade-1: #303946; --anatomy-shade-2: #394451; --anatomy-shade-3: #434e5c; --anatomy-top: #303a46; --anatomy-faint: var(--bed-line); }
+.rubber { --anatomy-shade-0: #12161c; --anatomy-shade-1: #171c24; --anatomy-shade-2: #1d242d; --anatomy-shade-3: #252c36; --anatomy-top: #2b3440; }
+.spool-winding { --anatomy-shade-0: #202630; --anatomy-shade-1: #2b3440; --anatomy-shade-2: #3b4656; --anatomy-shade-3: #465264; --anatomy-top: #505e70; }
 [data-theme="light"] .metal {
-  --anatomy-shade-0: #a7a196; --anatomy-shade-1: #c2bcb1; --anatomy-shade-2: #d7d2c8;
-  --anatomy-shade-3: #e4dfd6; --anatomy-top: #f0ede6; --anatomy-lo: #9a9387; --anatomy-faint: #b1aa9e;
+  --anatomy-shade-0: #a5afbd; --anatomy-shade-1: #bec7d2; --anatomy-shade-2: #d1d8e1;
+  --anatomy-shade-3: #dfe4eb; --anatomy-top: #eef1f5; --anatomy-lo: #8592a3; --anatomy-faint: #a5afbe;
 }
 [data-theme="light"] :is(.graphite,.spool) {
-  --anatomy-shade-0: #666258; --anatomy-shade-1: #817b6f; --anatomy-shade-2: #a29b8f;
-  --anatomy-shade-3: #afa99c; --anatomy-top: #bfb9ad; --anatomy-faint: #90897d; --anatomy-mid: #5b554b;
+  --anatomy-shade-0: #596576; --anatomy-shade-1: #6b788a; --anatomy-shade-2: #8491a2;
+  --anatomy-shade-3: #96a2b2; --anatomy-top: #aeb9c8; --anatomy-faint: #8190a3; --anatomy-mid: #4f5a6d;
 }
 [data-theme="light"] .rubber {
-  --anatomy-shade-0: #56524a; --anatomy-shade-1: #615c52; --anatomy-shade-2: #6d685e;
-  --anatomy-shade-3: #817c71; --anatomy-top: #8c877a; --anatomy-mid: #555148;
+  --anatomy-shade-0: #4c5767; --anatomy-shade-1: #586475; --anatomy-shade-2: #687486;
+  --anatomy-shade-3: #788599; --anatomy-top: #8390a2; --anatomy-mid: #4e5a6c;
 }
 [data-theme="light"] .bed-metal {
-  --anatomy-shade-0: #898378; --anatomy-shade-1: #a0998e; --anatomy-shade-2: #bab3a6;
-  --anatomy-shade-3: #ccc5b7; --anatomy-top: #ebe8df; --anatomy-faint: var(--bed-line); --anatomy-lo: #a39c8f;
+  --anatomy-shade-0: #8592a3; --anatomy-shade-1: #99a5b4; --anatomy-shade-2: #adb8c7;
+  --anatomy-shade-3: #c0cad7; --anatomy-top: #e2e7ee; --anatomy-lo: #8b98aa;
 }
 [data-theme="light"] .spool-winding {
-  --anatomy-shade-0: #777165; --anatomy-shade-1: #827b6f; --anatomy-shade-2: #ada698;
-  --anatomy-shade-3: #c0b9aa; --anatomy-top: #cdc7b9; --anatomy-lo: #696157;
+  --anatomy-shade-0: #6e7b8b; --anatomy-shade-1: #7e8b9d; --anatomy-shade-2: #9eabbd;
+  --anatomy-shade-3: #b1bccb; --anatomy-top: #c2cbd8; --anatomy-lo: #657286;
 }
 .slot { fill: var(--slot); }
 .channel { fill: var(--anatomy-shade-0); stroke: var(--anatomy-lo); stroke-width: .35; }
 .display { fill: var(--screen); stroke: var(--anatomy-mid); stroke-width: .5; }
-.display-mark { fill: #7a7569; }
-.display-fill { fill: #d4cfc0; }
+.display-mark { fill: var(--screen-mark); }
+.display-fill { fill: var(--screen-fill); }
 .fan-inset { fill: var(--slot); stroke: var(--anatomy-mid); stroke-width: .55; }
 .fan-blade { fill: var(--anatomy-shade-3); }
 .feed-wire { fill: none; stroke: var(--feed-wire); stroke-linecap: butt; }
