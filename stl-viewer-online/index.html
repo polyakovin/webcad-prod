@@ -33,15 +33,15 @@
   <title>STL Viewer Online for OBJ, 3MF and Turntable Video</title>
 
 
-  <script type="module" crossorigin src="/assets/modelStand-BbE8xWEn.js"></script>
+  <script type="module" crossorigin src="/assets/modelStand-VBKjOjLd.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/site-header-Q-_7VH4q.js">
   <link rel="modulepreload" crossorigin href="/assets/loading-tJImSNec.js">
   <link rel="modulepreload" crossorigin href="/assets/three.module-BWTO2jQY.js">
   <link rel="modulepreload" crossorigin href="/assets/STLExporter-C8AUzfIt.js">
-  <link rel="modulepreload" crossorigin href="/assets/viewer-source-7-ADgUih.js">
+  <link rel="modulepreload" crossorigin href="/assets/viewer-source-DlGqn5dA.js">
   <link rel="modulepreload" crossorigin href="/assets/site-toast-C8iITnpD.js">
   <link rel="modulepreload" crossorigin href="/assets/STLLoader-W9ysu3_8.js">
-  <link rel="modulepreload" crossorigin href="/assets/video-format-vfLqdSiA.js">
+  <link rel="modulepreload" crossorigin href="/assets/video-format-DSnDXeFu.js">
   <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
   <link rel="stylesheet" crossorigin href="/assets/site-toast-CdG0YzU4.css">
   <link rel="stylesheet" crossorigin href="/assets/modelStand-BzUoNRfp.css">
@@ -289,9 +289,9 @@ html[data-tool-loading="embedded"] #root:empty::after {
       <aside class="controls" aria-label="Presentation settings">
         <section class="control-section file-section">
           <div class="section-heading"><p>Model</p><span class="section-number">01</span></div>
-          <button class="upload-button" id="upload-button"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg><strong>Open model</strong><span>or drop it here</span><span class="file-types">STL · OBJ · 3MF <span>up to 500 MiB</span></span></button>
+          <button class="upload-button" id="upload-button"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg><strong>Open model</strong><span>or drop it here</span><span class="file-types">STL · OBJ · 3MF <span>up to 500 MiB</span></span></button>
           <input type="file" id="file-input" accept=".stl,.obj,.3mf" hidden>
-          <p class="local-label">Files stay on your device</p>
+          <p class="local-label">Files stay on your device</p>
           <div class="model-info"><span id="file-name">Spiral vase</span><span id="triangle-count">—</span></div>
           <div class="dimensions" id="dimensions">—</div>
           <div class="watermark-section">
@@ -313,7 +313,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <input class="range" id="speed" type="range" min="0" max="60" step="1" value="12" aria-label="Rotation speed around Z">
           <div class="range-labels"><span>0°</span><span>30°</span><span>60°</span></div>
           <div class="rotation-actions"><button class="pause-button" id="pause-button" aria-pressed="false"><svg id="pause-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4v12M13 4v12"/></svg><span id="pause-label">Pause</span></button><button class="icon-button" id="reverse-button" aria-label="Reverse rotation" aria-pressed="false" title="Reverse direction"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 0 1 14-3l3 3M21 3v6h-6M20 15A8 8 0 0 1 6 18l-3-3M3 21v-6h6"/></svg></button></div>
-          <div class="rotation-status" id="rotation-status" role="status">Full rotation in 30 s</div>
+          <div class="rotation-status" id="rotation-status" role="status">Full rotation in 30 s</div>
         </section>
         <section class="control-section zoom-section">
           <div class="section-heading"><p>Zoom</p><span class="section-number">03</span></div>
@@ -332,8 +332,8 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <div class="readout angle-readout z-readout"><label for="z-offset">Camera Z offset</label><div><output id="z-offset-value" for="z-offset">0</output><span>%</span></div></div>
           <input class="range" id="z-offset" type="range" min="-100" max="100" step="5" value="0" aria-label="Camera offset along Z">
           <div class="range-labels"><span>−100%</span><span>0</span><span>+100%</span></div>
-          <button class="pause-button view-reset" id="reset-angle">Reset to isometric</button>
-          <p class="control-note">Use Z offset to move the framing up or down without tilting the camera.</p>
+          <button class="pause-button view-reset" id="reset-angle">Reset to isometric</button>
+          <p class="control-note">Use Z offset to move the framing up or down without tilting the camera.</p>
         </section>
         <section class="control-section export-section">
           <div class="section-heading"><p>Video</p><span class="section-number">05</span></div>
@@ -344,7 +344,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <option value="beat-cut">Beat cuts</option>
             <option value="spiral">Spiral rise</option>
           </select>
-          <p class="flight-description" id="flight-description">The model makes one full turn at the speed and direction you set.</p>
+          <p class="flight-description" id="flight-description">The model makes one full turn at the speed and direction you set.</p>
           <label class="field-label" for="video-format">File format</label>
           <select class="flight-select" id="video-format">
             <option value="mp4">MP4</option>
@@ -357,7 +357,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           </div>
           <div class="export-progress" id="export-progress" role="progressbar" aria-label="Video recording progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span id="export-progress-bar"></span></div>
           <p class="rotation-status" id="export-status" role="status">Turntable · 30 s · full rotation</p>
-          <p class="control-note">Cinematic orbit, Beat cuts and Spiral rise each last 20 seconds and follow Rotating Form at 96 BPM. The track starts from the beginning in previews and recordings.</p>
+          <p class="control-note">Cinematic orbit, Beat cuts and Spiral rise each last 20 seconds and follow Rotating Form at 96 BPM. The track starts from the beginning in previews and recordings.</p>
         </section>
         <footer class="panel-footer"><span class="iso-cube">◇</span><div>Orthographic view<span>Parallel edges stay parallel.</span></div></footer>
       </aside>
@@ -365,71 +365,71 @@ html[data-tool-loading="embedded"] #root:empty::after {
     <div class="statusbar"><span><span class="status-mark"></span><span id="status-text">Ready</span></span><span>ESC <span class="status-muted">· reset framing</span><span class="status-separator">/</span>SPACE <span class="status-muted">· pause</span></span></div>
   </div>
   <audio id="background-music" src="/assets/rotating-form-CRkQZD6o.mp3" preload="none" loop hidden></audio>
-  <noscript>Enable JavaScript in your browser to view 3D models.</noscript>
+  <noscript>Enable JavaScript in your browser to view 3D models.</noscript>
   <article class="tool-guide" aria-labelledby="tool-guide-title">
     <div class="tool-guide-inner">
         <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">STL Viewer Online</li></ol></nav>
       <header>
         <h1 id="tool-guide-title">STL Viewer Online</h1>
-        <p class="tool-guide-answer">Use this <strong>STL viewer online</strong> to inspect STL, OBJ and basic 3MF models in an orthographic view, then record a rotating video with the built-in soundtrack.</p>
+        <p class="tool-guide-answer">Use this <strong>STL viewer online</strong> to inspect STL, OBJ and basic 3MF models in an orthographic view, then record a rotating video with the built-in soundtrack.</p>
       </header>
       <section>
-        <h2>Inspect a model and record a clip</h2>
+        <h2>Inspect a model and record a clip</h2>
         <ol>
-          <li>Click “Open model” or drop a file on the viewing area. Use the demo vase to try the camera first.</li>
-          <li>Set “Speed around Z” and use “Pause” to stop at a useful angle. Adjust “Model zoom”, “Camera azimuth”, “Camera elevation” and “Camera Z offset” to frame the part.</li>
-          <li>In “Video”, pick a “Flyby style”. Click “Preview” to see the camera movement, then pick an available “File format”.</li>
-          <li>Click “Record video”. Keep the tab visible while the clip records and downloads.</li>
+          <li>Click “Open model” or drop a file on the viewing area. Use the demo vase to try the camera first.</li>
+          <li>Set “Speed around Z” and use “Pause” to stop at a useful angle. Adjust “Model zoom”, “Camera azimuth”, “Camera elevation” and “Camera Z offset” to frame the part.</li>
+          <li>In “Video”, pick a “Flyby style”. Click “Preview” to see the camera movement, then pick an available “File format”.</li>
+          <li>Click “Record video”. Keep the tab visible while the clip records and downloads.</li>
         </ol>
       </section>
-      <figure><img src="/assets/viewer-E4H8SkM0.webp" width="1380" height="870" loading="lazy" alt="Spiral vase in the orthographic viewport, next to the Turntable, MP4, Preview and Record video controls."><figcaption>The demo vase framed for a Turntable recording.</figcaption></figure>
+      <figure><img src="/assets/viewer-E4H8SkM0.webp" width="1380" height="870" loading="lazy" alt="Spiral vase in the orthographic viewport, next to the Turntable, MP4, Preview and Record video controls."><figcaption>The demo vase framed for a Turntable recording.</figcaption></figure>
       <section>
-        <h2>Two ways to show the part</h2>
+        <h2>Two ways to show the part</h2>
         <h3>One turn around a vase</h3>
-        <p>Set “Speed around Z” to 12°/s and choose “Turntable”. One full turn takes 30 seconds. Enable “Studio shadows” if you want a floor shadow in the view.</p>
-        <h3>Reveal the top of a tall model</h3>
-        <p>Open an upright STL and preview “Spiral rise”. The camera rises during the 20-second clip. Adjust the framing first so the model has room as the angle changes.</p>
+        <p>Set “Speed around Z” to 12°/s and choose “Turntable”. One full turn takes 30 seconds. Enable “Studio shadows” if you want a floor shadow in the view.</p>
+        <h3>Reveal the top of a tall model</h3>
+        <p>Open an upright STL and preview “Spiral rise”. The camera rises during the 20-second clip. Adjust the framing first so the model has room as the angle changes.</p>
       </section>
       <section>
-        <h2>MP4 or WebM?</h2>
-        <p>Start with MP4 when available. Choose WebM when your browser can record it and your destination accepts it.</p>
+        <h2>MP4 or WebM?</h2>
+        <p>Start with MP4 when available. Choose WebM when your browser can record it and your destination accepts it.</p>
         <table>
           <thead><tr><th scope="col">Criterion</th><th scope="col">MP4</th><th scope="col">WebM</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Availability</th><td>Requires MP4 recording support in the browser</td><td>Requires WebM recording support in the browser</td></tr>
+            <tr><th scope="row">Availability</th><td>Requires MP4 recording support in the browser</td><td>Requires WebM recording support in the browser</td></tr>
             <tr><th scope="row">Sound</th><td>Built-in Rotating Form track</td><td>Built-in Rotating Form track</td></tr>
           </tbody>
         </table>
       </section>
       <section>
-        <h2>Files, sound and limits</h2>
-        <p>Model files are read locally. The limit is 500 MiB and 12 million triangles. A recording creates a new video from the viewport. It keeps the source mesh file as it was. <strong>Recordings include Rotating Form</strong> even when “Background music” is off for ordinary viewing. WebCAD records the video directly in your browser, with no server transcoding.</p>
-        <p>Some slicer-specific 3MF extensions fall outside basic 3MF support. If a slicer project will not open, export its geometry to STL. For custom music or a voiceover, edit the recorded clip with the free video editor <a href="https://www.shotcut.org/features/">Shotcut</a>.</p>
+        <h2>Files, sound and limits</h2>
+        <p>Model files are read locally. The limit is 500 MiB and 12 million triangles. A recording creates a new video from the viewport. It keeps the source mesh file as it was. <strong>Recordings include Rotating Form</strong> even when “Background music” is off for ordinary viewing. WebCAD records the video directly in your browser, with no server transcoding.</p>
+        <p>Some slicer-specific 3MF extensions fall outside basic 3MF support. If a slicer project will not open, export its geometry to STL. For custom music or a voiceover, edit the recorded clip with the free video editor <a href="https://www.shotcut.org/features/">Shotcut</a>.</p>
       </section>
       <section>
         <h2>Frequently asked questions</h2>
         <h3>How do I view an STL online?</h3>
-        <p>Open the local STL and use rotation or the camera controls to inspect it. The dimensions panel reports the mesh size.</p>
-        <h3>Can I use this as an OBJ file viewer?</h3>
-        <p>Yes, for the model geometry. The viewer uses its own display material.</p>
+        <p>Open the local STL and use rotation or the camera controls to inspect it. The dimensions panel reports the mesh size.</p>
+        <h3>Can I use this as an OBJ file viewer?</h3>
+        <p>Yes, for the model geometry. The viewer uses its own display material.</p>
         <h3>Does the 3MF scale carry over?</h3>
-        <p>Recognized 3MF units convert to the selected length unit. STL and OBJ readouts use the coordinates in the file.</p>
+        <p>Recognized 3MF units convert to the selected length unit. STL and OBJ readouts use the coordinates in the file.</p>
         <h3>Why is one recording format unavailable?</h3>
-        <p>The format picker follows what your browser's MediaRecorder can encode. If it can record only one format, use the available option.</p>
+        <p>The format picker follows what your browser's MediaRecorder can encode. If it can record only one format, use the available option.</p>
       </section>
       <section>
         <h2>See also</h2>
         <ul>
-          <li><a href="/stl-file-editor/">STL File Editor</a>. Open an STL for edits to its shape or dimensions.</li>
+          <li><a href="/stl-file-editor/">STL File Editor</a>. Open an STL for edits to its shape or dimensions.</li>
           <li><a href="/stl-boolean-operations/">STL Boolean Operations</a>. Combine two STL meshes before recording the result.</li>
-          <li><a href="/gear-generator/">Gear Generator</a>. Generate a new gear model to inspect.</li>
-          <li><a href="/3d-text-generator/">3D Text Generator</a>. Turn an inscription into a model you can present.</li>
-          <li><a href="/dxf-viewer/">DXF Viewer</a>. Inspect layers and dimensions when the file is a 2D drawing.</li>
+          <li><a href="/gear-generator/">Gear Generator</a>. Generate a new gear model to inspect.</li>
+          <li><a href="/3d-text-generator/">3D Text Generator</a>. Turn an inscription into a model you can present.</li>
+          <li><a href="/dxf-viewer/">DXF Viewer</a>. Inspect layers and dimensions when the file is a 2D drawing.</li>
         </ul>
       </section>
       <section class="tool-guide-cta">
         <h2>Frame your model</h2>
-        <p>Check the demo vase or open your own file and preview a camera move.</p>
+        <p>Check the demo vase or open your own file and preview a camera move.</p>
         <a class="tool-guide-button" href="#tool-start">Use Model Stand</a>
       </section>
       <p class="site-updated"><span>Updated <time datetime="2026-12-09">09.12.2026</time></span> <span>Published <time datetime="2026-12-02">02.12.2026</time></span></p>
