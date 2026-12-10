@@ -6,8 +6,8 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="canonical" href="https://webcad.dev/workspace/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Workspace · WebCAD">
-    <meta property="og:description" content="Choose a plane, draw a sketch, and extrude it into a 3D part. Save an editable WebCAD project or export a mesh as STL.">
+    <meta property="og:title" content="CAD editor · Sketch and Extrude 3D Parts in WebCAD">
+    <meta property="og:description" content="Draw and extrude sketches into 3D parts in the CAD editor. Edit the feature history, save your project in the browser, or download an STL for 3D printing.">
     <meta property="og:url" content="https://webcad.dev/workspace/">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="WebCAD">
@@ -16,7 +16,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="WebCAD 3D tools online with a model of a motor mounting bracket">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://webcad.dev/workspace/#page","url":"https://webcad.dev/workspace/","name":"Workspace · WebCAD","inLanguage":"en","isPartOf":{"@id":"https://webcad.dev/#website"},"datePublished":"2026-11-08","dateModified":"2026-12-09","breadcrumb":{"@id":"https://webcad.dev/workspace/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://webcad.dev/workspace/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webcad.dev/"},{"@type":"ListItem","position":2,"name":"Workspace","item":"https://webcad.dev/workspace/"}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://webcad.dev/workspace/#page","url":"https://webcad.dev/workspace/","name":"CAD editor · Sketch and Extrude 3D Parts in WebCAD","inLanguage":"en","isPartOf":{"@id":"https://webcad.dev/#website"},"datePublished":"2026-11-08","dateModified":"2026-12-10","breadcrumb":{"@id":"https://webcad.dev/workspace/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://webcad.dev/workspace/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webcad.dev/"},{"@type":"ListItem","position":2,"name":"CAD editor","item":"https://webcad.dev/workspace/"}]}]}</script>
 
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -29,15 +29,16 @@
   // Storage may be unavailable. The page still opens in light mode.
 }
 </script>
-    <meta name="description" content="Choose a plane, draw a sketch, and extrude it into a 3D part. Save an editable WebCAD project or export a mesh as STL." />
-    <title>Workspace · WebCAD</title>
+    <meta name="description" content="Draw and extrude sketches into 3D parts in the CAD editor. Edit the feature history, save your project in the browser, or download an STL for 3D printing." />
+    <title>CAD editor · Sketch and Extrude 3D Parts in WebCAD</title>
 
-    <script type="module" crossorigin src="/assets/site-header-Q-_7VH4q.js"></script>
+    <script type="module" crossorigin src="/assets/site-header-C8q04Raa.js"></script>
+    <script type="module" crossorigin src="/assets/loading-wN_7Bcup.js"></script>
     <script type="module" crossorigin src="/assets/preload-helper-BXl3LOEh.js"></script>
-    <script type="module" crossorigin src="/assets/loading-D3QVIRl_.js"></script>
-    <script type="module" crossorigin src="/assets/react-DM_wcNCf.js"></script>
-    <script type="module" crossorigin src="/assets/main-U9kB9B_B.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
+    <script type="module" crossorigin src="/assets/react-CRS6Nvih.js"></script>
+    <script type="module" crossorigin src="/assets/main-BVCq8bdr.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/site-header-C3iddXYy.css">
+    <link rel="stylesheet" crossorigin href="/assets/loading-CI1MlRjo.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
 }
@@ -221,17 +222,65 @@ html[data-tool-loading="embedded"] #root:empty::after {
 })();
 </script>
 
-    <link rel="preload" as="image" href="/assets/webcad-mark-q6V_46RK.svg"/><header class="site-header"><nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt=""/> WebCAD</a><a href="/workspace/" aria-current="page"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> Workspace</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions" inert=""><div data-site-settings=""></div><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav></header>
+    <link rel="preload" as="image" href="/assets/webcad-mark-q6V_46RK.svg"/><header class="site-header"><nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt=""/> WebCAD</a><a href="/workspace/" aria-current="page"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> CAD editor</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions" inert=""><div data-site-settings=""></div><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav></header>
     <main class="site-main" aria-labelledby="workspace-title">
-      <h1 id="workspace-title" class="workspace-heading">Workspace</h1>
       <div id="root"></div>
-      <noscript><p class="workspace-description">Choose a plane, draw a sketch, and extrude it into a 3D part. Enable JavaScript to use the editor.</p></noscript>
+      <article class="tool-guide" aria-labelledby="workspace-title">
+        <div class="tool-guide-inner">
+          <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">CAD editor</li></ol></nav>
+          <header>
+            <h1 id="workspace-title">CAD editor</h1>
+            <p class="tool-guide-answer">Draw a sketch, give it depth and edit the resulting part. Use the CAD editor for mounting plates, brackets and other parts whose dimensions you may need to change later.</p>
+          </header>
+          <section>
+            <h2>Build your first part</h2>
+            <ol>
+              <li>Choose <strong>New sketch</strong> and pick XZ for a horizontal part, or XY or YZ for a vertical plane.</li>
+              <li>Choose a rectangle, circle or polygon and draw a closed outline. Select the shape to enter exact dimensions in the right panel.</li>
+              <li>Set <strong>Depth</strong> and click <strong>Create part</strong>. Select the body in the scene or in <strong>Objects</strong> to edit its position and color under <strong>Properties</strong>.</li>
+              <li>Open <strong>Features</strong> to revise the sketch or depth. Drag the left edge of the settings panel to make more room for the fields.</li>
+              <li>Use <strong>Export</strong> to download the editable project as JSON or the visible bodies as STL.</li>
+            </ol>
+          </section>
+          <figure><img src="/assets/workspace-sketch-COSA4lwU.webp" width="1380" height="870" loading="lazy" alt="A rectangle on the sketch grid with extrusion and shape settings at the right."><figcaption>Draw the outline on the left, then set its depth in the right panel.</figcaption></figure>
+          <section>
+            <h2>Two parts to try</h2>
+            <h3>A plate with a mounting hole</h3>
+            <p>Extrude a rectangle to the thickness of the plate. Select its top face, start another sketch and draw a circle. Choose <strong>Extrude cut</strong> and set a depth that reaches through the plate.</p>
+            <h3>A bracket you can revise</h3>
+            <p>Open the <a href="/workspace/?example=motor-mount">motor mount example</a> and click <strong>Add motor mount</strong>. Select the body and open <strong>Features</strong> to see how the sketches, extrusions and cuts build the part. Edit a feature to try a different size.</p>
+          </section>
+          <figure><img src="/assets/workspace-0LIh-tEN.webp" width="1380" height="870" loading="lazy" alt="A motor mount in the 3D viewport with its extrusion and cut history in the Features panel."><figcaption>The motor mount’s feature history lets you return to an earlier operation and change its dimensions.</figcaption></figure>
+          <section>
+            <h2>Projects and STL files</h2>
+            <p>The CAD editor saves changes in this browser. Click <strong>Open</strong> to return to a saved project after reloading. Download the JSON if you need to move an editable project to another device. Use STL for slicers or mesh editors.</p>
+          </section>
+          <section>
+            <h2>Frequently asked questions</h2>
+            <h3>Why is Create part unavailable?</h3>
+            <p>The sketch needs a closed profile. Close a polygon by clicking its first point, or draw a rectangle or circle. Open paths can stay in the sketch alongside the closed profile.</p>
+            <h3>Can I work in inches?</h3>
+            <p>Yes. Choose inches in the length unit menu at the bottom of the CAD editor. The model keeps its physical size when you switch units.</p>
+            <h3>What does the STL contain?</h3>
+            <p>The export includes visible bodies as triangle meshes. Intersecting bodies stay as separate shells. Use <a href="/stl-boolean-operations/">STL Boolean Operations</a> if you need to join two closed meshes.</p>
+            <h3>Can I open a STEP file?</h3>
+            <p>The CAD editor opens WebCAD JSON projects. Use an STL or 3MF copy in <a href="/3d-file-viewer/">3D File Viewer</a> if you only need to inspect the model.</p>
+          </section>
+          <section>
+            <h2>See also</h2>
+            <ul>
+              <li><a href="/stl-file-editor/">STL File Editor</a> to change the shape of an existing STL mesh.</li>
+              <li><a href="/svg-to-stl/">SVG to STL</a> to give existing vector artwork thickness.</li>
+            </ul>
+          </section>
+          <section class="tool-guide-cta">
+            <a class="tool-guide-button" href="#root">Return to CAD editor</a>
+          </section>
+          <p class="site-updated"><span>Updated <time datetime="2026-12-10">10.12.2026</time></span> <span>Published <time datetime="2026-11-08">08.11.2026</time></span></p>
+        </div>
+      </article>
     </main>
-    <footer class="site-page-footer">
-      <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Workspace</li></ol></nav>
-      <p>Use the <a href="/3d-file-viewer/">3D File Viewer</a> to inspect an exported STL, or open it in the <a href="/stl-file-editor/">STL File Editor</a>.</p>
-      <p class="site-updated"><span>Updated <time datetime="2026-12-09">09.12.2026</time></span> <span>Published <time datetime="2026-11-08">08.11.2026</time></span></p>
-    </footer>
+    <footer class="site-page-footer"><a href="/about/">About WebCAD</a></footer>
     <a class="feedback-link" href="https://forms.gle/YBpvEnQr4Qfs91aG6" target="_blank" rel="noopener" aria-label="Feedback (opens in a new tab)" title="Feedback"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
             <path d="M8 10h.01M12 10h.01M16 10h.01" />

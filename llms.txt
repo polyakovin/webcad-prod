@@ -4,7 +4,7 @@
 
 ## Tools
 
-- [Workspace](https://webcad.dev/workspace/)
+- [CAD editor](https://webcad.dev/workspace/)
 - [STL File Editor](https://webcad.dev/stl-file-editor/)
 - [Gear Generator](https://webcad.dev/gear-generator/)
 - [STL Boolean Operations](https://webcad.dev/stl-boolean-operations/)
