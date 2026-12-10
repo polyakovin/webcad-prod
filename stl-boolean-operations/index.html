@@ -33,28 +33,29 @@
     <title>STL Boolean Operations to Join or Cut Two Meshes Online</title>
 
 
-    <script type="module" crossorigin src="/assets/booleanOperations-Cj2ZVINb.js"></script>
+    <script type="module" crossorigin src="/assets/booleanOperations-ITbjOYAq.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-Q-_7VH4q.js">
-    <link rel="modulepreload" crossorigin href="/assets/loading-tJImSNec.js">
-    <link rel="modulepreload" crossorigin href="/assets/react-DR_UG3Xn.js">
+    <link rel="modulepreload" crossorigin href="/assets/loading-D3QVIRl_.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-DM_wcNCf.js">
     <link rel="modulepreload" crossorigin href="/assets/three.module-BWTO2jQY.js">
-    <link rel="modulepreload" crossorigin href="/assets/DimensionInput-D0KHVBUv.js">
-    <link rel="modulepreload" crossorigin href="/assets/site-toast-C8iITnpD.js">
+    <link rel="modulepreload" crossorigin href="/assets/panel-divider-Rcy6lPEg.js">
+    <link rel="modulepreload" crossorigin href="/assets/PanelDivider-uuwn62CK.js">
+    <link rel="modulepreload" crossorigin href="/assets/DimensionInput-BCxh8bvE.js">
     <link rel="modulepreload" crossorigin href="/assets/viewer-source-DlGqn5dA.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-2pFrXeOg.js">
-    <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-CmvRcboJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-CVF2_Aap.js">
     <link rel="modulepreload" crossorigin href="/assets/mesh-DfRbQtq8.js">
-    <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-CbNMl78-.js">
-    <link rel="modulepreload" crossorigin href="/assets/box-7Rk4Pm4l.js">
-    <link rel="modulepreload" crossorigin href="/assets/focus-hvWpop-D.js">
+    <link rel="modulepreload" crossorigin href="/assets/box-CJmdY4fk.js">
+    <link rel="modulepreload" crossorigin href="/assets/focus-P1yn0LPt.js">
     <link rel="modulepreload" crossorigin href="/assets/STLExporter-C8AUzfIt.js">
     <link rel="modulepreload" crossorigin href="/assets/solid-DIMiFzv8.js">
-    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-B0rlFa_O.js">
-    <link rel="modulepreload" crossorigin href="/assets/download-U0u1ft3h.js">
-    <link rel="modulepreload" crossorigin href="/assets/file-up-peDbjGbP.js">
+    <link rel="modulepreload" crossorigin href="/assets/x-BT-KMEiA.js">
+    <link rel="modulepreload" crossorigin href="/assets/download-DMuIJlNj.js">
+    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-7lAiuFfn.js">
+    <link rel="modulepreload" crossorigin href="/assets/file-up-Cv_Pjmav.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
-    <link rel="stylesheet" crossorigin href="/assets/site-toast-CdG0YzU4.css">
-    <link rel="stylesheet" crossorigin href="/assets/booleanOperations-DvxWx4br.css">
+    <link rel="stylesheet" crossorigin href="/assets/panel-divider-CQmMTdBO.css">
+    <link rel="stylesheet" crossorigin href="/assets/booleanOperations-CHHdClFX.css">
     <link rel="stylesheet" crossorigin href="/assets/guide-CI1MlRjo.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
@@ -71,33 +72,12 @@ html[data-tool-loading] #root:empty::after {
   background-color: var(--theme-stage, #edf0f3);
 }
 
-html[data-tool-loading="workspace"] #root:empty::after {
-  border-left: 244px solid var(--theme-surface, #fff);
+html:is([data-tool-loading="chooser"], [data-tool-loading="viewer"]) #root:empty::after {
+  background-color: var(--theme-surface, #fff);
 }
-
-@media (max-width: 900px) {
-  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 224px; }
-}
-
-@media (max-width: 700px) {
-  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 46px; }
-}
-
-@media (min-width: 1600px) {
-  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 268px; }
-}
-
-@media (min-width: 961px) {
+@media (min-width: 821px) {
   html[data-tool-loading="panels"] #root:empty::after {
-    border-right: min(330px, 30vw) solid var(--theme-surface, #fff);
-  }
-
-  html[data-tool-loading="gear"] #root:empty::after {
-    border-right: clamp(440px, 43vw, 620px) solid var(--theme-surface, #fff);
-  }
-
-  html[data-tool-loading="split"] #root:empty::after {
-    background-image: linear-gradient(90deg, transparent calc(50% - 8px), var(--theme-surface, #fff) calc(50% - 8px) calc(50% + 8px), transparent calc(50% + 8px));
+    border-right: clamp(320px, 30vw, 480px) solid var(--theme-surface, #fff);
   }
 }
 
@@ -127,23 +107,6 @@ html[data-tool-loading="embedded"] #root:empty::after {
   display: grid;
   place-items: center;
   animation: site-loading-appear 0s 120ms both;
-}
-
-.site-loading[open]:not(:modal) {
-  inset: auto 12px 12px auto;
-  width: auto;
-  height: auto;
-  max-width: calc(100% - 24px);
-  padding: 0;
-  pointer-events: none;
-  cursor: auto;
-}
-.site-loading[open]:not(:modal) .site-loading-panel {
-  gap: 8px;
-  padding: 8px 12px;
-  border: 1px solid var(--theme-border, #d3d8df);
-  border-radius: 8px;
-  background: var(--theme-surface, #fff);
 }
 
 .site-loading::backdrop {
@@ -217,7 +180,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
 </style>
   </head>
   <body>
-    <dialog id="site-loading" class="site-loading" aria-labelledby="site-loading-message" data-tool-layout="split"><div class="site-loading-panel">
+    <dialog id="site-loading" class="site-loading" aria-labelledby="site-loading-message" data-tool-layout="chooser"><div class="site-loading-panel">
             <span class="site-loading-spinner" aria-hidden="true"></span>
             <p id="site-loading-message" role="status">Loading page…</p>
             <button type="button" data-loading-cancel hidden>Cancel</button>
@@ -234,7 +197,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
   if (layout) document.documentElement.dataset.toolLoading = embedded ? "embedded" : layout;
 
   dialog.dataset.starting = "";
-  if (layout) dialog.show();
+  if (layout) dialog.showModal();
 
   const cancel = dialog.querySelector("[data-loading-cancel]");
   const reload = dialog.querySelector("[data-loading-reload]");
@@ -259,13 +222,10 @@ html[data-tool-loading="embedded"] #root:empty::after {
     if (event.type === "error" && !(event instanceof ErrorEvent)
       && !(event.target instanceof HTMLScriptElement && event.target.type === "module")) return;
     dialog.dataset.failed = "";
-    if (!dialog.matches(":modal")) {
-      dialog.close();
-      dialog.showModal();
-    }
     dialog.querySelector("#site-loading-message").textContent = "This tool couldn’t load.";
     cancel.hidden = true;
     reload.hidden = false;
+    if (!dialog.open) dialog.showModal();
     reload.focus();
     finish();
   }

@@ -27,33 +27,12 @@ html[data-tool-loading] #root:empty::after {
   background-color: var(--theme-stage, #edf0f3);
 }
 
-html[data-tool-loading="workspace"] #root:empty::after {
-  border-left: 244px solid var(--theme-surface, #fff);
+html:is([data-tool-loading="chooser"], [data-tool-loading="viewer"]) #root:empty::after {
+  background-color: var(--theme-surface, #fff);
 }
-
-@media (max-width: 900px) {
-  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 224px; }
-}
-
-@media (max-width: 700px) {
-  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 46px; }
-}
-
-@media (min-width: 1600px) {
-  html[data-tool-loading="workspace"] #root:empty::after { border-left-width: 268px; }
-}
-
-@media (min-width: 961px) {
+@media (min-width: 821px) {
   html[data-tool-loading="panels"] #root:empty::after {
-    border-right: min(330px, 30vw) solid var(--theme-surface, #fff);
-  }
-
-  html[data-tool-loading="gear"] #root:empty::after {
-    border-right: clamp(440px, 43vw, 620px) solid var(--theme-surface, #fff);
-  }
-
-  html[data-tool-loading="split"] #root:empty::after {
-    background-image: linear-gradient(90deg, transparent calc(50% - 8px), var(--theme-surface, #fff) calc(50% - 8px) calc(50% + 8px), transparent calc(50% + 8px));
+    border-right: clamp(320px, 30vw, 480px) solid var(--theme-surface, #fff);
   }
 }
 
@@ -83,23 +62,6 @@ html[data-tool-loading="embedded"] #root:empty::after {
   display: grid;
   place-items: center;
   animation: site-loading-appear 0s 120ms both;
-}
-
-.site-loading[open]:not(:modal) {
-  inset: auto 12px 12px auto;
-  width: auto;
-  height: auto;
-  max-width: calc(100% - 24px);
-  padding: 0;
-  pointer-events: none;
-  cursor: auto;
-}
-.site-loading[open]:not(:modal) .site-loading-panel {
-  gap: 8px;
-  padding: 8px 12px;
-  border: 1px solid var(--theme-border, #d3d8df);
-  border-radius: 8px;
-  background: var(--theme-surface, #fff);
 }
 
 .site-loading::backdrop {
@@ -190,7 +152,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
   if (layout) document.documentElement.dataset.toolLoading = embedded ? "embedded" : layout;
 
   dialog.dataset.starting = "";
-  if (layout) dialog.show();
+  if (layout) dialog.showModal();
 
   const cancel = dialog.querySelector("[data-loading-cancel]");
   const reload = dialog.querySelector("[data-loading-reload]");
@@ -215,13 +177,10 @@ html[data-tool-loading="embedded"] #root:empty::after {
     if (event.type === "error" && !(event instanceof ErrorEvent)
       && !(event.target instanceof HTMLScriptElement && event.target.type === "module")) return;
     dialog.dataset.failed = "";
-    if (!dialog.matches(":modal")) {
-      dialog.close();
-      dialog.showModal();
-    }
     dialog.querySelector("#site-loading-message").textContent = "This tool couldn’t load.";
     cancel.hidden = true;
     reload.hidden = false;
+    if (!dialog.open) dialog.showModal();
     reload.focus();
     finish();
   }
