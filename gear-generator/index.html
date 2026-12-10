@@ -34,10 +34,10 @@
 
 
     <script type="module" crossorigin src="/assets/site-header-haHsuJy2.js"></script>
-    <script type="module" crossorigin src="/assets/loading-BDa26MI-.js"></script>
+    <script type="module" crossorigin src="/assets/loading-Ce9H5lBH.js"></script>
     <script type="module" crossorigin src="/assets/preload-helper-BXl3LOEh.js"></script>
-    <script type="module" crossorigin src="/assets/react-jf-4eN39.js"></script>
-    <script type="module" crossorigin src="/assets/main-buy8Kb0r.js"></script>
+    <script type="module" crossorigin src="/assets/react-BhQzTbsZ.js"></script>
+    <script type="module" crossorigin src="/assets/main-Dk_mTcjN.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/site-header-B4s_AhzW.css">
     <link rel="stylesheet" crossorigin href="/assets/loading-Csz69SDY.css">
     <link rel="stylesheet" crossorigin href="/assets/site-footer-BwaqtVmf.css">
@@ -240,7 +240,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <li>In the right panel, set “Tooth count”, then enter “Module” or “Pitch diameter”. The generator calculates the other value and shows the inner and outer diameters.</li>
             <li>Enter “Bore diameter”, “Face width” and “Pressure angle”. Leave “Helix angle” at 0° for straight teeth, or enable “Herringbone” for two opposing helix directions.</li>
             <li>Drag the 3D preview to check the bore and teeth. If the shaft needs a raised collar, enable “With hub” and set its diameter and height.</li>
-            <li>Choose “STL”, “SVG” or “DXF” in the top toolbar.</li>
+            <li>Choose “Export model” for a 3D mesh, or download the flat profile as SVG or DXF from the toolbar.</li>
           </ol>
         </section>
         <figure class="guide-shot">
@@ -283,14 +283,19 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <table>
             <thead><tr><th scope="col">What you need</th><th scope="col">STL</th><th scope="col">SVG or DXF</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Geometry</th><td>3D triangle mesh with the configured width, twist, hub and taper</td><td>2D tooth outline and bore, if present</td></tr>
+              <tr><th scope="row">Geometry</th><td>3D triangle mesh with the configured width, twist and taper. An enabled hub joins the gear as one solid.</td><td>2D tooth outline and bore, if present</td></tr>
               <tr><th scope="row">Scale</th><td>Millimeter coordinates</td><td>Explicit units from the selected length setting</td></tr>
             </tbody>
           </table>
         </section>
         <section>
+          <h2>Resume or share a gear</h2>
+          <p>WebCAD restores your last edited gear in this browser. Choose “Reset” in Gear parameters to return to the starting dimensions.</p>
+          <p>Use “Copy gear link” to send the current dimensions and options. Anyone with the link can edit the gear and download their own copy.</p>
+        </section>
+        <section>
           <h2>Where to check the design further</h2>
-          <p>The generator builds the geometry for one gear. Gear-pair fit, backlash and strength need separate checks. <strong>Bevel applies a taper along the gear height.</strong> For a parametric bevel gear, use the free <a href="https://www.freecad.org/addons.php?lang=eng_EN">Gear workbench add-on for FreeCAD</a>.</p>
+          <p>Use WebCAD to size one gear and check its shape in 3D. Check fit with the mating gear, backlash and strength before using the part. <strong>Bevel applies a taper along the gear height.</strong> For a parametric bevel gear, use the free <a href="https://www.freecad.org/addons.php?lang=eng_EN">Gear workbench add-on for FreeCAD</a>.</p>
         </section>
         <section>
           <h2 id="comparison">WebCAD vs. GearGenerator.com</h2>
@@ -299,12 +304,11 @@ html[data-tool-loading="embedded"] #root:empty::after {
               <tr><th scope="col">Feature</th><th scope="col">WebCAD</th><th scope="col"><a href="https://geargenerator.com/">Gear Generator 3</a> (web)</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">Design</th><td>One external gear</td><td>Single gears and gear trains, including ring gears, racks and planetary sets</td></tr>
-              <tr><th scope="row">Teeth</th><td>Herringbone, spur and helical. Involute profile.</td><td>Herringbone, double helical, spur and helical. Involute, cycloidal and clock profiles.</td></tr>
-              <tr><th scope="row">Bores</th><td>Round bore and hub, both optional</td><td>Round and shaped bores, keyways, splines and screw holes</td></tr>
-              <tr><th scope="row">View</th><td>Rotatable 3D preview of the gear</td><td>Animated 2D and 3D views with backlash simulation, gear ratios and tooth forces</td></tr>
-              <tr><th scope="row">Files</th><td>STL mesh, SVG and DXF outlines</td><td>STL and OBJ meshes. SVG and DXF for one gear or the whole layout.</td></tr>
-              <tr><th scope="row">Saving</th><td>Gear parameters reset on reload</td><td>Browser autosave, editable <code>.gg</code> files and share links</td></tr>
+              <tr><th scope="row">Best for</th><td>Size one gear for a repair or prototype</td><td>Build a gear train and test how its gears mesh</td></tr>
+              <tr><th scope="row">Design</th><td>Spur and helical teeth. Herringbone option. Round bore and optional hub.</td><td>Individual gears, racks, ring gears and planetary sets. Several tooth profiles and shaft joints.</td></tr>
+              <tr><th scope="row">Check</th><td>Rotate the part in 3D to inspect the teeth, bore and hub</td><td>Animate meshing and check gear ratios, backlash and tooth forces</td></tr>
+              <tr><th scope="row">Save</th><td>Resume your last gear in this browser. Share a link to its editable settings.</td><td>Browser autosave, editable <code>.gg</code> files and share links</td></tr>
+              <tr><th scope="row">Files</th><td>STL and other 3D formats. SVG and DXF for flat outlines.</td><td>STL and OBJ meshes. SVG and DXF for one gear or the whole layout.</td></tr>
               <tr><th scope="row">Export cost</th><td>Free, with no account</td><td>Free to design and preview. Paid pass for geometry downloads.</td></tr>
             </tbody>
           </table>

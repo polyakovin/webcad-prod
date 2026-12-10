@@ -33,19 +33,24 @@
   <title>STL Viewer Online for OBJ, 3MF and Turntable Video</title>
 
 
-  <script type="module" crossorigin src="/assets/modelStand-Tj-CtYG2.js"></script>
+  <script type="module" crossorigin src="/assets/modelStand-WoiOouQJ.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/site-header-haHsuJy2.js">
-  <link rel="modulepreload" crossorigin href="/assets/loading-BDa26MI-.js">
-  <link rel="modulepreload" crossorigin href="/assets/length-preference-BCg9BRjo.js">
-  <link rel="modulepreload" crossorigin href="/assets/site-settings-Y7ZkYdh4.js">
-  <link rel="modulepreload" crossorigin href="/assets/three.module-AtjcRX3_.js">
-  <link rel="modulepreload" crossorigin href="/assets/STLExporter-Crg0e1QT.js">
+  <link rel="modulepreload" crossorigin href="/assets/loading-Ce9H5lBH.js">
+  <link rel="modulepreload" crossorigin href="/assets/length-preference-DuTQS29_.js">
+  <link rel="modulepreload" crossorigin href="/assets/site-settings-BJALv2F_.js">
+  <link rel="modulepreload" crossorigin href="/assets/three.module-GoCmv7k-.js">
+  <link rel="modulepreload" crossorigin href="/assets/STLExporter-CArNtk-5.js">
   <link rel="modulepreload" crossorigin href="/assets/viewer-source-DlGqn5dA.js">
-  <link rel="modulepreload" crossorigin href="/assets/STLLoader-t6jVLD2L.js">
-  <link rel="modulepreload" crossorigin href="/assets/video-format-BVqE0U3G.js">
+  <link rel="modulepreload" crossorigin href="/assets/model-export-formats-C039AJSj.js">
+  <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
+  <link rel="modulepreload" crossorigin href="/assets/model-download-BzC39rUF.js">
+  <link rel="modulepreload" crossorigin href="/assets/STLLoader-Dak1paRA.js">
+  <link rel="modulepreload" crossorigin href="/assets/fflate.module-CzWxBkIr.js">
+  <link rel="modulepreload" crossorigin href="/assets/video-format-BLoakpVX.js">
   <link rel="stylesheet" crossorigin href="/assets/site-header-B4s_AhzW.css">
   <link rel="stylesheet" crossorigin href="/assets/loading-Csz69SDY.css">
   <link rel="stylesheet" crossorigin href="/assets/site-settings-Dd4SysGx.css">
+  <link rel="stylesheet" crossorigin href="/assets/model-download-CAFSImTs.css">
   <link rel="stylesheet" crossorigin href="/assets/modelStand-CbypzAIK.css">
   <link rel="stylesheet" crossorigin href="/assets/site-footer-BwaqtVmf.css">
   <style>html[data-tool-loading] #root, #root:not(:empty) {
@@ -238,6 +243,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
       <div class="tool-bar-title"><span id="view-title">Spiral vase</span><span id="model-kind" class="small-label">Demo model</span></div>
       <div class="tool-bar-actions">
         <button class="tool-icon-button" id="upload-button" type="button" aria-label="Open model"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg></button>
+        <div id="stand-model-export"></div>
         <div class="tool-settings-control" id="stand-tool-settings"></div>
       </div>
       <input type="file" id="file-input" accept=".stl,.obj,.3mf" hidden>
@@ -348,6 +354,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <li>In the right panel, set “Speed around Z” and use “Pause” to stop at a useful angle. Adjust “Model zoom”, “Camera azimuth”, “Camera elevation” and “Camera Z offset” to frame the part.</li>
           <li>Scroll down to “Video” in the right panel and pick a “Flyby style”. Click “Preview” to see the camera movement, then pick an available “File format”.</li>
           <li>Click “Record video”. Keep the tab visible while the clip records and downloads.</li>
+          <li>To save the mesh, choose “Export model” in the toolbar and select a format.</li>
         </ol>
       </section>
       <figure class="guide-shot">
