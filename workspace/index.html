@@ -32,11 +32,11 @@
     <meta name="description" content="Draw and extrude sketches into 3D parts in the CAD editor. Edit the feature history, save your project in the browser, or download an STL for 3D printing." />
     <title>CAD editor · Sketch and Extrude 3D Parts in WebCAD</title>
 
-    <script type="module" crossorigin src="/assets/site-header-C8q04Raa.js"></script>
+    <script type="module" crossorigin src="/assets/site-header-DdHzZ2pg.js"></script>
     <script type="module" crossorigin src="/assets/loading-wN_7Bcup.js"></script>
     <script type="module" crossorigin src="/assets/preload-helper-BXl3LOEh.js"></script>
     <script type="module" crossorigin src="/assets/react-CRS6Nvih.js"></script>
-    <script type="module" crossorigin src="/assets/main-BVCq8bdr.js"></script>
+    <script type="module" crossorigin src="/assets/main-DEZvghyY.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/site-header-C3iddXYy.css">
     <link rel="stylesheet" crossorigin href="/assets/loading-CI1MlRjo.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
@@ -59,7 +59,7 @@ html:is([data-tool-loading="chooser"], [data-tool-loading="viewer"]) #root:empty
 }
 @media (min-width: 821px) {
   html[data-tool-loading="panels"] #root:empty::after {
-    border-right: clamp(320px, 30vw, 480px) solid var(--theme-surface, #fff);
+    border-right: var(--tool-panel-min, 280px) solid var(--theme-surface, #fff);
   }
 }
 
@@ -242,7 +242,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
               <li>Use <strong>Export</strong> to download the editable project as JSON or the visible bodies as STL.</li>
             </ol>
           </section>
-          <figure><img src="/assets/workspace-sketch-COSA4lwU.webp" width="1380" height="870" loading="lazy" alt="A rectangle on the sketch grid with extrusion and shape settings at the right."><figcaption>Draw the outline on the left, then set its depth in the right panel.</figcaption></figure>
+          <figure><img src="/assets/workspace-sketch-DcTZS1We.webp" width="1380" height="870" loading="lazy" alt="A rectangle on the sketch grid with extrusion and shape settings at the right."><figcaption>Draw the outline on the left, then set its depth in the right panel.</figcaption></figure>
           <section>
             <h2>Two parts to try</h2>
             <h3>A plate with a mounting hole</h3>
@@ -250,7 +250,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <h3>A bracket you can revise</h3>
             <p>Open the <a href="/workspace/?example=motor-mount">motor mount example</a> and click <strong>Add motor mount</strong>. Select the body and open <strong>Features</strong> to see how the sketches, extrusions and cuts build the part. Edit a feature to try a different size.</p>
           </section>
-          <figure><img src="/assets/workspace-0LIh-tEN.webp" width="1380" height="870" loading="lazy" alt="A motor mount in the 3D viewport with its extrusion and cut history in the Features panel."><figcaption>The motor mount’s feature history lets you return to an earlier operation and change its dimensions.</figcaption></figure>
+          <figure><img src="/assets/workspace-BmBe8A3-.webp" width="1380" height="870" loading="lazy" alt="A motor mount in the 3D viewport with its extrusion and cut history in the Features panel."><figcaption>The motor mount’s feature history lets you return to an earlier operation and change its dimensions.</figcaption></figure>
           <section>
             <h2>Projects and STL files</h2>
             <p>The CAD editor saves changes in this browser. Click <strong>Open</strong> to return to a saved project after reloading. Download the JSON if you need to move an editable project to another device. Use STL for slicers or mesh editors.</p>

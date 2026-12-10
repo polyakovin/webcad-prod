@@ -33,10 +33,10 @@
   <title>STL Viewer Online for OBJ, 3MF and Turntable Video</title>
 
 
-  <script type="module" crossorigin src="/assets/modelStand-VSoxtytu.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/site-header-C8q04Raa.js">
+  <script type="module" crossorigin src="/assets/modelStand-BJOdiRKG.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/site-header-DdHzZ2pg.js">
   <link rel="modulepreload" crossorigin href="/assets/loading-wN_7Bcup.js">
-  <link rel="modulepreload" crossorigin href="/assets/panel-divider-Rcy6lPEg.js">
+  <link rel="modulepreload" crossorigin href="/assets/tool-tooltip-BXRXpSmQ.js">
   <link rel="modulepreload" crossorigin href="/assets/three.module-BWTO2jQY.js">
   <link rel="modulepreload" crossorigin href="/assets/STLExporter-C8AUzfIt.js">
   <link rel="modulepreload" crossorigin href="/assets/viewer-source-DlGqn5dA.js">
@@ -44,8 +44,8 @@
   <link rel="modulepreload" crossorigin href="/assets/video-format-DSnDXeFu.js">
   <link rel="stylesheet" crossorigin href="/assets/site-header-C3iddXYy.css">
   <link rel="stylesheet" crossorigin href="/assets/loading-CI1MlRjo.css">
-  <link rel="stylesheet" crossorigin href="/assets/panel-divider-CQmMTdBO.css">
-  <link rel="stylesheet" crossorigin href="/assets/modelStand-BKWivVI3.css">
+  <link rel="stylesheet" crossorigin href="/assets/tool-tooltip-H-AI5BIL.css">
+  <link rel="stylesheet" crossorigin href="/assets/modelStand-CbypzAIK.css">
   <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
 }
@@ -66,7 +66,7 @@ html:is([data-tool-loading="chooser"], [data-tool-loading="viewer"]) #root:empty
 }
 @media (min-width: 821px) {
   html[data-tool-loading="panels"] #root:empty::after {
-    border-right: clamp(320px, 30vw, 480px) solid var(--theme-surface, #fff);
+    border-right: var(--tool-panel-min, 280px) solid var(--theme-surface, #fff);
   }
 }
 
@@ -234,7 +234,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
   <div id="tool-start" class="stand-tool tool-workbench" tabindex="-1">
     <header class="tool-bar">
       <div class="tool-bar-title"><span id="view-title">Spiral vase</span><span id="model-kind" class="small-label">Demo model</span></div>
-      <button class="tool-bar-button" id="upload-button" type="button"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg>Open model</button>
+      <button class="tool-icon-button" id="upload-button" type="button" aria-label="Open model"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></svg></button>
       <input type="file" id="file-input" accept=".stl,.obj,.3mf" hidden>
     </header>
     <div class="stand-panels tool-split">
@@ -246,7 +246,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <div class="view-footer">
           <div class="axes" id="axes" aria-label="Current view axes"><svg viewBox="0 0 86 78" aria-hidden="true"><path id="axis-z" class="axis-z" d="M43 47V10"/><path id="axis-x" class="axis-x" d="m43 47 30 17"/><path id="axis-y" class="axis-y" d="M43 47 13 64"/><circle cx="43" cy="47" r="3"/><text id="axis-z-label" x="39" y="9">Z</text><text id="axis-x-label" x="76" y="73">X</text><text id="axis-y-label" x="3" y="73">Y</text></svg></div>
           <div class="view-hint" id="view-hint">Zoom 1.0× · orthographic view</div>
-          <button class="icon-button reset-view" id="reset-view" aria-label="Reset framing" title="Reset zoom and camera position (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M8 8h8v8H8z"/></svg></button>
+          <button class="tool-icon-button tool-icon-overlay reset-view" id="reset-view" aria-label="Reset framing" data-tool-tooltip="Reset framing (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M8 8h8v8H8z"/></svg></button>
         </div>
       </section>
       <div class="tool-divider" id="stand-divider" role="separator" tabindex="0" aria-label="Resize settings panel" aria-orientation="vertical" aria-controls="stand-settings" title="Drag to resize the panel"></div>
@@ -275,7 +275,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <div class="readout"><label for="speed">Speed around Z</label><div><output id="speed-value" for="speed">12</output><span>°/s</span></div></div>
           <input class="range" id="speed" type="range" min="0" max="60" step="1" value="12" aria-label="Rotation speed around Z">
           <div class="range-labels"><span>0°</span><span>30°</span><span>60°</span></div>
-          <div class="rotation-actions"><button class="pause-button" id="pause-button" aria-pressed="false"><svg id="pause-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4v12M13 4v12"/></svg><span id="pause-label">Pause</span></button><button class="icon-button" id="reverse-button" aria-label="Reverse rotation" aria-pressed="false" title="Reverse direction"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 0 1 14-3l3 3M21 3v6h-6M20 15A8 8 0 0 1 6 18l-3-3M3 21v-6h6"/></svg></button></div>
+          <div class="rotation-actions"><button class="tool-form-button" id="pause-button" aria-pressed="false"><svg id="pause-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4v12M13 4v12"/></svg><span id="pause-label">Pause</span></button><button class="tool-icon-button" id="reverse-button" aria-label="Reverse rotation" aria-pressed="false"><svg class="site-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 0 1 14-3l3 3M21 3v6h-6M20 15A8 8 0 0 1 6 18l-3-3M3 21v-6h6"/></svg></button></div>
           <div class="rotation-status" id="rotation-status" role="status">Full rotation in 30 s</div>
         </section>
         <section class="control-section zoom-section">
@@ -295,28 +295,28 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <div class="readout angle-readout z-readout"><label for="z-offset">Camera Z offset</label><div><output id="z-offset-value" for="z-offset">0</output><span>%</span></div></div>
           <input class="range" id="z-offset" type="range" min="-100" max="100" step="5" value="0" aria-label="Camera offset along Z">
           <div class="range-labels"><span>−100%</span><span>0</span><span>+100%</span></div>
-          <button class="pause-button view-reset" id="reset-angle">Reset to isometric</button>
+          <button class="tool-form-button view-reset" id="reset-angle">Reset to isometric</button>
           <p class="control-note">Use Z offset to move the framing up or down without tilting the camera.</p>
         </section>
         <section class="control-section export-section">
           <div class="section-heading"><p>Video</p></div>
-          <label class="field-label" for="flight-style">Flyby style</label>
-          <select class="flight-select" id="flight-style">
+          <label class="field-label tool-field" for="flight-style">Flyby style</label>
+          <select class="tool-field-control" id="flight-style">
             <option value="turntable">Turntable</option>
             <option value="cinematic">Cinematic orbit</option>
             <option value="beat-cut">Beat cuts</option>
             <option value="spiral">Spiral rise</option>
           </select>
           <p class="flight-description" id="flight-description">The model makes one full turn at the speed and direction you set.</p>
-          <label class="field-label" for="video-format">File format</label>
-          <select class="flight-select" id="video-format">
+          <label class="field-label tool-field" for="video-format">File format</label>
+          <select class="tool-field-control" id="video-format">
             <option value="mp4">MP4</option>
             <option value="webm">WebM</option>
           </select>
           <p class="flight-description" id="format-description">WebCAD selects MP4 when your browser can record it.</p>
           <div class="export-actions">
-            <button class="pause-button preview-button" id="preview-flight" aria-pressed="false"><span id="preview-flight-label">Preview</span></button>
-            <button class="pause-button export-button" id="export-video" aria-pressed="false"><span id="export-video-label">Record video</span></button>
+            <button class="tool-form-button" id="preview-flight" aria-pressed="false"><span id="preview-flight-label">Preview</span></button>
+            <button class="tool-form-button tool-form-button-primary" id="export-video" aria-pressed="false"><span id="export-video-label">Record video</span></button>
           </div>
           <div class="export-progress" id="export-progress" role="progressbar" aria-label="Video recording progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span id="export-progress-bar"></span></div>
           <p class="rotation-status" id="export-status" role="status">Turntable · 30 s · full rotation</p>
@@ -345,7 +345,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <li>Click “Record video”. Keep the tab visible while the clip records and downloads.</li>
         </ol>
       </section>
-      <figure><img src="/assets/viewer-NwscMsqZ.webp" width="1380" height="870" loading="lazy" alt="Spiral vase in the orthographic viewport, next to the Turntable, MP4, Preview and Record video controls."><figcaption>The demo vase is framed for a Turntable recording, with the Video controls visible at the right.</figcaption></figure>
+      <figure><img src="/assets/viewer-C-OzQLOq.webp" width="1380" height="870" loading="lazy" alt="Spiral vase in the orthographic viewport, next to the Turntable, MP4, Preview and Record video controls."><figcaption>The demo vase is framed for a Turntable recording, with the Video controls visible at the right.</figcaption></figure>
       <section>
         <h2>Two ways to show the part</h2>
         <h3>One turn around a vase</h3>

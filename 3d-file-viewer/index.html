@@ -32,38 +32,38 @@
     <title>3D File Viewer · Inspect and Convert 3D Models · WebCAD</title>
     <meta name="description" content="Open 3D models, DWG and DXF drawings, or G-code in your browser. Check model dimensions, measure points, export meshes, or record a video to share your view." />
 
-    <script type="module" crossorigin src="/assets/fileViewer-BJkZ9_Qn.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/site-header-C8q04Raa.js">
+    <script type="module" crossorigin src="/assets/fileViewer-JJpSjEbe.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/site-header-DdHzZ2pg.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-wN_7Bcup.js">
     <link rel="modulepreload" crossorigin href="/assets/react-CRS6Nvih.js">
-    <link rel="modulepreload" crossorigin href="/assets/use-length-unit-DiAyNero.js">
-    <link rel="modulepreload" crossorigin href="/assets/panel-divider-Rcy6lPEg.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-length-unit-BwMFFzbJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/tool-tooltip-BXRXpSmQ.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
-    <link rel="modulepreload" crossorigin href="/assets/PanelDivider-CPeCgwtA.js">
-    <link rel="modulepreload" crossorigin href="/assets/ruler-CC3WdNFU.js">
-    <link rel="modulepreload" crossorigin href="/assets/focus-CuduWYlE.js">
-    <link rel="modulepreload" crossorigin href="/assets/plus-BPDmBsCD.js">
-    <link rel="modulepreload" crossorigin href="/assets/box-_R_aX5jK.js">
-    <link rel="modulepreload" crossorigin href="/assets/download-CMOkf1j1.js">
-    <link rel="modulepreload" crossorigin href="/assets/dxf-viewer-Bc7P6zLE.js">
+    <link rel="modulepreload" crossorigin href="/assets/ToolButton-yWbHWj4Q.js">
+    <link rel="modulepreload" crossorigin href="/assets/ruler-8sIBKD5K.js">
+    <link rel="modulepreload" crossorigin href="/assets/focus-CIqOMnEp.js">
+    <link rel="modulepreload" crossorigin href="/assets/plus-DA4iBerE.js">
+    <link rel="modulepreload" crossorigin href="/assets/layers-BYbFZhcp.js">
+    <link rel="modulepreload" crossorigin href="/assets/box-BUqMZn6I.js">
+    <link rel="modulepreload" crossorigin href="/assets/download-C17dOY9B.js">
+    <link rel="modulepreload" crossorigin href="/assets/dxf-viewer-C4sNSVsr.js">
     <link rel="modulepreload" crossorigin href="/assets/three.module-BWTO2jQY.js">
     <link rel="modulepreload" crossorigin href="/assets/STLExporter-C8AUzfIt.js">
     <link rel="modulepreload" crossorigin href="/assets/STLLoader-W9ysu3_8.js">
     <link rel="modulepreload" crossorigin href="/assets/video-format-DSnDXeFu.js">
     <link rel="modulepreload" crossorigin href="/assets/BufferGeometryUtils-CkMssgle.js">
     <link rel="modulepreload" crossorigin href="/assets/workspace-stl-Vu0pket7.js">
-    <link rel="modulepreload" crossorigin href="/assets/DimensionInput-BG8oxMzx.js">
-    <link rel="modulepreload" crossorigin href="/assets/chevron-down-Ck3G0APa.js">
-    <link rel="modulepreload" crossorigin href="/assets/panel-right-Dw922DgK.js">
+    <link rel="modulepreload" crossorigin href="/assets/DimensionInput-DPV_hOTl.js">
+    <link rel="modulepreload" crossorigin href="/assets/chevron-down-CsROhBCZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/square-Cjel9WKA.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-2pFrXeOg.js">
-    <link rel="modulepreload" crossorigin href="/assets/folder-open-BnZb5uSd.js">
-    <link rel="modulepreload" crossorigin href="/assets/upload-CHFK81-1.js">
-    <link rel="modulepreload" crossorigin href="/assets/x-BQGJu62D.js">
+    <link rel="modulepreload" crossorigin href="/assets/folder-open-VHpgdjQO.js">
+    <link rel="modulepreload" crossorigin href="/assets/x-D3i3v3ph.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-C3iddXYy.css">
     <link rel="stylesheet" crossorigin href="/assets/loading-CI1MlRjo.css">
-    <link rel="stylesheet" crossorigin href="/assets/panel-divider-CQmMTdBO.css">
-    <link rel="stylesheet" crossorigin href="/assets/dxf-viewer-CgC7B9-g.css">
-    <link rel="stylesheet" crossorigin href="/assets/fileViewer-Cxtn9LNQ.css">
+    <link rel="stylesheet" crossorigin href="/assets/tool-tooltip-H-AI5BIL.css">
+    <link rel="stylesheet" crossorigin href="/assets/dxf-viewer-DV_nXaLD.css">
+    <link rel="stylesheet" crossorigin href="/assets/fileViewer-nWzb_rrV.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
 }
@@ -84,7 +84,7 @@ html:is([data-tool-loading="chooser"], [data-tool-loading="viewer"]) #root:empty
 }
 @media (min-width: 821px) {
   html[data-tool-loading="panels"] #root:empty::after {
-    border-right: clamp(320px, 30vw, 480px) solid var(--theme-surface, #fff);
+    border-right: var(--tool-panel-min, 280px) solid var(--theme-surface, #fff);
   }
 }
 
@@ -265,7 +265,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <li>Use <strong>Display</strong> to change the projection, grid or colors. Drag the panel’s left edge to widen it.</li>
           </ol>
         </section>
-        <figure><img src="/assets/file-viewer-C7ONQ2_g.webp" width="1380" height="870" loading="lazy" alt="A Benchy STL in the 3D viewport, with the Display tab and its projection, grid and color controls on the right."><figcaption>The Display tab changes how the model looks while you inspect it. Model by <a href="https://www.3dbenchy.com/about/">Creative Tools</a>.</figcaption></figure>
+        <figure><img src="/assets/file-viewer-Dd3wl2Q9.webp" width="1380" height="870" loading="lazy" alt="A Benchy STL in the 3D viewport, with the Display tab and its projection, grid and color controls on the right."><figcaption>The Display tab changes how the model looks while you inspect it. Model by <a href="https://www.3dbenchy.com/about/">Creative Tools</a>.</figcaption></figure>
         <section>
           <h2>When to use the viewer</h2>
           <ul>
@@ -303,7 +303,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <h2>Preview a print toolpath</h2>
           <p>Open a text G-code file (.gcode, .gco, or .g). In the right panel, open <strong>Layers</strong> and move the Layer slider to inspect the extrusion at a given height. Turn on <strong>Show travel</strong> to see moves made without extrusion, or turn off <strong>Include earlier layers</strong> to view just the selected layer. For binary G-code, export the text version from your slicer.</p>
         </section>
-        <figure><img src="/assets/file-viewer-layers-BHxEidAZ.webp" width="1380" height="870" loading="lazy" alt="A two-layer G-code example with extrusion paths in the scene and the layer picker in the right panel."><figcaption>Use the layer slider or the arrow buttons to move through a G-code file.</figcaption></figure>
+        <figure><img src="/assets/file-viewer-layers-DSxQSRVV.webp" width="1380" height="870" loading="lazy" alt="A two-layer G-code example with extrusion paths in the scene and the layer picker in the right panel."><figcaption>Use the layer slider or the arrow buttons to move through a G-code file.</figcaption></figure>
         <section>
           <h2>Frequently asked questions</h2>
           <h3>Do local files leave my device?</h3>

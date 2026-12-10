@@ -33,11 +33,11 @@
     <title>WebCAD · Online 3D CAD editor and standalone tools</title>
 
 
-    <script type="module" crossorigin src="/assets/landing-DYqdK-Fz.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/site-header-C8q04Raa.js">
+    <script type="module" crossorigin src="/assets/landing-uqTvx5kl.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/site-header-DdHzZ2pg.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-C3iddXYy.css">
-    <link rel="stylesheet" crossorigin href="/assets/landing-TQk089rA.css">
+    <link rel="stylesheet" crossorigin href="/assets/landing-dNpmNLHO.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
 }
@@ -58,7 +58,7 @@ html:is([data-tool-loading="chooser"], [data-tool-loading="viewer"]) #root:empty
 }
 @media (min-width: 821px) {
   html[data-tool-loading="panels"] #root:empty::after {
-    border-right: clamp(320px, 30vw, 480px) solid var(--theme-surface, #fff);
+    border-right: var(--tool-panel-min, 280px) solid var(--theme-surface, #fff);
   }
 }
 
@@ -237,7 +237,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <figure class="hero-demo" id="modeling-demo">
           <div class="modeling-stage">
             <picture class="modeling-poster">
-              <source srcset="/assets/motor-mount-preview-dark-CDHvkJPf.webp" media="not all" />
+              <source srcset="/assets/motor-mount-preview-dark-CDHvkJPf.webp" media="not all" data-dark-preview />
               <img src="/assets/motor-mount-preview-ZVkj_oed.webp" width="1216" height="803" fetchpriority="high" alt="Isometric view of a motor mounting bracket with a stepped bore and mounting holes" />
             </picture>
             <canvas tabindex="0" aria-label="Interactive 3D model" aria-keyshortcuts="Space PageUp PageDown ArrowUp ArrowDown ArrowLeft ArrowRight" aria-describedby="hero-demo-controls hero-demo-steps"></canvas>
@@ -281,18 +281,34 @@ html[data-tool-loading="embedded"] #root:empty::after {
         </div>
         <div class="cad-features">
           <div>
+            <picture class="cad-visual">
+              <source srcset="/assets/cad-sketch-dark-DuYWabrA.webp" media="not all" data-dark-preview />
+              <img src="/assets/cad-sketch-B-jd25cF.webp" alt="Rectangular base profile on the XZ plane, 122 by 72 millimeters" width="720" height="384" loading="lazy" />
+            </picture>
             <h3>Build from a sketch</h3>
             <p>Draw rectangles, circles, or closed polylines on a plane or a flat end face. Extrude a profile to build up a solid, or cut into it to make a recess or a through-hole.</p>
           </div>
           <div>
+            <picture class="cad-visual">
+              <source srcset="/assets/cad-extrusion-dark-BZrFmCnW.webp" media="not all" data-dark-preview />
+              <img src="/assets/cad-extrusion-CCPP21fw.webp" alt="A drag handle on the circular extrusion with its depth set to 10 millimeters" width="720" height="384" loading="lazy" />
+            </picture>
             <h3>Shape the part in 3D</h3>
             <p>Drag a flat face to add or remove material. Drag the handle on a supported edge to round it or add a chamfer. Type a distance or radius when you have an exact measurement.</p>
           </div>
           <div>
+            <picture class="cad-visual">
+              <source srcset="/assets/cad-width-dark-DvVrEE_2.webp" media="not all" data-dark-preview />
+              <img src="/assets/cad-width-Be4LH2hV.webp" alt="Finished motor mount with the base width set to 134 millimeters" width="720" height="384" loading="lazy" />
+            </picture>
             <h3>Revise dimensions after a test fit</h3>
             <p>Reopen a sketch or extrusion in the feature history and change its dimensions. Set hole circles to the same diameter or mirror their centers so the sketch keeps those relationships as you edit it.</p>
           </div>
           <div>
+            <picture class="cad-visual">
+              <source srcset="/assets/cad-export-dark-D6quHTjr.webp" media="not all" data-dark-preview />
+              <img src="/assets/cad-export-DPpMbuTE.webp" alt="Export dialog with an editable WebCAD JSON project and an STL mesh as download options" width="720" height="384" loading="lazy" />
+            </picture>
             <h3>Keep an editable project</h3>
             <p>WebCAD saves your edits in this browser. Download a JSON copy with the sketches and feature history to edit on another device. For printing, export the visible bodies as an STL for your slicer.</p>
           </div>
@@ -305,92 +321,100 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <h2 id="tools-title">Standalone tools for specific jobs</h2>
             <p>Use a standalone tool when you have a file to work with or just need a shape you can specify with a few measurements.</p>
           </div>
-          <div class="tool-grid">
-            <article class="tool">
-              <a class="tool-link" href="/gear-generator/" aria-labelledby="gear-name" aria-describedby="gear-description">
-                <div class="tool-art tool-art-gear">
-                  <img src="/assets/gear-BZw5dZGK.svg" alt="" width="280" height="150" loading="lazy" />
-                </div>
-                <div class="tool-body">
-                  <div class="tool-title"><h3 id="gear-name">Gear Generator</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
-                  <p id="gear-description">Make a gear to match an existing one. Enter the tooth count, module or pitch diameter, pressure angle, bore, and face width. Choose spur, helical, or herringbone teeth.</p>
-                  <p>Preview it in 3D and download an STL or a 2D profile in SVG or DXF.</p>
-                </div>
-              </a>
-            </article>
-            <article class="tool">
-              <a class="tool-link" href="/svg-to-stl/" aria-labelledby="svg-name" aria-describedby="svg-description">
-                <div class="tool-art tool-art-svg">
-                  <img src="/assets/svg-extruder-BZyMZvSc.svg" alt="" width="280" height="150" loading="lazy" />
-                </div>
-                <div class="tool-body">
-                  <div class="tool-title"><h3 id="svg-name">SVG Extruder</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
-                  <p id="svg-description">Turn a logo or silhouette into a printable shape. Open an SVG with filled paths, then set its longest side and thickness.</p>
-                  <p>Overlapping fills merge, and holes and separate shapes stay intact in the exported STL.</p>
-                </div>
-              </a>
-            </article>
-            <article class="tool">
-              <a class="tool-link" href="/stl-boolean-operations/" aria-labelledby="boolean-name" aria-describedby="boolean-description">
-                <div class="tool-art tool-art-boolean">
-                  <img src="/assets/boolean-DYIOBFYY.svg" alt="" width="280" height="150" loading="lazy" />
-                </div>
-                <div class="tool-body">
-                  <div class="tool-title"><h3 id="boolean-name">Boolean Operations</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
-                  <p id="boolean-description">Join two STL parts, cut one shape out of another, or keep the volume they share.</p>
-                  <p>Open two closed meshes at the same scale. Align the second mesh, preview the result, and export it as STL.</p>
-                </div>
-              </a>
-            </article>
-            <article class="tool">
-              <a class="tool-link" href="/stl-file-editor/" aria-labelledby="mesh-editor-name" aria-describedby="mesh-editor-description">
-                <div class="tool-art tool-art-mesh">
-                  <img src="/assets/mesh-editor-aMw7-c3v.svg" alt="" width="280" height="150" loading="lazy" />
-                </div>
-                <div class="tool-body">
-                  <div class="tool-title"><h3 id="mesh-editor-name">Mesh Editor</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
-                  <p id="mesh-editor-description">Make a change to an STL you already have. Resize it along each axis, smooth a rough patch, or pick a point on the surface to drill a through-hole.</p>
-                  <p>Open a closed STL mesh and export the edited result as STL.</p>
-                </div>
-              </a>
-            </article>
-            <article class="tool">
-              <a class="tool-link" href="/3d-file-viewer/" aria-labelledby="file-viewer-name" aria-describedby="file-viewer-description">
-                <div class="tool-art tool-art-viewer">
-                  <img src="/assets/motor-mount-preview-ZVkj_oed.webp" alt="" width="280" height="150" loading="lazy" />
-                </div>
-                <div class="tool-body">
-                  <div class="tool-title"><h3 id="file-viewer-name">3D File Viewer</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
-                  <p id="file-viewer-description">Check a 3D model before printing or sharing it. Open STL, OBJ, 3MF, GLB, or another supported file to isolate parts, measure distances, and inspect the mesh.</p>
-                  <p>Convert the model to a format such as STL or GLB, or save a PNG of the current view.</p>
-                </div>
-              </a>
-            </article>
-            <article class="tool">
-              <a class="tool-link" href="/dxf-viewer/" aria-labelledby="dxf-name" aria-describedby="dxf-description">
-                <div class="tool-art tool-art-dxf">
-                  <img src="/assets/dxf-C5jUr5kL.svg" alt="" width="280" height="150" loading="lazy" />
-                </div>
-                <div class="tool-body">
-                  <div class="tool-title"><h3 id="dxf-name">DXF Viewer</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
-                  <p id="dxf-description">Check a dimension on a DXF or DWG drawing. Hide layers to isolate the outlines you need, or preview the closed profiles at a chosen thickness.</p>
-                  <p>Export visible geometry as SVG or save a PNG of the current view.</p>
-                </div>
-              </a>
-            </article>
-            <article class="tool">
-              <a class="tool-link" href="/3d-text-generator/" aria-labelledby="text-name" aria-describedby="text-description">
-                <div class="tool-art tool-art-text">
-                  <img src="/assets/text-q5K4rrID.svg" alt="" width="280" height="150" loading="lazy" />
-                </div>
-                <div class="tool-body">
-                  <div class="tool-title"><h3 id="text-name">Text Extruder</h3><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
-                  <p id="text-description">Make raised lettering for a sign or label. Type your text and set the font size, spacing, and depth. Use a built-in font or load your own TTF or OTF.</p>
-                  <p>Check the dimensions and download the lettering as STL.</p>
-                </div>
-              </a>
-            </article>
-          </div>
+          <section class="tool-group" aria-labelledby="create-tools-title">
+            <h3 id="create-tools-title" class="tool-group-title">Create a model</h3>
+            <div class="tool-grid tool-grid-create">
+              <article class="tool">
+                <a class="tool-link" href="/gear-generator/" aria-labelledby="gear-name" aria-describedby="gear-description">
+                  <div class="tool-art tool-art-gear">
+                    <img src="/assets/gear-BZw5dZGK.svg" alt="" width="280" height="150" loading="lazy" />
+                  </div>
+                  <div class="tool-body">
+                    <div class="tool-title"><h4 id="gear-name">Gear Generator</h4><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
+                    <p id="gear-description">Make a gear to match an existing one. Enter the tooth count, module or pitch diameter, pressure angle, bore, and face width. Choose spur, helical, or herringbone teeth.</p>
+                    <p>Preview it in 3D and download an STL or a 2D profile in SVG or DXF.</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tool">
+                <a class="tool-link" href="/svg-to-stl/" aria-labelledby="svg-name" aria-describedby="svg-description">
+                  <div class="tool-art tool-art-svg">
+                    <img src="/assets/svg-extruder-BZyMZvSc.svg" alt="" width="280" height="150" loading="lazy" />
+                  </div>
+                  <div class="tool-body">
+                    <div class="tool-title"><h4 id="svg-name">SVG Extruder</h4><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
+                    <p id="svg-description">Turn a logo or silhouette into a printable shape. Open an SVG with filled paths, then set its longest side and thickness.</p>
+                    <p>Overlapping fills merge, and holes and separate shapes stay intact in the exported STL.</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tool">
+                <a class="tool-link" href="/3d-text-generator/" aria-labelledby="text-name" aria-describedby="text-description">
+                  <div class="tool-art tool-art-text">
+                    <img src="/assets/text-q5K4rrID.svg" alt="" width="280" height="150" loading="lazy" />
+                  </div>
+                  <div class="tool-body">
+                    <div class="tool-title"><h4 id="text-name">Text Extruder</h4><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
+                    <p id="text-description">Make raised lettering for a sign or label. Type your text and set the font size, spacing, and depth. Use a built-in font or load your own TTF or OTF.</p>
+                    <p>Check the dimensions and download the lettering as STL.</p>
+                  </div>
+                </a>
+              </article>
+            </div>
+          </section>
+          <section class="tool-group" aria-labelledby="file-tools-title">
+            <h3 id="file-tools-title" class="tool-group-title">Edit or inspect a file</h3>
+            <div class="tool-grid">
+              <article class="tool">
+                <a class="tool-link" href="/stl-file-editor/" aria-labelledby="mesh-editor-name" aria-describedby="mesh-editor-description">
+                  <div class="tool-art tool-art-mesh">
+                    <img src="/assets/mesh-editor-aMw7-c3v.svg" alt="" width="280" height="150" loading="lazy" />
+                  </div>
+                  <div class="tool-body">
+                    <div class="tool-title"><h4 id="mesh-editor-name">Mesh Editor</h4><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
+                    <p id="mesh-editor-description">Make a change to an STL you already have. Resize it along each axis, smooth a rough patch, or pick a point on the surface to drill a through-hole.</p>
+                    <p>Open a closed STL mesh and export the edited result as STL.</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tool">
+                <a class="tool-link" href="/stl-boolean-operations/" aria-labelledby="boolean-name" aria-describedby="boolean-description">
+                  <div class="tool-art tool-art-boolean">
+                    <img src="/assets/boolean-DYIOBFYY.svg" alt="" width="280" height="150" loading="lazy" />
+                  </div>
+                  <div class="tool-body">
+                    <div class="tool-title"><h4 id="boolean-name">Boolean Operations</h4><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
+                    <p id="boolean-description">Join two STL parts, cut one shape out of another, or keep the volume they share.</p>
+                    <p>Open two closed meshes at the same scale. Align the second mesh, preview the result, and export it as STL.</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tool">
+                <a class="tool-link" href="/3d-file-viewer/" aria-labelledby="file-viewer-name" aria-describedby="file-viewer-description">
+                  <div class="tool-art tool-art-viewer">
+                    <img src="/assets/motor-mount-preview-ZVkj_oed.webp" alt="" width="280" height="150" loading="lazy" />
+                  </div>
+                  <div class="tool-body">
+                    <div class="tool-title"><h4 id="file-viewer-name">3D File Viewer</h4><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
+                    <p id="file-viewer-description">Check a 3D model before printing or sharing it. Open STL, OBJ, 3MF, GLB, or another supported file to isolate parts, measure distances, and inspect the mesh.</p>
+                    <p>Convert the model to a format such as STL or GLB, or save a PNG of the current view.</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tool">
+                <a class="tool-link" href="/dxf-viewer/" aria-labelledby="dxf-name" aria-describedby="dxf-description">
+                  <div class="tool-art tool-art-dxf">
+                    <img src="/assets/dxf-C5jUr5kL.svg" alt="" width="280" height="150" loading="lazy" />
+                  </div>
+                  <div class="tool-body">
+                    <div class="tool-title"><h4 id="dxf-name">DXF Viewer</h4><svg class="site-arrow arrow-icon tool-arrow" aria-hidden="true"><use href="/assets/site-arrow.svg#arrow-up-right" /></svg></div>
+                    <p id="dxf-description">Check a dimension on a DXF or DWG drawing. Hide layers to isolate the outlines you need, or preview the closed profiles at a chosen thickness.</p>
+                    <p>Export visible geometry as SVG or save a PNG of the current view.</p>
+                  </div>
+                </a>
+              </article>
+            </div>
+          </section>
         </div>
       </section>
 
