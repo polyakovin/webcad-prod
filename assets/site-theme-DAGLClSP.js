@@ -1,1 +1,0 @@
-import{a as s,n as i,o}from"./theme-BZn6B0Sk.js";const e=document.querySelector(".theme-toggle");e&&(s(n=>e.setAttribute("aria-pressed",String(n))),e.addEventListener("click",i));const t=document.querySelector("[data-site-settings]");t&&o(t);
