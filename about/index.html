@@ -35,7 +35,7 @@
 
     <script type="module" crossorigin src="/assets/site-header-Q-_7VH4q.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/site-header-B9KFV3Wj.css">
-    <link rel="stylesheet" crossorigin href="/assets/landing-CqlBJhVa.css">
+    <link rel="stylesheet" crossorigin href="/assets/landing-TQk089rA.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
 }
@@ -233,30 +233,17 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <iframe class="about-printer" src="/about/3d-printer.html" title="3D printing animation" width="790" height="527"></iframe>
       </section>
 
-      <section class="content-section about-purpose" aria-labelledby="purpose-title">
-        <div class="container editorial-grid">
-          <div class="section-heading">
-            <h2 id="purpose-title">It started with a gear</h2>
-          </div>
-          <div class="about-prose">
-            <p>Friends and acquaintances started asking me to print things for them. My favorite request was a <a href="https://makerworld.com/en/models/3572291-trailblazer-envoy-hvac-actuator-gear-52t">replacement gear for a car’s HVAC actuator</a>. It was a tricky part to model in a general-purpose CAD program.</p>
-            <p>There were plenty of gear generators online, and I spent a long time trying to figure them out. They felt too complicated for what I needed, so I wrote my own and had the gear printed in no time. That’s how <a href="/gear-generator/">Gear Generator</a> started.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="content-section container editorial-grid" aria-labelledby="workspace-title">
-        <div class="section-heading">
-          <h2 id="workspace-title">Why I built Workspace</h2>
-        </div>
-        <div class="about-prose">
-          <p>I only need CAD now and then, usually to draw up a small part and get it ready to print. Most of the programs I tried were too expensive for how often I’d use them. A monthly or annual subscription to SolidWorks or Fusion was hard to justify.</p>
+      <div class="content-section about-purpose" id="purpose-title">
+        <div class="container about-prose">
+          <p>Friends and acquaintances started asking me to print things for them. My favorite request was a <a href="https://makerworld.com/en/models/3572291-trailblazer-envoy-hvac-actuator-gear-52t">replacement gear for a car’s HVAC actuator</a>. It was a tricky part to model in a general-purpose CAD program.</p>
+          <p>There were plenty of gear generators online, and I spent a long time trying to figure them out. They felt too complicated for what I needed, so I wrote my own and had the gear printed in no time. That’s how <a href="/gear-generator/">Gear Generator</a> started.</p>
+          <p id="workspace-title">I still needed CAD now and then, usually to draw up a small part and get it ready to print. Most of the programs I tried were too expensive for how often I’d use them. A monthly or annual subscription to SolidWorks or Fusion was hard to justify.</p>
           <p>Fusion caught my eye first. I eventually settled on Shapr3D. It reminded me of Figma, and I found it really easy to learn and use. I stuck with it for a while. When my subscription ended, I could no longer export any of the models I’d made.</p>
           <p>That’s what made me build <a href="/workspace/">Workspace</a>. I wanted a CAD editor that felt just as easy to pick up and covered the basics I needed. I can draw a sketch, extrude it into a part, and export it as an STL.</p>
           <p>I kept running into other small jobs, like <a href="/svg-to-stl/">turning an SVG into a 3D model</a> or adjusting a model I already had. I also wanted a way to show clients my work, so I built <a href="/stl-viewer-online/">Model Stand</a>. I can open a model there and record a video right away.</p>
           <p>I put those experiments together as WebCAD. Each tool has its own page, so you can go straight to the job you came for. To open models from other sites, see the <a href="/install/">browser extension installation guide</a>. You can take the same STL from Gear Generator into Model Stand or open it in your slicer. I hope these tools save other people who 3D print some time, too.</p>
         </div>
-      </section>
+      </div>
 
       <section class="content-section container editorial-grid" id="contact" aria-labelledby="contact-title">
         <div class="section-heading">
