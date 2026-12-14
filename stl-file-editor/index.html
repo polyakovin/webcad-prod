@@ -7,7 +7,7 @@
     <link rel="canonical" href="https://webcad.dev/stl-file-editor/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Online STL File Editor for Mesh Edits and Resizing">
-    <meta property="og:description" content="Resize, twist, drill or smooth a closed mesh with the STL file editor. Inspect your changes in 3D, undo edits and download a new STL directly in your browser.">
+    <meta property="og:description" content="Edit an STL mesh in your browser. Engrave text or SVG artwork, resize the mesh or reduce its triangle count, then preview and download the edited STL.">
     <meta property="og:url" content="https://webcad.dev/stl-file-editor/">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="WebCAD">
@@ -29,15 +29,16 @@
   // Storage may be unavailable. The page still opens in light mode.
 }
 </script>
-    <meta name="description" content="Resize, twist, drill or smooth a closed mesh with the STL file editor. Inspect your changes in 3D, undo edits and download a new STL directly in your browser." />
+    <meta name="description" content="Edit an STL mesh in your browser. Engrave text or SVG artwork, resize the mesh or reduce its triangle count, then preview and download the edited STL." />
     <title>Online STL File Editor for Mesh Edits and Resizing</title>
 
 
-    <script type="module" crossorigin src="/assets/meshEditor-BMpuDb14.js"></script>
+    <script type="module" crossorigin src="/assets/meshEditor-DxKDwMdP.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-haHsuJy2.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-CzJll_7F.js">
-    <link rel="modulepreload" crossorigin href="/assets/three.module-D8fAnA6V.js">
-    <link rel="modulepreload" crossorigin href="/assets/BufferGeometryUtils--iRcySff.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
+    <link rel="modulepreload" crossorigin href="/assets/three.module-BwMdjqcr.js">
+    <link rel="modulepreload" crossorigin href="/assets/BufferGeometryUtils-CMkmoKXI.js">
     <link rel="modulepreload" crossorigin href="/assets/length-preference-DwIhdKFW.js">
     <link rel="modulepreload" crossorigin href="/assets/site-settings-BI9e7Ui_.js">
     <link rel="modulepreload" crossorigin href="/assets/history-bqbSLMZ5.js">
@@ -48,23 +49,28 @@
     <link rel="modulepreload" crossorigin href="/assets/viewer-source-DlGqn5dA.js">
     <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-DXUfs9Jt.js">
     <link rel="modulepreload" crossorigin href="/assets/model-export-formats-BfH4Giq_.js">
-    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
-    <link rel="modulepreload" crossorigin href="/assets/model-download-BTma4Nny.js">
-    <link rel="modulepreload" crossorigin href="/assets/mesh-B7co4B87.js">
-    <link rel="modulepreload" crossorigin href="/assets/STLExporter-BWTjNwPX.js">
-    <link rel="modulepreload" crossorigin href="/assets/solid-DkK6QVCB.js">
+    <link rel="modulepreload" crossorigin href="/assets/model-download-CnYi9zpB.js">
+    <link rel="modulepreload" crossorigin href="/assets/mesh-CW-7C3FU.js">
+    <link rel="modulepreload" crossorigin href="/assets/STLExporter-D9JRnelb.js">
+    <link rel="modulepreload" crossorigin href="/assets/solid-Db49xcOl.js">
+    <link rel="modulepreload" crossorigin href="/assets/clipper-4RMjVec_.js">
+    <link rel="modulepreload" crossorigin href="/assets/SVGLoader-jyKavhcv.js">
+    <link rel="modulepreload" crossorigin href="/assets/profile-DPwpKG-X.js">
+    <link rel="modulepreload" crossorigin href="/assets/geometry-BdS5ANTH.js">
+    <link rel="modulepreload" crossorigin href="/assets/OrbitControls-BizdzNjm.js">
+    <link rel="modulepreload" crossorigin href="/assets/TransformControls-CVc84l6s.js">
+    <link rel="modulepreload" crossorigin href="/assets/fflate.module-CzWxBkIr.js">
+    <link rel="modulepreload" crossorigin href="/assets/files-CrDD4XYo.js">
     <link rel="modulepreload" crossorigin href="/assets/stl-GQAcx_r2.js">
-    <link rel="modulepreload" crossorigin href="/assets/OrbitControls-Cz5cTwFW.js">
+    <link rel="modulepreload" crossorigin href="/assets/viewer-transfer-CuLdPXOW.js">
     <link rel="modulepreload" crossorigin href="/assets/box-BEk2Ez5u.js">
     <link rel="modulepreload" crossorigin href="/assets/folder-open-CLqmqCyF.js">
     <link rel="modulepreload" crossorigin href="/assets/focus-p7pn6xlb.js">
-    <link rel="modulepreload" crossorigin href="/assets/rotate-cw-BKbGdfFd.js">
-    <link rel="modulepreload" crossorigin href="/assets/plus-D4lDPVbM.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-B4s_AhzW.css">
     <link rel="stylesheet" crossorigin href="/assets/loading-Csz69SDY.css">
     <link rel="stylesheet" crossorigin href="/assets/site-settings-Dd4SysGx.css">
     <link rel="stylesheet" crossorigin href="/assets/model-download-Bci0pGnq.css">
-    <link rel="stylesheet" crossorigin href="/assets/meshEditor-Dq3ZtSrJ.css">
+    <link rel="stylesheet" crossorigin href="/assets/meshEditor-C5pLI1xs.css">
     <link rel="stylesheet" crossorigin href="/assets/site-footer-BwaqtVmf.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
@@ -257,15 +263,27 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">STL File Editor</li></ol></nav>
         <header>
           <h1 id="tool-guide-title">STL File Editor</h1>
-          <p class="tool-guide-answer">Use the <strong>STL file editor</strong> to resize, twist, drill, smooth or add a cylindrical feature to a mesh in your browser, then save the edited model as STL.</p>
+          <p class="tool-guide-answer">Use <strong>Mesh Editor</strong> to resize, reshape or reduce the triangle count of a 3D model in your browser.</p>
         </header>
         <section>
           <h2>Edit a mesh</h2>
           <ol>
-            <li>Click “Open STL” to load a file, or work on the sample block already in the view.</li>
-            <li>Choose “Twist”, “Drill”, “Add material”, “Smooth” or “Scale” in the right panel. For a hole or a raised cylinder, click the surface to place and aim the tool.</li>
+            <li>Click “Open model” or drop the file into the editor. To try an edit first, use the sample block.</li>
+            <li>Choose an operation in the right panel. For a hole, a raised cylinder or an engraving, click the surface to place the tool.</li>
             <li>Use the operation's “Apply” button, then orbit the result. “Undo” and “Redo” let you compare edits in this session.</li>
             <li>Open “Download” in the toolbar and choose a format.</li>
+          </ol>
+        </section>
+        <section>
+          <h2>Cut an STL with a plane</h2>
+          <p>Choose “Cut plane”. Drag the arrow to move the plane, or switch to “Rotate” and drag a ring to tilt it. Use “Flip side” to keep the other side. Click “Apply cut” to trim the mesh and close the cut surface.</p>
+        </section>
+        <section>
+          <h2>Engrave text or SVG artwork</h2>
+          <ol>
+            <li>Choose “Engrave”. Type your text and pick a font, or choose “SVG” and open a file with filled paths. Convert SVG strokes and text to filled paths before opening the file.</li>
+            <li>Click a flat face to place the center of the engraving. Set its longest side, depth and rotation.</li>
+            <li>Click “Preview engraving” to inspect the cut. Click “Apply engraving” to keep it, then download the edited STL.</li>
           </ol>
         </section>
         <figure class="guide-shot">
@@ -304,7 +322,8 @@ html[data-tool-loading="embedded"] #root:empty::after {
         </section>
         <section>
           <h2>Input, output and limits</h2>
-          <p>The editor opens one closed ASCII or binary STL, up to 25 MiB and 500,000 triangles. It writes a new binary STL in the model's coordinate system. <strong>STL coordinates have no built-in unit.</strong> If a file uses another scale, establish its intended size before entering a diameter, height or smoothing radius.</p>
+          <p>Open a closed mesh in STL, OBJ, FBX, PLY, 3MF, GLB, glTF, DAE, 3DS, AMF, OFF, WRL, dotBIM, or a supported SLDPRT or 3D DWG. If your model needs a separate file, such as a glTF buffer, select both files together or open them in a ZIP. Input is limited to 25 MiB, including expanded ZIP contents, and 500,000 triangles.</p>
+          <p>The editor uses the model's triangle surfaces. Models with declared units use the shared length setting. Models without units, such as STL, keep their file coordinates.</p>
           <p>The tool operates on triangle surfaces. It has no feature history from the original CAD project and no tools for rebuilding an open mesh. For retopology or a new mesh built from a scan, try the free desktop <a href="https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/remesh.html">Remesh modifier in Blender</a>.</p>
         </section>
         <section>
@@ -317,6 +336,8 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <p>Choose “Selected area” in “Smooth”, pick the surface and enter a radius. The change tapers toward the edge of the selected patch.</p>
           <h3>How do I make an STL smaller on one axis?</h3>
           <p>Set that axis's scale factor below 1 and leave the other two at 1. A factor of 0.5 halves that dimension.</p>
+          <h3>How do I make a low-poly STL?</h3>
+          <p>Choose “Reduce polygons”, enter a target triangle count and click “Preview reduction”. Check the shape and the triangle count, then click “Apply reduction” to keep the edit.</p>
         </section>
         <section>
           <h2>See also</h2>
@@ -329,7 +350,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
         </section>
         <section class="tool-guide-cta">
           <h2>Make a first edit</h2>
-          <p>Try an operation on the sample block or open your own STL.</p>
+          <p>Try an operation on the sample block or open your own model.</p>
           <a class="tool-guide-button" href="#root">Use Mesh Editor</a>
         </section>
       </div>
