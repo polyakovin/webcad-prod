@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/webcad-mark-q6V_46RK.svg">
+    <link rel="icon" type="image/png" sizes="120x120" href="/webcad-logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="canonical" href="https://webcad.dev/vase-generator/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Online Vase Generator for 3D Printing Vases and Planters">
+    <meta property="og:description" content="Design a vase or flowerpot in your browser. Shape the profile, add flutes or drain holes and download an STL for regular printing or spiral vase mode.">
+    <meta property="og:url" content="https://webcad.dev/vase-generator/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="WebCAD">
+    <meta property="og:image" content="https://webcad.dev/assets/webcad-social-0db18a8a6e.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="WebCAD 3D tools online with a model of a motor mounting bracket">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://webcad.dev/vase-generator/#page","url":"https://webcad.dev/vase-generator/","name":"Online Vase Generator for 3D Printing Vases and Planters","inLanguage":"en","isPartOf":{"@id":"https://webcad.dev/#website"},"datePublished":"2026-12-15","dateModified":"2026-12-15","breadcrumb":{"@id":"https://webcad.dev/vase-generator/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://webcad.dev/vase-generator/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webcad.dev/"},{"@type":"ListItem","position":2,"name":"Vase Generator","item":"https://webcad.dev/vase-generator/"}]}]}</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f6f8" />
+    <script>try {
+  if (localStorage.getItem("webcad.theme") === "dark") {
+    document.documentElement.dataset.theme = "dark";
+  }
+} catch {
+  // Storage may be unavailable. The page still opens in light mode.
+}
+</script>
+    <meta name="description" content="Design a vase or flowerpot in your browser. Shape the profile, add flutes or drain holes and download an STL for regular printing or spiral vase mode." />
+    <title>Online Vase Generator for 3D Printing Vases and Planters</title>
+    <script type="module" crossorigin src="/assets/vaseGenerator-B6fdMUU9.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/site-header-haHsuJy2.js">
+    <link rel="modulepreload" crossorigin href="/assets/loading-CzJll_7F.js">
+    <link rel="modulepreload" crossorigin href="/assets/three.module-CLfNq30Z.js">
+    <link rel="modulepreload" crossorigin href="/assets/STLExporter-By7G54bY.js">
+    <link rel="modulepreload" crossorigin href="/assets/length-preference-BaK6zrcm.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-settings-CLok7AP5.js">
+    <link rel="modulepreload" crossorigin href="/assets/history-CG1kwAvf.js">
+    <link rel="modulepreload" crossorigin href="/assets/model-export-formats-C2bBjPbB.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BXl3LOEh.js">
+    <link rel="modulepreload" crossorigin href="/assets/viewer-source-DlGqn5dA.js">
+    <link rel="modulepreload" crossorigin href="/assets/model-download-CAtMjL6d.js">
+    <link rel="modulepreload" crossorigin href="/assets/ToolSettings-BDV5Mmbr.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-DiRDHrQK.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-length-unit-B1f2YHla.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-viewer-source-DXUfs9Jt.js">
+    <link rel="modulepreload" crossorigin href="/assets/DimensionInput-Cy90GA0N.js">
+    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-FwJ4LvZJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/OrbitControls-Dq4mFEq-.js">
+    <link rel="modulepreload" crossorigin href="/assets/ruler-DwWMQoQx.js">
+    <link rel="modulepreload" crossorigin href="/assets/link-2-0jDxWUcc.js">
+    <link rel="stylesheet" crossorigin href="/assets/site-header-B4s_AhzW.css">
+    <link rel="stylesheet" crossorigin href="/assets/loading-Csz69SDY.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-settings-Dd4SysGx.css">
+    <link rel="stylesheet" crossorigin href="/assets/model-download-Bci0pGnq.css">
+    <link rel="stylesheet" crossorigin href="/assets/vaseGenerator-rO1ZknHf.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-footer-BwaqtVmf.css">
+    <style>html[data-tool-loading] #root, #root:not(:empty) {
+  min-height: calc(100dvh - var(--site-navigation-height));
+}
+html[data-tool-loading="embedded"] #root, .fv-embedded #root:not(:empty) {
+  min-height: 100dvh;
+}
+
+html[data-tool-loading] #root:empty::after {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  height: calc(100dvh - var(--site-navigation-height));
+  background-color: var(--theme-stage, #edf0f3);
+}
+
+html:is([data-tool-loading="chooser"], [data-tool-loading="viewer"]) #root:empty::after {
+  background-color: var(--theme-surface, #fff);
+}
+@media (min-width: 821px) {
+  html[data-tool-loading="panels"] #root:empty::after {
+    border-right: var(--tool-panel-min, 280px) solid var(--theme-surface, #fff);
+  }
+}
+
+html[data-tool-loading="embedded"] #root:empty::after {
+  height: 100dvh;
+}
+
+.site-loading {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 20px;
+  border: 0;
+  background: transparent;
+  color: var(--theme-text, #313a47);
+  font: 600 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  touch-action: none;
+  cursor: wait;
+}
+
+.site-loading[open] {
+  display: grid;
+  place-items: center;
+  animation: site-loading-appear 0s 120ms both;
+}
+
+.site-loading::backdrop {
+  background: var(--theme-backdrop, #eef2f6a6);
+  backdrop-filter: blur(5px);
+  animation: site-loading-appear 0s 120ms both;
+}
+
+.site-loading-panel {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 20px 28px;
+  border: 1px solid var(--theme-border, #dce0e5);
+  border-radius: 12px;
+  background: var(--theme-surface, #fff);
+  box-shadow: 0 8px 30px #10182820;
+  text-align: center;
+}
+
+.site-loading-panel p {
+  margin: 0;
+}
+
+.site-loading-panel button {
+  min-height: 44px;
+  padding: 5px 12px;
+  border: 1px solid var(--theme-border-strong, #d3d8df);
+  border-radius: 6px;
+  background: var(--theme-surface, #fff);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.site-loading-panel button:focus-visible {
+  outline: 2px solid var(--theme-accent, #ad512b);
+  outline-offset: 2px;
+}
+
+.site-loading-spinner {
+  box-sizing: border-box;
+  width: 30px;
+  height: 30px;
+  border: 3px solid var(--theme-border-strong, #d3d8df);
+  border-top-color: var(--theme-accent, #ad512b);
+  border-radius: 50%;
+  animation: site-loading-spin 850ms linear infinite;
+}
+
+.site-loading[data-failed] {
+  cursor: auto;
+}
+
+.site-loading[data-failed] .site-loading-spinner {
+  display: none;
+}
+
+@keyframes site-loading-appear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes site-loading-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loading-spinner { animation: none; }
+}
+</style>
+  </head>
+  <body>
+    <dialog id="site-loading" class="site-loading" aria-labelledby="site-loading-message" data-tool-layout="panels"><div class="site-loading-panel">
+            <span class="site-loading-spinner" aria-hidden="true"></span>
+            <p id="site-loading-message" role="status">Loading page…</p>
+            <button type="button" data-loading-cancel hidden>Cancel</button>
+            <button type="button" data-loading-reload hidden>Reload</button>
+          </div></dialog>
+    <script>(() => {
+  const dialog = document.getElementById("site-loading");
+  if (typeof dialog?.showModal !== "function") return;
+
+  const layout = dialog.dataset.toolLayout;
+  const embedded = layout === "viewer"
+    && (new URLSearchParams(location.search).get("embed") === "1"
+      || new URLSearchParams(location.hash.slice(1)).get("embed") === "1");
+  if (layout) document.documentElement.dataset.toolLoading = embedded ? "embedded" : layout;
+
+  dialog.dataset.starting = "";
+  if (layout) dialog.showModal();
+
+  const cancel = dialog.querySelector("[data-loading-cancel]");
+  const reload = dialog.querySelector("[data-loading-reload]");
+  dialog.addEventListener("cancel", (event) => {
+    event.preventDefault();
+    if (!cancel.hidden) cancel.click();
+  });
+  dialog.addEventListener("keydown", (event) => event.stopPropagation());
+  dialog.addEventListener("keyup", (event) => event.stopPropagation());
+  dialog.addEventListener("wheel", (event) => event.preventDefault(), { passive: false });
+  reload.addEventListener("click", () => location.reload());
+
+  function finish() {
+    delete dialog.dataset.starting;
+    delete document.documentElement.dataset.toolLoading;
+    window.removeEventListener("error", fail, true);
+    window.removeEventListener("vite:preloadError", fail);
+    if (!dialog.hasAttribute("data-operation") && !dialog.hasAttribute("data-failed")) dialog.close();
+  }
+
+  function fail(event) {
+    if (event.type === "error" && !(event instanceof ErrorEvent)
+      && !(event.target instanceof HTMLScriptElement && event.target.type === "module")) return;
+    dialog.dataset.failed = "";
+    dialog.querySelector("#site-loading-message").textContent = "This tool couldn’t load.";
+    cancel.hidden = true;
+    reload.hidden = false;
+    if (!dialog.open) dialog.showModal();
+    reload.focus();
+    finish();
+  }
+
+  if (layout) {
+    dialog.addEventListener("webcad:page-ready", finish, { once: true });
+    window.addEventListener("error", fail, true);
+    window.addEventListener("vite:preloadError", fail);
+  } else {
+    document.addEventListener("DOMContentLoaded", finish, { once: true });
+  }
+})();
+</script>
+
+    <link rel="preload" as="image" href="/assets/webcad-mark-q6V_46RK.svg"/><header class="site-header"><nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt=""/> WebCAD</a><a href="/workspace/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> CAD editor</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/vase-generator/" aria-current="page"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-amphora" aria-hidden="true"><path d="M10 2v5.632c0 .424-.272.795-.653.982A6 6 0 0 0 6 14c.006 4 3 7 5 8"></path><path d="M10 5H8a2 2 0 0 0 0 4h.68"></path><path d="M14 2v5.632c0 .424.272.795.652.982A6 6 0 0 1 18 14c0 4-3 7-5 8"></path><path d="M14 5h2a2 2 0 0 1 0 4h-.68"></path><path d="M18 22H6"></path><path d="M9 2h6"></path></svg> Vase Generator</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions" inert=""><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav></header>
+    <main class="site-main">
+      <div id="root" tabindex="-1"></div>
+      <article class="tool-guide" aria-labelledby="tool-guide-title">
+        <div class="tool-guide-inner">
+          <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Vase Generator</li></ol></nav>
+          <header>
+            <h1 id="tool-guide-title">Vase Generator</h1>
+            <p class="tool-guide-answer">Shape a vase or flowerpot in 3D and download the STL. You can set the wall and floor thickness, add drain holes to a pot or make a solid model for spiral vase mode.</p>
+          </header>
+          <section>
+            <h2>Shape the profile</h2>
+            <ol>
+              <li>Choose “Vase” or “Flowerpot” and pick a starting shape. Each preset replaces the current settings. Use “Undo” to get your previous design back.</li>
+              <li>Set “Height”. Drag the four points on the profile sideways or type the outside diameters beside the drawing. “Body at” sets the height of the body point as a percentage measured from the base.</li>
+              <li>Pick a surface pattern. Change “Count” to space the repeats, “Depth” to deepen the grooves and “Twist” to turn the pattern from base to rim. Negative angles reverse the twist.</li>
+              <li>Choose “Hollow” or “Solid” under “Print settings”. Drag the model to inspect the rim and base, then open “Download” and choose “STL binary”.</li>
+            </ol>
+          </section>
+          <figure class="guide-shot">
+            <div class="guide-shot-panels">
+              <div class="guide-shot-panel">
+                <div class="guide-shot-notes">
+                  <p>Rotate the vase to check how the flutes meet the rim.</p>
+                </div>
+                <div class="guide-shot-crop" style="--crop-x: 208; --crop-y: 124; --crop-width: 684; --crop-height: 652">
+                  <img src="/assets/vase-CUEuLh5_.webp" width="1380" height="870" loading="lazy" alt="Spiral vase with a height of 180 mm and an outside diameter of 116 mm.">
+                  <svg viewBox="208 124 684 652" aria-hidden="true">
+                    <path d="M310 325 Q318 243 448 214 M429 207 L448 214 L434 229"/>
+                  </svg>
+                </div>
+              </div>
+              <div class="guide-shot-panel guide-shot-panel--controls">
+                <div class="guide-shot-notes">
+                  <p>Drag the body point sideways to change its diameter or up and down to move it.</p>
+                </div>
+                <div class="guide-shot-crop" style="--crop-x: 1100; --crop-y: 155; --crop-width: 280; --crop-height: 287">
+                  <img src="/assets/vase-CUEuLh5_.webp" width="1380" height="870" loading="lazy" alt="Four points on the profile and matching diameter fields for the rim, neck, body and base.">
+                  <svg viewBox="1100 155 280 287" aria-hidden="true">
+                    <path d="M1160 318 Q1163 357 1208 375 M1202 366 L1208 375 L1197 377"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <figcaption>In the Spiral preset the body reaches its widest point 34% of the way up from the base.</figcaption>
+          </figure>
+          <section>
+            <h2>Two designs to try</h2>
+            <h3>A narrow vase for a single stem</h3>
+            <p>Start with “Spiral”. Set the rim to 36 mm and the neck to 30 mm. Keep “Hollow” to model the open mouth and floor. The wall measurement runs horizontally toward the center, so steep slopes and deep flutes can leave thinner sections. Check the layers in your slicer before printing.</p>
+            <h3>A pot with drainage</h3>
+            <p>Choose “Flowerpot” and “Fluted”. The starting pot has five 6 mm holes through a 4 mm floor. Set “Drain holes” to 1 for a single central hole or 0 for a closed base. If the holes do not fit, reduce their diameter or widen the base.</p>
+          </section>
+          <section>
+            <h2>Save the design or download a mesh</h2>
+            <p>WebCAD saves your last edit in this browser. “Copy design link” includes the shape, pattern, color and print settings. Opening someone else’s link leaves your saved design in place until you edit or reset the linked model.</p>
+            <p>Both STL options use millimeter coordinates with the base at Z = 0. STL omits color. Choose GLB to share the colored model. The Download menu also offers OBJ with materials, PLY, glTF, OFF and dotBIM.</p>
+          </section>
+          <section>
+            <h2>Frequently asked questions</h2>
+            <h3>Why does the solid model have a lid?</h3>
+            <p>Spiral vase mode uses the outer contour of a solid model. Select “Solid” here, then enable spiral vase mode in your slicer and check the toolpath. Use “Hollow” for a modeled wall, open top or drainage.</p>
+            <h3>Will a printed vase hold water?</h3>
+            <p>Water can seep between printed layers. Test the print for leaks or put a watertight liner inside it.</p>
+            <h3>What does the diameter above the model measure?</h3>
+            <p>It shows twice the largest distance from the center axis to the surface. The pattern cuts inward from the profile. The opening at the rim is smaller than the outside diameter.</p>
+            <h3>Can I use inches?</h3>
+            <p>Open “Settings” and choose “Inches” under “Length units”. The dimensions change units and the model keeps its size.</p>
+            <h3>Can I edit the profile after downloading?</h3>
+            <p>Keep the design link to edit the profile again. An STL stores triangles and leaves out the generator settings.</p>
+          </section>
+          <section>
+            <h2>See also</h2>
+            <ul>
+              <li><a href="/3d-file-viewer/">3D File Viewer</a>. Inspect the exported vase or check a G-code preview.</li>
+              <li><a href="/stl-file-editor/">STL File Editor</a>. Edit the surface of a downloaded pot.</li>
+              <li><a href="/stl-boolean-operations/">STL Boolean Operations</a>. Cut a custom opening with a second model.</li>
+              <li><a href="/stl-viewer-online/">STL Viewer Online</a>. Record the vase turning.</li>
+            </ul>
+          </section>
+          <section class="tool-guide-cta">
+            <h2>Return to your design</h2>
+            <a class="tool-guide-button" href="#root">Use Vase Generator</a>
+          </section>
+        </div>
+      </article>
+    </main>
+    <link rel="preload" as="image" href="/assets/webcad-logo-mOBmCley.svg"/><footer class="site-footer"><div class="site-footer-inner"><nav class="footer-nav" aria-label="Footer navigation" lang="en"><div><h2>Create</h2><ul><li><a href="/workspace/">CAD editor</a></li><li><a href="/gear-generator/">Gear Generator</a></li><li><a href="/vase-generator/" aria-current="page">Vase Generator</a></li><li><a href="/svg-to-stl/">SVG Extruder</a></li><li><a href="/3d-text-generator/">Text Extruder</a></li></ul></div><div><h2>Edit and view</h2><ul><li><a href="/stl-file-editor/">Mesh Editor</a></li><li><a href="/stl-boolean-operations/">Boolean Operations</a></li><li><a href="/dxf-viewer/">DXF Viewer</a></li><li><a href="/3d-file-viewer/">3D File Viewer</a></li></ul></div><div><h2>WebCAD</h2><ul><li><a href="/">Home</a></li><li><a href="/#tools">Standalone tools</a></li><li><a href="/#getting-started">Get started</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/about/">About</a></li></ul></div><div><h2>Legal</h2><ul><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/terms-of-use/">Terms of Use</a></li><li><a href="/refund-policy/">Refund Policy</a></li></ul></div></nav><div class="site-credit"><a href="/" aria-label="WebCAD home" lang="en"><img src="/assets/webcad-logo-mOBmCley.svg" width="132" height="34" alt=""/></a><p class="site-updated"><span>Updated <time dateTime="2026-12-15">15.12.2026</time></span><span>Published <time dateTime="2026-12-15">15.12.2026</time></span></p></div></div></footer>
+    <a class="feedback-link" href="https://forms.gle/YBpvEnQr4Qfs91aG6" target="_blank" rel="noopener" aria-label="Feedback (opens in a new tab)" title="Feedback"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M8 10h.01M12 10h.01M16 10h.01"></path></svg></a>
+  </body>
+</html>

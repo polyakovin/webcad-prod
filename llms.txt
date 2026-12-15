@@ -7,6 +7,7 @@
 - [CAD editor](https://webcad.dev/workspace/)
 - [STL File Editor](https://webcad.dev/stl-file-editor/)
 - [Gear Generator](https://webcad.dev/gear-generator/)
+- [Vase Generator](https://webcad.dev/vase-generator/)
 - [STL Boolean Operations](https://webcad.dev/stl-boolean-operations/)
 - [SVG to STL](https://webcad.dev/svg-to-stl/)
 - [3D File Viewer](https://webcad.dev/3d-file-viewer/)
