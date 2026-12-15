@@ -1,0 +1,1 @@
+import{j as r}from"./loading-B7anVQsv.js";import{i}from"./site-header-DV6pIkuw.js";import{A as t}from"./arrow-left-qhroNhNa.js";function d({children:o,chooser:a=!1}){return i?r.jsx("a",{href:"/",className:`tool-icon-button android-back${a?" android-back-chooser":""}`,"aria-label":"Back to tools",children:r.jsx(t,{size:19,"aria-hidden":"true"})}):o??null}export{d as A};

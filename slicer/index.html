@@ -7,7 +7,7 @@
     <link rel="canonical" href="https://webcad.dev/slicer/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="3D Slicer for STL to G-code and Bambu Lab Printers">
-    <meta property="og:description" content="Slice an STL in your browser for Marlin or Bambu Lab printers. Preview each layer, download G-code or a sliced 3MF, and send Bambu Lab jobs over Wi-Fi.">
+    <meta property="og:description" content="Slice an STL in your browser for Marlin or Bambu Lab printers. Preview the layers, download G-code or print over Wi-Fi with Bambu Studio.">
     <meta property="og:url" content="https://webcad.dev/slicer/">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="WebCAD">
@@ -32,9 +32,9 @@
   // Storage may be unavailable. The page still opens in light mode.
 }
 </script>
-    <meta name="description" content="Slice an STL in your browser for Marlin or Bambu Lab printers. Preview each layer, download G-code or a sliced 3MF, and send Bambu Lab jobs over Wi-Fi." />
+    <meta name="description" content="Slice an STL in your browser for Marlin or Bambu Lab printers. Preview the layers, download G-code or print over Wi-Fi with Bambu Studio." />
     <title>3D Slicer for STL to G-code and Bambu Lab Printers</title>
-    <script type="module" crossorigin src="/assets/slicer-BLTyDvaX.js"></script>
+    <script type="module" crossorigin src="/assets/slicer-Be5r0TUp.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-DV6pIkuw.js">
     <link rel="modulepreload" crossorigin href="/assets/language-0uSthbiI.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-B7anVQsv.js">
@@ -51,18 +51,21 @@
     <link rel="modulepreload" crossorigin href="/assets/workspace-stl-Bx8SeIVY.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-CeO0PWjQ.js">
     <link rel="modulepreload" crossorigin href="/assets/x-DIkpFFhE.js">
+    <link rel="modulepreload" crossorigin href="/assets/box-Cn4bRgdr.js">
+    <link rel="modulepreload" crossorigin href="/assets/arrow-left-qhroNhNa.js">
+    <link rel="modulepreload" crossorigin href="/assets/chevron-right-DaZ60DNK.js">
+    <link rel="modulepreload" crossorigin href="/assets/external-link-BKRXdzyZ.js">
     <link rel="modulepreload" crossorigin href="/assets/folder-open-CsTbsSOi.js">
     <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-BMjYMWgl.js">
     <link rel="modulepreload" crossorigin href="/assets/rotate-3d-kgoYlFuj.js">
     <link rel="modulepreload" crossorigin href="/assets/maximize-BYkt57wW.js">
     <link rel="modulepreload" crossorigin href="/assets/scan-D-s9fy3Z.js">
-    <link rel="modulepreload" crossorigin href="/assets/box-Cn4bRgdr.js">
     <link rel="modulepreload" crossorigin href="/assets/layers-CjIKsBzi.js">
     <link rel="stylesheet" crossorigin href="/assets/site-header-BtNhwe_J.css">
     <link rel="stylesheet" crossorigin href="/assets/loading-Csz69SDY.css">
     <link rel="stylesheet" crossorigin href="/assets/site-settings-Bwlmursk.css">
     <link rel="stylesheet" crossorigin href="/assets/save-file-CdG0YzU4.css">
-    <link rel="stylesheet" crossorigin href="/assets/slicer-D_G7vC7g.css">
+    <link rel="stylesheet" crossorigin href="/assets/slicer-KJhQ1JtI.css">
     <link rel="stylesheet" crossorigin href="/assets/site-footer-BwaqtVmf.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
@@ -302,19 +305,33 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <section>
             <h2>Slice for a Bambu Lab printer</h2>
             <p>Choose A1 mini, A1, P1S or X1 Carbon with a textured PEI plate. Use an external spool for TPU 95A HF. ABS is available on the enclosed P1S and X1 Carbon. Check ventilation and the filament maker’s instructions before printing.</p>
-            <p>After slicing, choose “Download sliced 3MF” to save the model, settings and G-code together. “Download G-code” saves just the printer instructions. Both options work without installing anything.</p>
+            <p>After slicing, choose “Download sliced 3MF” to keep the model, settings and G-code together. “Download G-code” saves just the printer instructions. Both options work without installing anything.</p>
             <p>WebCAD uses its own slicing engine. These presets are experimental. Check the printer model, start sequence and layers in your desktop slicer before printing.</p>
           </section>
+          <section id="wifi-print">
+            <h2>Print over Wi-Fi with Bambu Studio</h2>
+            <p>If you already print from <a href="https://bambulab.com/en/download/studio" target="_blank" rel="noopener noreferrer">Bambu Studio</a>, you won’t need an IP address or access code in WebCAD. You can skip “Slice model” and slice in Studio.</p>
+            <ol>
+              <li>Choose your Bambu Lab printer and filament. Click “Print over Wi-Fi”, then “Download for Bambu Studio”.</li>
+              <li>Open the downloaded <code>.3mf</code> file as a project in Bambu Studio to keep the model and settings together. If another app opens, right-click the file and choose “Open With” → “Bambu Studio”.</li>
+              <li>Check the settings, click “Slice plate” and review the layers in Preview. Studio generates its own toolpaths, which can differ from WebCAD’s.</li>
+              <li>Click “Print plate”. Select your printer, check the plate and filament, then confirm the print in Studio.</li>
+            </ol>
+            <a class="tool-guide-button" href="#root">Return to the slicer</a>
+          </section>
           <section id="local-helper">
-            <h2>Send a job over Wi-Fi</h2>
-            <p>Connect the computer and printer to the same trusted network. The printer must allow <a href="https://wiki.bambulab.com/en/general/printer-network-ports">local file transfers</a>. Availability depends on the printer’s <a href="https://blog.bambulab.com/updates-and-third-party-integration-with-bambu-connect/">firmware and network mode</a>.</p>
+            <h2>Optional direct upload to printer storage</h2>
+            <p>The WebCAD helper copies the sliced 3MF to printer storage over FTPS. Connect the computer and printer to the same trusted network. The printer must allow <a href="https://wiki.bambulab.com/en/general/printer-network-ports">local file transfers</a>. Availability depends on the printer’s <a href="https://blog.bambulab.com/updates-and-third-party-integration-with-bambu-connect/">firmware and network mode</a>.</p>
             <ol>
               <li>Install Python 3.9 or later. <a href="/slicer/webcad-slicer.py" download>Download the WebCAD Wi-Fi helper</a> on this computer. If you used the old slicing helper, stop it and replace it with this version.</li>
               <li>Open a terminal in the download folder. Run <code>python3 webcad-slicer.py</code> on macOS or Linux, or <code>py webcad-slicer.py</code> on Windows. Leave the terminal open.</li>
-              <li>Return to the slicer and review the layers. Allow local network access if your browser asks when you check the connection.</li>
+              <li>Return to the slicer, click “Slice model” and review the layers. Choose “Print over Wi-Fi”, then “Direct upload with WebCAD helper”.</li>
+              <li>Enter the IP address shown on the printer and click “Check connection”. Allow local network access if your browser asks.</li>
+              <li>Check the printer model and compare the certificate fingerprint with a trusted copy. If you can’t verify it, use <a href="#wifi-print">Bambu Studio</a> instead.</li>
+              <li>Enter the LAN access code, confirm you’ve verified the printer and certificate, then click “Upload file”. Check the plate and loaded filament before starting the print at the printer.</li>
             </ol>
-            <p>Choose “Send over Wi-Fi” and enter the IP address shown on the printer. Click “Check connection”. Verify the certificate fingerprint against a trusted copy, then enter the LAN access code and click “Upload file”. If you can’t verify the printer, download the sliced 3MF instead.</p>
-            <p>The helper copies the job to printer storage over FTPS. WebCAD does not save your access code. Check the plate and loaded filament before starting the print at the printer. Press Ctrl+C in the terminal to stop the helper.</p>
+            <p>To send more files, check “Keep the access code in this tab until I reload” before your first upload. Next time, click “Print over Wi-Fi”, check the address and click “Upload file”. Choose “Forget printer”, switch printer models or reload the page to clear the code.</p>
+            <p>Press Ctrl+C in the terminal to stop the helper.</p>
             <a class="tool-guide-button" href="#root">Return to the slicer</a>
           </section>
           <section>

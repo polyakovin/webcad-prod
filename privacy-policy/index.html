@@ -247,7 +247,9 @@ html[data-tool-loading="embedded"] #root:empty::after {
         <section>
           <h2>3D Slicer and Wi-Fi transfers</h2>
           <p><a href="/slicer/">3D Slicer</a> processes your STL and prepares the print files in your browser for all printer profiles. You can preview and download them without connecting to a printer.</p>
-          <p>When you check a Wi-Fi connection, the local helper uses the printer’s IP address to read its certificate. When you confirm an upload, your browser sends the helper the sliced 3MF, including the model, along with the printer address, certificate fingerprint and LAN access code. The helper uses them in memory for that transfer. The file stays on the printer.</p>
+          <p>When you choose “Download for Bambu Studio”, your browser saves a 3MF project with the model and settings on your device. You open the project in Bambu Studio, slice it and confirm the print there. Bambu Studio handles the transfer.</p>
+          <p>For direct uploads, the optional WebCAD helper runs on your computer. When you check the connection, the helper uses the printer’s IP address to read its certificate. When you confirm an upload, your browser sends the helper the sliced 3MF, including the model, along with the printer address, certificate fingerprint and LAN access code. The helper uses them in memory for that transfer. The file stays on the printer.</p>
+          <p>If you opt to reuse the access code, WebCAD keeps the code and connection details in memory in the current tab after a successful upload. Choose “Forget printer”, switch printer models, reload the page or close the tab to clear them. WebCAD never writes the code to browser storage.</p>
         </section>
 
         <section>
