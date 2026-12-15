@@ -34,7 +34,7 @@
 </script>
     <meta name="description" content="Slice an STL in your browser for Marlin or Bambu Lab printers. Preview the layers, download G-code or print over Wi-Fi with Bambu Studio." />
     <title>3D Slicer for STL to G-code and Bambu Lab Printers</title>
-    <script type="module" crossorigin src="/assets/slicer-Be5r0TUp.js"></script>
+    <script type="module" crossorigin src="/assets/slicer-BL77FSr2.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-DV6pIkuw.js">
     <link rel="modulepreload" crossorigin href="/assets/language-0uSthbiI.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-B7anVQsv.js">
@@ -46,6 +46,8 @@
     <link rel="modulepreload" crossorigin href="/assets/react-DSNpdPM4.js">
     <link rel="modulepreload" crossorigin href="/assets/stl-DUe_HjuU.js">
     <link rel="modulepreload" crossorigin href="/assets/use-length-unit-Bz5HE6Oy.js">
+    <link rel="modulepreload" crossorigin href="/assets/external-link-BKRXdzyZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/check-Dn5eP6KI.js">
     <link rel="modulepreload" crossorigin href="/assets/three.module-CYBzxyDN.js">
     <link rel="modulepreload" crossorigin href="/assets/limits-wJqZJrpW.js">
     <link rel="modulepreload" crossorigin href="/assets/workspace-stl-Bx8SeIVY.js">
@@ -54,7 +56,6 @@
     <link rel="modulepreload" crossorigin href="/assets/box-Cn4bRgdr.js">
     <link rel="modulepreload" crossorigin href="/assets/arrow-left-qhroNhNa.js">
     <link rel="modulepreload" crossorigin href="/assets/chevron-right-DaZ60DNK.js">
-    <link rel="modulepreload" crossorigin href="/assets/external-link-BKRXdzyZ.js">
     <link rel="modulepreload" crossorigin href="/assets/folder-open-CsTbsSOi.js">
     <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-BMjYMWgl.js">
     <link rel="modulepreload" crossorigin href="/assets/rotate-3d-kgoYlFuj.js">
@@ -65,7 +66,7 @@
     <link rel="stylesheet" crossorigin href="/assets/loading-Csz69SDY.css">
     <link rel="stylesheet" crossorigin href="/assets/site-settings-Bwlmursk.css">
     <link rel="stylesheet" crossorigin href="/assets/save-file-CdG0YzU4.css">
-    <link rel="stylesheet" crossorigin href="/assets/slicer-KJhQ1JtI.css">
+    <link rel="stylesheet" crossorigin href="/assets/slicer-C5u2ufdy.css">
     <link rel="stylesheet" crossorigin href="/assets/site-footer-BwaqtVmf.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
@@ -311,12 +312,26 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <section id="wifi-print">
             <h2>Print over Wi-Fi with Bambu Studio</h2>
             <p>If you already print from <a href="https://bambulab.com/en/download/studio" target="_blank" rel="noopener noreferrer">Bambu Studio</a>, you won’t need an IP address or access code in WebCAD. You can skip “Slice model” and slice in Studio.</p>
+            <p>To start the print from your phone later, follow the <a href="#bambu-handy">Bambu Handy steps</a>.</p>
             <ol>
               <li>Choose your Bambu Lab printer and filament. Click “Print over Wi-Fi”, then “Download for Bambu Studio”.</li>
               <li>Open the downloaded <code>.3mf</code> file as a project in Bambu Studio to keep the model and settings together. If another app opens, right-click the file and choose “Open With” → “Bambu Studio”.</li>
               <li>Check the settings, click “Slice plate” and review the layers in Preview. Studio generates its own toolpaths, which can differ from WebCAD’s.</li>
               <li>Click “Print plate”. Select your printer, check the plate and filament, then confirm the print in Studio.</li>
             </ol>
+            <a class="tool-guide-button" href="#root">Return to the slicer</a>
+          </section>
+          <section id="bambu-handy">
+            <h2>Start a print from your phone with Bambu Handy</h2>
+            <p><a href="https://wiki.bambulab.com/en/studio-handy/handy/bambu-handy-quick-start">Link your printer to Bambu Handy</a> and make sure it’s online. Handy can’t control a printer in LAN Only mode.</p>
+            <p>If you already uploaded the file with the <a href="#local-helper">WebCAD helper</a>, skip to step 4.</p>
+            <ol>
+              <li>Choose a Bambu Lab printer and filament in WebCAD. Click “Print over Wi-Fi” → “Bambu Handy” → “Download for Bambu Studio”. This works before or after slicing in WebCAD.</li>
+              <li>On your computer, open the downloaded project in Bambu Studio. Click “Slice plate” and review the layers.</li>
+              <li>Open the menu next to “Print plate” and choose “Send”. Select your printer and confirm the transfer. This copies the file without starting a print.</li>
+              <li>On your phone, open Bambu Handy. Under “Devices”, choose the same printer and open “Settings” → “Files”. Select the file by name. If you see a print option, check the plate and filament before confirming the print.</li>
+            </ol>
+            <p>If the file or print option is missing in Handy, use the printer’s screen. See the <a href="https://wiki.bambulab.com/en/p1/manual/how-to-print-from-sd-card">P1 series instructions</a>.</p>
             <a class="tool-guide-button" href="#root">Return to the slicer</a>
           </section>
           <section id="local-helper">
@@ -328,8 +343,10 @@ html[data-tool-loading="embedded"] #root:empty::after {
               <li>Return to the slicer, click “Slice model” and review the layers. Choose “Print over Wi-Fi”, then “Direct upload with WebCAD helper”.</li>
               <li>Enter the IP address shown on the printer and click “Check connection”. Allow local network access if your browser asks.</li>
               <li>Check the printer model and compare the certificate fingerprint with a trusted copy. If you can’t verify it, use <a href="#wifi-print">Bambu Studio</a> instead.</li>
-              <li>Enter the LAN access code, confirm you’ve verified the printer and certificate, then click “Upload file”. Check the plate and loaded filament before starting the print at the printer.</li>
+              <li>Enter the LAN access code, confirm you’ve verified the printer and certificate, then click “Upload file”.</li>
+              <li>Once the printer confirms the upload, WebCAD shows the filename. Find that file on the printer’s screen or in <a href="#bambu-handy">Bambu Handy</a>. Check the plate and loaded filament before starting the print.</li>
             </ol>
+            <p>To see the filename and steps on your phone, scan the optional QR code. It opens a WebCAD guide. Tap “Open Bambu Handy” or launch the app yourself. Select the file and confirm the print in Handy.</p>
             <p>To send more files, check “Keep the access code in this tab until I reload” before your first upload. Next time, click “Print over Wi-Fi”, check the address and click “Upload file”. Choose “Forget printer”, switch printer models or reload the page to clear the code.</p>
             <p>Press Ctrl+C in the terminal to stop the helper.</p>
             <a class="tool-guide-button" href="#root">Return to the slicer</a>
