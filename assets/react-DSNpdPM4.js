@@ -1,0 +1,1 @@
+import{u as n,b as s,r as o}from"./language-0uSthbiI.js";import{s as f,m as c}from"./loading-B7anVQsv.js";function l(){return o.useEffect(c,[]),null}function p(a,r){const t=n()==="ru"&&a?s(a):a,u=o.useRef(r);u.current=r;const e=!!r;o.useLayoutEffect(()=>{if(t)return f(t,e?()=>u.current?.():void 0)},[t,e])}export{l as P,p as u};

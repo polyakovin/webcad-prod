@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/assets/webcad-mark-q6V_46RK.svg">
+    <link rel="icon" type="image/png" sizes="120x120" href="/webcad-logo.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="canonical" href="https://webcad.dev/slicer/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="3D Slicer for STL to G-code and Bambu Lab Printers">
+    <meta property="og:description" content="Slice an STL in your browser for Marlin. Preview layers and download G-code, or use OrcaSlicer on your computer to send files to a Bambu Lab printer over Wi-Fi.">
+    <meta property="og:url" content="https://webcad.dev/slicer/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="WebCAD">
+    <meta property="og:image" content="https://webcad.dev/assets/social/slicer-ed000a0ea0.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="WebCAD 3D Slicer showing the layers and grid infill of a gear">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://webcad.dev/assets/social/slicer-ed000a0ea0.jpg">
+    <meta name="twitter:image:alt" content="WebCAD 3D Slicer showing the layers and grid infill of a gear">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://webcad.dev/slicer/#page","url":"https://webcad.dev/slicer/","name":"3D Slicer for STL to G-code and Bambu Lab Printers","inLanguage":"en","isPartOf":{"@id":"https://webcad.dev/#website"},"datePublished":"2026-12-15","dateModified":"2026-12-15","breadcrumb":{"@id":"https://webcad.dev/slicer/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://webcad.dev/slicer/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webcad.dev/"},{"@type":"ListItem","position":2,"name":"3D Slicer","item":"https://webcad.dev/slicer/"}]}]}</script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f6f8" />
+    <script>try {
+  if (localStorage.getItem("webcad.theme") === "dark") {
+    document.documentElement.dataset.theme = "dark";
+  }
+} catch {
+  // Storage may be unavailable. The page still opens in light mode.
+}
+</script>
+    <meta name="description" content="Slice an STL in your browser for Marlin. Preview layers and download G-code, or use OrcaSlicer on your computer to send files to a Bambu Lab printer over Wi-Fi." />
+    <title>3D Slicer for STL to G-code and Bambu Lab Printers</title>
+    <script type="module" crossorigin src="/assets/slicer-BDF10QJz.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/site-header-DV6pIkuw.js">
+    <link rel="modulepreload" crossorigin href="/assets/language-0uSthbiI.js">
+    <link rel="modulepreload" crossorigin href="/assets/loading-B7anVQsv.js">
+    <link rel="modulepreload" crossorigin href="/assets/length-preference-Fa7bM4zd.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-settings-7FWXcneb.js">
+    <link rel="modulepreload" crossorigin href="/assets/ToolSettings-DIvrHSqK.js">
+    <link rel="modulepreload" crossorigin href="/assets/history-DZy8X_Ue.js">
+    <link rel="modulepreload" crossorigin href="/assets/save-file-DfOfZZjr.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-DSNpdPM4.js">
+    <link rel="modulepreload" crossorigin href="/assets/stl-DUe_HjuU.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-length-unit-Bz5HE6Oy.js">
+    <link rel="modulepreload" crossorigin href="/assets/three.module-CYBzxyDN.js">
+    <link rel="modulepreload" crossorigin href="/assets/STLExporter-hecWXExg.js">
+    <link rel="modulepreload" crossorigin href="/assets/limits-wJqZJrpW.js">
+    <link rel="modulepreload" crossorigin href="/assets/workspace-stl-Bx8SeIVY.js">
+    <link rel="modulepreload" crossorigin href="/assets/OrbitControls-CeO0PWjQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/x-DIkpFFhE.js">
+    <link rel="modulepreload" crossorigin href="/assets/folder-open-CsTbsSOi.js">
+    <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-BMjYMWgl.js">
+    <link rel="modulepreload" crossorigin href="/assets/rotate-3d-kgoYlFuj.js">
+    <link rel="modulepreload" crossorigin href="/assets/maximize-BYkt57wW.js">
+    <link rel="modulepreload" crossorigin href="/assets/scan-D-s9fy3Z.js">
+    <link rel="modulepreload" crossorigin href="/assets/box-Cn4bRgdr.js">
+    <link rel="modulepreload" crossorigin href="/assets/layers-CjIKsBzi.js">
+    <link rel="stylesheet" crossorigin href="/assets/site-header-BtNhwe_J.css">
+    <link rel="stylesheet" crossorigin href="/assets/loading-Csz69SDY.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-settings-Bwlmursk.css">
+    <link rel="stylesheet" crossorigin href="/assets/save-file-CdG0YzU4.css">
+    <link rel="stylesheet" crossorigin href="/assets/slicer-Dnedo282.css">
+    <link rel="stylesheet" crossorigin href="/assets/site-footer-BwaqtVmf.css">
+    <style>html[data-tool-loading] #root, #root:not(:empty) {
+  min-height: calc(100dvh - var(--site-navigation-height));
+}
+html[data-tool-loading="embedded"] #root, .fv-embedded #root:not(:empty) {
+  min-height: 100dvh;
+}
+
+html[data-tool-loading] #root:empty::after {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  height: calc(100dvh - var(--site-navigation-height));
+  background-color: var(--theme-stage, #edf0f3);
+}
+
+html:is([data-tool-loading="chooser"], [data-tool-loading="viewer"]) #root:empty::after {
+  background-color: var(--theme-surface, #fff);
+}
+@media (min-width: 821px) {
+  html[data-tool-loading="panels"] #root:empty::after {
+    border-right: var(--tool-panel-min, 280px) solid var(--theme-surface, #fff);
+  }
+}
+
+html[data-tool-loading="embedded"] #root:empty::after {
+  height: 100dvh;
+}
+
+.site-loading {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 20px;
+  border: 0;
+  background: transparent;
+  color: var(--theme-text, #313a47);
+  font: 600 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  touch-action: none;
+  cursor: wait;
+}
+
+.site-loading[open] {
+  display: grid;
+  place-items: center;
+  animation: site-loading-appear 0s 120ms both;
+}
+
+.site-loading::backdrop {
+  background: var(--theme-backdrop, #eef2f6a6);
+  backdrop-filter: blur(5px);
+  animation: site-loading-appear 0s 120ms both;
+}
+
+.site-loading-panel {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 20px 28px;
+  border: 1px solid var(--theme-border, #dce0e5);
+  border-radius: 12px;
+  background: var(--theme-surface, #fff);
+  box-shadow: 0 8px 30px #10182820;
+  text-align: center;
+}
+
+.site-loading-panel p {
+  margin: 0;
+}
+
+.site-loading-panel button {
+  min-height: 44px;
+  padding: 5px 12px;
+  border: 1px solid var(--theme-border-strong, #d3d8df);
+  border-radius: 6px;
+  background: var(--theme-surface, #fff);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.site-loading-panel button:focus-visible {
+  outline: 2px solid var(--theme-accent, #ad512b);
+  outline-offset: 2px;
+}
+
+.site-loading-spinner {
+  box-sizing: border-box;
+  width: 30px;
+  height: 30px;
+  border: 3px solid var(--theme-border-strong, #d3d8df);
+  border-top-color: var(--theme-accent, #ad512b);
+  border-radius: 50%;
+  animation: site-loading-spin 850ms linear infinite;
+}
+
+.site-loading[data-failed] {
+  cursor: auto;
+}
+
+.site-loading[data-failed] .site-loading-spinner {
+  display: none;
+}
+
+@keyframes site-loading-appear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes site-loading-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-loading-spinner { animation: none; }
+}
+</style>
+  </head>
+  <body>
+    <dialog id="site-loading" class="site-loading" aria-labelledby="site-loading-message" data-tool-layout="panels"><div class="site-loading-panel">
+            <span class="site-loading-spinner" aria-hidden="true"></span>
+            <p id="site-loading-message" role="status">Loading page…</p>
+            <button type="button" data-loading-cancel hidden>Cancel</button>
+            <button type="button" data-loading-reload hidden>Reload</button>
+          </div></dialog>
+    <script>(() => {
+  const dialog = document.getElementById("site-loading");
+  if (typeof dialog?.showModal !== "function") return;
+
+  const layout = dialog.dataset.toolLayout;
+  const embedded = layout === "viewer"
+    && (new URLSearchParams(location.search).get("embed") === "1"
+      || new URLSearchParams(location.hash.slice(1)).get("embed") === "1");
+  if (layout) document.documentElement.dataset.toolLoading = embedded ? "embedded" : layout;
+
+  dialog.dataset.starting = "";
+  if (layout) dialog.showModal();
+
+  const cancel = dialog.querySelector("[data-loading-cancel]");
+  const reload = dialog.querySelector("[data-loading-reload]");
+  const russian = document.documentElement.hasAttribute("data-android-workbench") && document.documentElement.lang === "ru";
+  if (russian) {
+    dialog.querySelector("#site-loading-message").textContent = "Загрузка…";
+    cancel.textContent = "Отмена";
+    reload.textContent = "Обновить";
+  }
+  dialog.addEventListener("cancel", (event) => {
+    event.preventDefault();
+    if (!cancel.hidden) cancel.click();
+  });
+  dialog.addEventListener("keydown", (event) => event.stopPropagation());
+  dialog.addEventListener("keyup", (event) => event.stopPropagation());
+  dialog.addEventListener("wheel", (event) => event.preventDefault(), { passive: false });
+  reload.addEventListener("click", () => location.reload());
+
+  function finish() {
+    delete dialog.dataset.starting;
+    delete document.documentElement.dataset.toolLoading;
+    window.removeEventListener("error", fail, true);
+    window.removeEventListener("vite:preloadError", fail);
+    if (!dialog.hasAttribute("data-operation") && !dialog.hasAttribute("data-failed")) dialog.close();
+  }
+
+  function fail(event) {
+    if (event.type === "error" && !(event instanceof ErrorEvent)
+      && !(event.target instanceof HTMLScriptElement && event.target.type === "module")) return;
+    dialog.dataset.failed = "";
+    dialog.querySelector("#site-loading-message").textContent = russian ? "Не удалось загрузить инструмент." : "This tool couldn’t load.";
+    cancel.hidden = true;
+    reload.hidden = false;
+    if (!dialog.open) dialog.showModal();
+    reload.focus();
+    finish();
+  }
+
+  if (layout) {
+    dialog.addEventListener("webcad:page-ready", finish, { once: true });
+    window.addEventListener("error", fail, true);
+    window.addEventListener("vite:preloadError", fail);
+  } else {
+    document.addEventListener("DOMContentLoaded", finish, { once: true });
+  }
+})();
+</script>
+
+    <link rel="preload" as="image" href="/assets/webcad-mark-q6V_46RK.svg"/><header class="site-header"><nav class="site-navigation" aria-label="WebCAD tools"><div class="site-navigation-links"><a href="/"><img src="/assets/webcad-mark-q6V_46RK.svg" width="20" height="20" alt=""/> WebCAD</a><a href="/workspace/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-box" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg> CAD editor</a><a href="/stl-file-editor/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sliders-horizontal" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"></line><line x1="10" x2="3" y1="4" y2="4"></line><line x1="21" x2="12" y1="12" y2="12"></line><line x1="8" x2="3" y1="12" y2="12"></line><line x1="21" x2="16" y1="20" y2="20"></line><line x1="12" x2="3" y1="20" y2="20"></line><line x1="14" x2="14" y1="2" y2="6"></line><line x1="8" x2="8" y1="10" y2="14"></line><line x1="16" x2="16" y1="18" y2="22"></line></svg> Mesh Editor</a><a href="/gear-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2" aria-hidden="true"><path d="M20 7h-9"></path><path d="M14 17H5"></path><circle cx="17" cy="17" r="3"></circle><circle cx="7" cy="7" r="3"></circle></svg> Gear Generator</a><a href="/vase-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-amphora" aria-hidden="true"><path d="M10 2v5.632c0 .424-.272.795-.653.982A6 6 0 0 0 6 14c.006 4 3 7 5 8"></path><path d="M10 5H8a2 2 0 0 0 0 4h.68"></path><path d="M14 2v5.632c0 .424.272.795.652.982A6 6 0 0 1 18 14c0 4-3 7-5 8"></path><path d="M14 5h2a2 2 0 0 1 0 4h-.68"></path><path d="M18 22H6"></path><path d="M9 2h6"></path></svg> Vase Generator</a><a href="/slicer/" aria-current="page"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-printer" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></svg> 3D Slicer</a><a href="/stl-boolean-operations/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-combine" aria-hidden="true"><path d="M10 18H5a3 3 0 0 1-3-3v-1"></path><path d="M14 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="M20 2a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2"></path><path d="m7 21 3-3-3-3"></path><rect x="14" y="14" width="8" height="8" rx="2"></rect><rect x="2" y="2" width="8" height="8" rx="2"></rect></svg> Boolean Operations</a><a href="/svg-to-stl/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layers" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> SVG Extruder</a><a href="/3d-file-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-search" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="12" cy="12" r="3"></circle><path d="m16 16-1.9-1.9"></path></svg> 3D File Viewer</a><a href="/dxf-viewer/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan-line" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><path d="M7 12h10"></path></svg> DXF Viewer</a><a href="/3d-text-generator/"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-type" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" x2="15" y1="20" y2="20"></line><line x1="12" x2="12" y1="4" y2="20"></line></svg> Text Extruder</a></div><div class="site-header-actions" inert=""><button type="button" class="theme-toggle" aria-label="Dark theme" title="Dark theme" aria-pressed="false"></button></div></nav></header>
+    <main class="site-main">
+      <div id="root" tabindex="-1"></div>
+      <article class="tool-guide" aria-labelledby="tool-guide-title">
+        <div class="tool-guide-inner">
+          <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">3D Slicer</li></ol></nav>
+          <header>
+            <h1 id="tool-guide-title">3D Slicer</h1>
+            <p class="tool-guide-answer">Open an STL, choose a printer and filament, then check each layer before downloading G-code. Generic Marlin runs in your browser. Bambu Lab profiles use OrcaSlicer on your computer.</p>
+          </header>
+          <section>
+            <h2>Slice your first model</h2>
+            <ol>
+              <li>Try the sample gear or drag one STL onto the plate. Check the dimensions below the model. The slicer reads coordinates in millimeters and centers the model on the plate.</li>
+              <li>Choose the printer you’ll use. Check that it has a 0.4 mm nozzle and 1.75 mm filament. Choose PLA Basic, PETG HF, TPU 95A HF or ABS.</li>
+              <li>Set the layer height, wall loops and infill. For a first look at the sample, try 0.20 mm, two walls and 15% infill. Click “Slice model”.</li>
+              <li>Move the layer slider to inspect the holes and infill. Use “Single layer” to hide the layers below it. Click “Download G-code” to save the instructions.</li>
+            </ol>
+          </section>
+          <figure class="guide-shot">
+            <div class="guide-shot-panels">
+              <div class="guide-shot-panel">
+                <div class="guide-shot-notes">
+                  <p>The yellow lines show where the nozzle lays down plastic on the selected layer.</p>
+                </div>
+                <div class="guide-shot-crop" style="--crop-x: 268; --crop-y: 262; --crop-width: 526; --crop-height: 382">
+                  <img src="/assets/slicer-DWHuOZ2c.webp" width="1380" height="870" loading="lazy" alt="A slice through the sample gear with straight infill lines around seven holes." />
+                  <svg viewBox="268 262 526 382" aria-hidden="true">
+                    <path d="M630 307 Q569 318 556 403 M548 389 L556 403 L568 392" />
+                  </svg>
+                </div>
+              </div>
+              <div class="guide-shot-panel guide-shot-panel--controls">
+                <div class="guide-shot-notes">
+                  <p>Increase infill to move the lines closer together. Slice again to compare filament use.</p>
+                </div>
+                <div class="guide-shot-crop" style="--crop-x: 1060; --crop-y: 356; --crop-width: 320; --crop-height: 348">
+                  <img src="/assets/slicer-DWHuOZ2c.webp" width="1380" height="870" loading="lazy" alt="The infill slider is set to 15%. The sample has 70 layers." />
+                  <svg viewBox="1060 356 320 348" aria-hidden="true">
+                    <path d="M1249 478 Q1188 467 1137 506 M1143 493 L1137 506 L1151 505" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <figcaption>Layer 43 of the sample gear, 8.6 mm above the plate.</figcaption>
+          </figure>
+          <section id="local-helper">
+            <h2>Set up a Bambu Lab printer</h2>
+            <p>The A1 mini, A1, P1S and X1 Carbon presets use a textured PEI plate. Use an external spool for TPU 95A HF. The ABS preset is available on the enclosed P1S and X1 Carbon. Check ventilation and the filament maker’s instructions before printing.</p>
+            <ol>
+              <li>Install <a href="https://github.com/OrcaSlicer/OrcaSlicer/releases">OrcaSlicer</a> and Python 3.9 or later. <a href="/slicer/webcad-slicer.py" download>Download the WebCAD helper</a> on the same computer.</li>
+              <li>Open a terminal in the download folder. Run <code>python3 webcad-slicer.py</code> on macOS or Linux, or <code>py webcad-slicer.py</code> on Windows. Leave the terminal open.</li>
+              <li>Return to the slicer, choose your Bambu Lab printer and click “Slice model”. Allow local network access if your browser asks. The helper passes the STL to OrcaSlicer on your computer.</li>
+              <li>Check the layers. “Download sliced 3MF” saves a copy of the job, including its G-code. You can also download just the G-code.</li>
+            </ol>
+            <p>The helper keeps the last three jobs in memory. Press Ctrl+C in the terminal to stop it after downloading or sending your files.</p>
+            <a class="tool-guide-button" href="#root">Return to the slicer</a>
+          </section>
+          <section>
+            <h2>Send a job over Wi-Fi</h2>
+            <p>Connect the computer and printer to the same trusted network. The printer must allow <a href="https://wiki.bambulab.com/en/general/printer-network-ports">local file transfers</a>. Availability depends on the printer’s <a href="https://blog.bambulab.com/updates-and-third-party-integration-with-bambu-connect/">firmware and network mode</a>.</p>
+            <p>Choose “Send over Wi-Fi” and enter the IP address shown on the printer. Click “Check connection”. Verify the certificate fingerprint against a trusted copy, then enter the LAN access code and click “Upload file”. If you can’t verify the printer, download the sliced 3MF instead.</p>
+            <p>The helper copies the job to printer storage over FTPS. WebCAD does not save your access code. Check the plate and loaded filament before starting the print at the printer.</p>
+          </section>
+          <section>
+            <h2>Frequently asked questions</h2>
+            <h3>Which printers can use Generic Marlin?</h3>
+            <p>This preset assumes a 220 × 220 × 250 mm machine with a front-left origin, heated bed and relative extrusion. Check that your machine supports the temperatures, travel limits and homing sequence. Use the matching Bambu Lab profile for a Bambu Lab printer.</p>
+            <h3>When do I need supports?</h3>
+            <p>The browser slicer works best for closed parts with a flat base, such as spacers and gears. It uses alternating straight lines and three solid layers at the top and bottom. For overhangs, try a different orientation in your editor or select “Generate supports” with a Bambu Lab profile.</p>
+            <h3>Why won’t my STL fit?</h3>
+            <p>Leave 4 mm around the edge. The P1S and X1 Carbon also reserve the front-left corner. Resize the model before export. Use a closed binary or ASCII STL up to 25 MiB and 500,000 triangles.</p>
+            <h3>How accurate is the time estimate?</h3>
+            <p>The browser estimate uses travel distances and speeds. Heating and acceleration add time. Bambu Lab jobs show OrcaSlicer’s estimate.</p>
+            <h3>What happens when I change a setting?</h3>
+            <p>WebCAD saves the settings in this browser and clears the old preview. Click “Slice model” again. After a reload you’ll need to reopen your STL.</p>
+          </section>
+          <section>
+            <h2>See also</h2>
+            <ul>
+              <li><a href="/gear-generator/">Gear Generator</a>. Make a gear to your dimensions.</li>
+              <li><a href="/stl-file-editor/">STL File Editor</a>. Resize a part before slicing.</li>
+              <li><a href="/3d-file-viewer/">3D File Viewer</a>. Inspect a saved G-code file.</li>
+              <li><a href="/vase-generator/">Vase Generator</a>. Design a pot with drain holes.</li>
+            </ul>
+          </section>
+          <section class="tool-guide-cta">
+            <h2>Prepare another print</h2>
+            <a class="tool-guide-button" href="#root">Use 3D Slicer</a>
+          </section>
+        </div>
+      </article>
+    </main>
+    <link rel="preload" as="image" href="/assets/webcad-logo-mOBmCley.svg"/><footer class="site-footer"><div class="site-footer-inner"><nav class="footer-nav" aria-label="Footer navigation" lang="en"><div><h2>Create</h2><ul><li><a href="/workspace/">CAD editor</a></li><li><a href="/gear-generator/">Gear Generator</a></li><li><a href="/vase-generator/">Vase Generator</a></li><li><a href="/svg-to-stl/">SVG Extruder</a></li><li><a href="/3d-text-generator/">Text Extruder</a></li></ul></div><div><h2>Edit, view and print</h2><ul><li><a href="/stl-file-editor/">Mesh Editor</a></li><li><a href="/stl-boolean-operations/">Boolean Operations</a></li><li><a href="/dxf-viewer/">DXF Viewer</a></li><li><a href="/3d-file-viewer/">3D File Viewer</a></li><li><a href="/slicer/" aria-current="page">3D Slicer</a></li></ul></div><div><h2>WebCAD</h2><ul><li><a href="/">Home</a></li><li><a href="/#tools">Standalone tools</a></li><li><a href="/#getting-started">Get started</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/about/">About</a></li></ul></div><div><h2>Legal</h2><ul><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/terms-of-use/">Terms of Use</a></li><li><a href="/refund-policy/">Refund Policy</a></li></ul></div></nav><div class="site-credit"><a href="/" aria-label="WebCAD home" lang="en"><img src="/assets/webcad-logo-mOBmCley.svg" width="132" height="34" alt=""/></a><p class="site-updated"><span>Updated <time dateTime="2026-12-15">15.12.2026</time></span><span>Published <time dateTime="2026-12-15">15.12.2026</time></span></p></div></div></footer>
+    <a class="feedback-link" href="https://forms.gle/YBpvEnQr4Qfs91aG6" target="_blank" rel="noopener" aria-label="Feedback (opens in a new tab)" title="Feedback"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path><path d="M8 10h.01M12 10h.01M16 10h.01"></path></svg></a>
+  </body>
+</html>

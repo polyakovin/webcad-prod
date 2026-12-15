@@ -1,1 +1,0 @@
-import{c as s}from"./site-settings-CLok7AP5.js";const e=s("Minus",[["path",{d:"M5 12h14",key:"1ays0h"}]]);const t=s("Plus",[["path",{d:"M5 12h14",key:"1ays0h"}],["path",{d:"M12 5v14",key:"s699le"}]]);export{e as M,t as P};

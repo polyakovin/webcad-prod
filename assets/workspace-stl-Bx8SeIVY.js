@@ -1,0 +1,1 @@
+import{b as n}from"./limits-wJqZJrpW.js";const r="WebCAD_Workspace_Y_UP",a=`solid ${r}`;function c(e){const o=new TextDecoder;return n(e)!==null?o.decode(e.subarray(0,r.length+1))===r+"\0":o.decode(e.subarray(0,a.length+2)).split(/\r?\n/,1)[0]===a}export{c as i,r as w};
