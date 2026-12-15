@@ -34,7 +34,7 @@
 </script>
     <meta name="description" content="Slice an STL in your browser for Marlin or Bambu Lab printers. Preview the layers, download G-code or print over Wi-Fi with Bambu Studio." />
     <title>3D Slicer for STL to G-code and Bambu Lab Printers</title>
-    <script type="module" crossorigin src="/assets/slicer-BL77FSr2.js"></script>
+    <script type="module" crossorigin src="/assets/slicer-B5GLW_FN.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-DV6pIkuw.js">
     <link rel="modulepreload" crossorigin href="/assets/language-0uSthbiI.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-B7anVQsv.js">
@@ -44,18 +44,18 @@
     <link rel="modulepreload" crossorigin href="/assets/history-DZy8X_Ue.js">
     <link rel="modulepreload" crossorigin href="/assets/save-file-DfOfZZjr.js">
     <link rel="modulepreload" crossorigin href="/assets/react-DSNpdPM4.js">
-    <link rel="modulepreload" crossorigin href="/assets/stl-DUe_HjuU.js">
+    <link rel="modulepreload" crossorigin href="/assets/stl-DmCHVJSR.js">
     <link rel="modulepreload" crossorigin href="/assets/use-length-unit-Bz5HE6Oy.js">
     <link rel="modulepreload" crossorigin href="/assets/external-link-BKRXdzyZ.js">
     <link rel="modulepreload" crossorigin href="/assets/check-Dn5eP6KI.js">
     <link rel="modulepreload" crossorigin href="/assets/three.module-CYBzxyDN.js">
     <link rel="modulepreload" crossorigin href="/assets/limits-wJqZJrpW.js">
     <link rel="modulepreload" crossorigin href="/assets/workspace-stl-Bx8SeIVY.js">
+    <link rel="modulepreload" crossorigin href="/assets/print-transfer-4cfmqINh.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-CeO0PWjQ.js">
     <link rel="modulepreload" crossorigin href="/assets/x-DIkpFFhE.js">
     <link rel="modulepreload" crossorigin href="/assets/box-Cn4bRgdr.js">
     <link rel="modulepreload" crossorigin href="/assets/arrow-left-qhroNhNa.js">
-    <link rel="modulepreload" crossorigin href="/assets/chevron-right-DaZ60DNK.js">
     <link rel="modulepreload" crossorigin href="/assets/folder-open-CsTbsSOi.js">
     <link rel="modulepreload" crossorigin href="/assets/rotate-ccw-BMjYMWgl.js">
     <link rel="modulepreload" crossorigin href="/assets/rotate-3d-kgoYlFuj.js">
@@ -269,6 +269,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           </header>
           <section>
             <h2>Slice your first model</h2>
+            <p>Already working in WebCAD? Click “Print” beside “Download” or “Convert” to open the current model in a new slicer tab. The slicer uses the print settings you last saved in this browser. For a drawing, open “Preview in 3D” and set the thickness first.</p>
             <ol>
               <li>Try the sample gear or drag one STL onto the plate. Check the dimensions below the model. The slicer reads coordinates in millimeters and centers the model on the plate.</li>
               <li>Choose the printer you’ll use. Check that it has a 0.4 mm nozzle and 1.75 mm filament. Choose PLA Basic, PETG HF, TPU 95A HF or ABS.</li>
@@ -362,7 +363,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
             <h3>How accurate is the time estimate?</h3>
             <p>WebCAD estimates time from path lengths and speeds. Heating, calibration and acceleration add time. The filament estimate for Bambu Lab covers the part and its supports. Purging uses extra filament.</p>
             <h3>What happens when I change a setting?</h3>
-            <p>WebCAD saves the settings in this browser and clears the old preview. Click “Slice model” again. After a reload you’ll need to reopen your STL.</p>
+            <p>WebCAD saves the settings in this browser and clears the old preview. Click “Slice model” again. After a reload, reopen your STL or click “Print” again in the original tab.</p>
           </section>
           <section>
             <h2>See also</h2>
