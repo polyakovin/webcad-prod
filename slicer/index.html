@@ -7,7 +7,7 @@
     <link rel="canonical" href="https://webcad.dev/slicer/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="3D Slicer for STL to G-code and Bambu Lab Printers">
-    <meta property="og:description" content="Slice an STL in your browser for Marlin. Preview layers and download G-code, or use OrcaSlicer on your computer to send files to a Bambu Lab printer over Wi-Fi.">
+    <meta property="og:description" content="Slice an STL in your browser for Marlin or Bambu Lab printers. Preview each layer, download G-code or a sliced 3MF, and send Bambu Lab jobs over Wi-Fi.">
     <meta property="og:url" content="https://webcad.dev/slicer/">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="WebCAD">
@@ -32,9 +32,9 @@
   // Storage may be unavailable. The page still opens in light mode.
 }
 </script>
-    <meta name="description" content="Slice an STL in your browser for Marlin. Preview layers and download G-code, or use OrcaSlicer on your computer to send files to a Bambu Lab printer over Wi-Fi." />
+    <meta name="description" content="Slice an STL in your browser for Marlin or Bambu Lab printers. Preview each layer, download G-code or a sliced 3MF, and send Bambu Lab jobs over Wi-Fi." />
     <title>3D Slicer for STL to G-code and Bambu Lab Printers</title>
-    <script type="module" crossorigin src="/assets/slicer-BDF10QJz.js"></script>
+    <script type="module" crossorigin src="/assets/slicer-BLTyDvaX.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/site-header-DV6pIkuw.js">
     <link rel="modulepreload" crossorigin href="/assets/language-0uSthbiI.js">
     <link rel="modulepreload" crossorigin href="/assets/loading-B7anVQsv.js">
@@ -47,7 +47,6 @@
     <link rel="modulepreload" crossorigin href="/assets/stl-DUe_HjuU.js">
     <link rel="modulepreload" crossorigin href="/assets/use-length-unit-Bz5HE6Oy.js">
     <link rel="modulepreload" crossorigin href="/assets/three.module-CYBzxyDN.js">
-    <link rel="modulepreload" crossorigin href="/assets/STLExporter-hecWXExg.js">
     <link rel="modulepreload" crossorigin href="/assets/limits-wJqZJrpW.js">
     <link rel="modulepreload" crossorigin href="/assets/workspace-stl-Bx8SeIVY.js">
     <link rel="modulepreload" crossorigin href="/assets/OrbitControls-CeO0PWjQ.js">
@@ -63,7 +62,7 @@
     <link rel="stylesheet" crossorigin href="/assets/loading-Csz69SDY.css">
     <link rel="stylesheet" crossorigin href="/assets/site-settings-Bwlmursk.css">
     <link rel="stylesheet" crossorigin href="/assets/save-file-CdG0YzU4.css">
-    <link rel="stylesheet" crossorigin href="/assets/slicer-Dnedo282.css">
+    <link rel="stylesheet" crossorigin href="/assets/slicer-D_G7vC7g.css">
     <link rel="stylesheet" crossorigin href="/assets/site-footer-BwaqtVmf.css">
     <style>html[data-tool-loading] #root, #root:not(:empty) {
   min-height: calc(100dvh - var(--site-navigation-height));
@@ -262,7 +261,7 @@ html[data-tool-loading="embedded"] #root:empty::after {
           <nav class="site-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">3D Slicer</li></ol></nav>
           <header>
             <h1 id="tool-guide-title">3D Slicer</h1>
-            <p class="tool-guide-answer">Open an STL, choose a printer and filament, then check each layer before downloading G-code. Generic Marlin runs in your browser. Bambu Lab profiles use OrcaSlicer on your computer.</p>
+            <p class="tool-guide-answer">Open an STL, choose a printer and filament, then check each layer before downloading G-code. All printer profiles run in your browser.</p>
           </header>
           <section>
             <h2>Slice your first model</h2>
@@ -300,34 +299,34 @@ html[data-tool-loading="embedded"] #root:empty::after {
             </div>
             <figcaption>Layer 43 of the sample gear, 8.6 mm above the plate.</figcaption>
           </figure>
-          <section id="local-helper">
-            <h2>Set up a Bambu Lab printer</h2>
-            <p>The A1 mini, A1, P1S and X1 Carbon presets use a textured PEI plate. Use an external spool for TPU 95A HF. The ABS preset is available on the enclosed P1S and X1 Carbon. Check ventilation and the filament maker’s instructions before printing.</p>
-            <ol>
-              <li>Install <a href="https://github.com/OrcaSlicer/OrcaSlicer/releases">OrcaSlicer</a> and Python 3.9 or later. <a href="/slicer/webcad-slicer.py" download>Download the WebCAD helper</a> on the same computer.</li>
-              <li>Open a terminal in the download folder. Run <code>python3 webcad-slicer.py</code> on macOS or Linux, or <code>py webcad-slicer.py</code> on Windows. Leave the terminal open.</li>
-              <li>Return to the slicer, choose your Bambu Lab printer and click “Slice model”. Allow local network access if your browser asks. The helper passes the STL to OrcaSlicer on your computer.</li>
-              <li>Check the layers. “Download sliced 3MF” saves a copy of the job, including its G-code. You can also download just the G-code.</li>
-            </ol>
-            <p>The helper keeps the last three jobs in memory. Press Ctrl+C in the terminal to stop it after downloading or sending your files.</p>
-            <a class="tool-guide-button" href="#root">Return to the slicer</a>
-          </section>
           <section>
+            <h2>Slice for a Bambu Lab printer</h2>
+            <p>Choose A1 mini, A1, P1S or X1 Carbon with a textured PEI plate. Use an external spool for TPU 95A HF. ABS is available on the enclosed P1S and X1 Carbon. Check ventilation and the filament maker’s instructions before printing.</p>
+            <p>After slicing, choose “Download sliced 3MF” to save the model, settings and G-code together. “Download G-code” saves just the printer instructions. Both options work without installing anything.</p>
+            <p>WebCAD uses its own slicing engine. These presets are experimental. Check the printer model, start sequence and layers in your desktop slicer before printing.</p>
+          </section>
+          <section id="local-helper">
             <h2>Send a job over Wi-Fi</h2>
             <p>Connect the computer and printer to the same trusted network. The printer must allow <a href="https://wiki.bambulab.com/en/general/printer-network-ports">local file transfers</a>. Availability depends on the printer’s <a href="https://blog.bambulab.com/updates-and-third-party-integration-with-bambu-connect/">firmware and network mode</a>.</p>
+            <ol>
+              <li>Install Python 3.9 or later. <a href="/slicer/webcad-slicer.py" download>Download the WebCAD Wi-Fi helper</a> on this computer. If you used the old slicing helper, stop it and replace it with this version.</li>
+              <li>Open a terminal in the download folder. Run <code>python3 webcad-slicer.py</code> on macOS or Linux, or <code>py webcad-slicer.py</code> on Windows. Leave the terminal open.</li>
+              <li>Return to the slicer and review the layers. Allow local network access if your browser asks when you check the connection.</li>
+            </ol>
             <p>Choose “Send over Wi-Fi” and enter the IP address shown on the printer. Click “Check connection”. Verify the certificate fingerprint against a trusted copy, then enter the LAN access code and click “Upload file”. If you can’t verify the printer, download the sliced 3MF instead.</p>
-            <p>The helper copies the job to printer storage over FTPS. WebCAD does not save your access code. Check the plate and loaded filament before starting the print at the printer.</p>
+            <p>The helper copies the job to printer storage over FTPS. WebCAD does not save your access code. Check the plate and loaded filament before starting the print at the printer. Press Ctrl+C in the terminal to stop the helper.</p>
+            <a class="tool-guide-button" href="#root">Return to the slicer</a>
           </section>
           <section>
             <h2>Frequently asked questions</h2>
             <h3>Which printers can use Generic Marlin?</h3>
             <p>This preset assumes a 220 × 220 × 250 mm machine with a front-left origin, heated bed and relative extrusion. Check that your machine supports the temperatures, travel limits and homing sequence. Use the matching Bambu Lab profile for a Bambu Lab printer.</p>
             <h3>When do I need supports?</h3>
-            <p>The browser slicer works best for closed parts with a flat base, such as spacers and gears. It uses alternating straight lines and three solid layers at the top and bottom. For overhangs, try a different orientation in your editor or select “Generate supports” with a Bambu Lab profile.</p>
+            <p>The browser slicer works best for closed parts with a flat base, such as spacers and gears. It uses alternating straight lines and three solid layers at the top and bottom. For overhangs, select “Generate supports” with a Bambu Lab profile. Supports must reach the plate directly. If the part blocks them, reorient it in your editor.</p>
             <h3>Why won’t my STL fit?</h3>
-            <p>Leave 4 mm around the edge. The P1S and X1 Carbon also reserve the front-left corner. Resize the model before export. Use a closed binary or ASCII STL up to 25 MiB and 500,000 triangles.</p>
+            <p>Leave 4 mm around the edge. Keep clear of the red areas on the P1S and X1 Carbon. Bambu Lab presets reserve 0.5 mm above the part for the nozzle to lift. Resize the model before export. Use a closed binary or ASCII STL up to 25 MiB and 500,000 triangles.</p>
             <h3>How accurate is the time estimate?</h3>
-            <p>The browser estimate uses travel distances and speeds. Heating and acceleration add time. Bambu Lab jobs show OrcaSlicer’s estimate.</p>
+            <p>WebCAD estimates time from path lengths and speeds. Heating, calibration and acceleration add time. The filament estimate for Bambu Lab covers the part and its supports. Purging uses extra filament.</p>
             <h3>What happens when I change a setting?</h3>
             <p>WebCAD saves the settings in this browser and clears the old preview. Click “Slice model” again. After a reload you’ll need to reopen your STL.</p>
           </section>

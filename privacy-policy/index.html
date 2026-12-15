@@ -246,8 +246,8 @@ html[data-tool-loading="embedded"] #root:empty::after {
 
         <section>
           <h2>3D Slicer and Wi-Fi transfers</h2>
-          <p>The generic Marlin profile runs in your browser. When you slice an STL with a Bambu Lab profile in <a href="/slicer/">3D Slicer</a>, your browser passes the model and print settings to a helper on your computer. The helper runs OrcaSlicer in a temporary folder and keeps up to three sliced files in memory until you stop it.</p>
-          <p>If you choose to send a file over Wi-Fi, the helper uses the printer’s local IP address and access code to upload the sliced file to the printer. WebCAD keeps those connection details in memory only. The file stays on the printer after the transfer.</p>
+          <p><a href="/slicer/">3D Slicer</a> processes your STL and prepares the print files in your browser for all printer profiles. You can preview and download them without connecting to a printer.</p>
+          <p>When you check a Wi-Fi connection, the local helper uses the printer’s IP address to read its certificate. When you confirm an upload, your browser sends the helper the sliced 3MF, including the model, along with the printer address, certificate fingerprint and LAN access code. The helper uses them in memory for that transfer. The file stays on the printer.</p>
         </section>
 
         <section>
